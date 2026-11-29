@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-29T19:06:10.302348+00:00",
+  "collected_at": "2026-11-29T21:46:25.521705+00:00",
   "method": "explicit_forward_looking_retail_opinion_v16_dedup",
   "sources": [
     "https://www.reddit.com/r/IndianStockMarket/new/.rss?limit=100",
@@ -20,15 +20,15 @@
     "HTTPError: HTTP Error 429: Too Many Requests"
   ],
   "coverage": "Expanded direct Reddit and Discourse RSS plus search-indexed titles, with a seven-day freshness filter. Indexed platform labels are inferred from publisher titles, not verified platform API access. Coverage varies sharply and is not a representative poll.",
-  "posts_collected": 607,
+  "posts_collected": 585,
   "source_counts": {
     "tradingqna": 29,
     "valuepickr": 5,
-    "indexed_reddit": 197,
-    "youtube": 196,
-    "instagram": 98,
-    "facebook": 82,
-    "total_unique": 607
+    "indexed_reddit": 174,
+    "youtube": 197,
+    "facebook": 93,
+    "instagram": 87,
+    "total_unique": 585
   },
   "direct_feed_health": {
     "tradingqna": {
@@ -131,9 +131,9 @@
     },
     {
       "name": "HDFC Bank",
-      "mentions": 7,
+      "mentions": 5,
       "investor_mentions": 0,
-      "commentary_mentions": 7,
+      "commentary_mentions": 5,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
@@ -142,18 +142,18 @@
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "Stock In Action: MCX, BSE, NSE \u092e\u0947\u0902 \u0926\u092e\u0926\u093e\u0930 \u0924\u0947\u091c\u0940! AI, Sugar, Realty \u0914\u0930 HDFC Bank \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Fckxhdm12ZXFtQjNhcnZLYnhJSHZxdF9GU1djME91Tk9ZQzFhVVYzTEo3eGVTSTVwdVpCM0R5YUpnNUZpbWxlYjhTU0F6NTltcG9JUi1B?oc=5",
-          "published": "Thu, 26 Nov 2026 09:08:34 GMT",
-          "subreddit": "youtube",
+          "title": "Indian markets fell sharply on Monday after a five-session rally, with the Nifty 50 dropping below 25,500 and the Sensex losing about 1.5%. Metal, banking and finance stocks led the decline, as Tata Steel, Hindalco, Axis Bank, ICICI Bank and HDFC Bank weig - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb0hxeUlBb3ctNC1UNHIwZmRWUlZvMXl3QTdRcHZzY2paM2hmYUVyY0FxNm10U3lJY0ctak9VUDJxUUZqdVkxNUlldHFoUE9fRE81XzdwdWZ5RFd4Nk5lenBIVzZ6NGVGbVVMX0NzUExqZVhsRGkzOEpEa0N2MU53eUVfSnQ1LWxVcjN3SFZOaEQ4NjZ6X3YzMDZYNUNjbHl1djlSbWpjbWxFTndIRVFCLWNsTVB0QVpmeTBRMTFHR0NLcUNCN252UHp2Sm5tdUJzdk5KRA?oc=5",
+          "published": "Mon, 23 Nov 2026 09:16:28 GMT",
+          "subreddit": "facebook",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         },
         {
-          "title": "Stock Market Live | PC Jeweller, HDFC Bank, Tata Steel, Ola Electric, Policybazaar \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwMjhlSjlUUmx1R2V2QzBMYm9Ja1c4b1RhdHdWZUNtR1ZETW81RDg1TGhhOHZsejh6TThYMlYwVEdiSk9iem1obV9GRkJSX1hic2w0eXV3?oc=5",
-          "published": "Mon, 23 Nov 2026 22:03:51 GMT",
-          "subreddit": "youtube",
+          "title": "HDFC Bank Share Analysis 2026 | \u092c\u0948\u0902\u0915 \u0915\u093e \u092c\u093f\u091c\u0928\u0947\u0938, \u092e\u0941\u0928\u093e\u092b\u093e, \u0935\u0948\u0932\u094d\u092f\u0942\u090f\u0936\u0928 \u0914\u0930 \u092d\u0935\u093f\u0937\u094d\u092f #HDFCBank #HDFCBankShare #FundamentalAnalysis #StockAnalysis #BankingStocks #IndianStockMarket #LongTermInvestment #ShareMarketHindi #Investm - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMizARBVV95cUxNWlR0QkNZTTZxYXhzR05FZW9qOGRJa0ZWV0xNS2N2RkZ1bENlTDl4M1FHMFk3dGlhcWZUVDdSY1VCS05XQmw3Z0RORmU2YlNLMngxRmtBcmVXbV9jRkhkOUtBSkN5ZGdoZ3lVdEdVaTFIakJveXNuRG82OFZ0Y0JGSDIwV0VjLWlJVFBIbDNXLXdGNVFDTlpOSHN4UkhfNW1iWkpVQ29mR2QyNGFwcldrcEJteG10YXhtREhleXZsWHl3MWFaZGtyTWhoVlp5Zm50MDlfLUdFMzZTTzFIa1dGMHlsaGQ4aUFBeWtrRG5DbTJSTFRRVVFOWjhBa3BDVUp0WWpzdkgwNy1MZmpSU0JoUlJLcmZIbTA4Y18yX1MzUVhBNE9yQ1RuQk0zQVRPWGJWQ0FpcjNfM3g3NUlCUFVnTFNqckVoR2NlU1I1c0ZKcmNfTXRmOWZfVDVlUkNxLW1oeEVNWnJkcjF4NFJEZm4wbFB5VFlFTDh0QlhqLWktYVF1Q0NsUmdlS0NuRXhyWGFlMnVTZHNQaGJBdUtfODlwVkdlQnl4X1R6SFlPU1NaTGFlRndOZENUVXE3WVVLZ21VUU03ek12U3Q0M0JfaUVjbXpicFVXdldaTUlMRlJDclJuNHNxbHlMMVJlMkg0SXNfWTlNZVB5dGtfZ1lsTE5HMzBEQ0VyVjVEMHJ6Q0psZWZNTnlrc0xFT245WFZZbzBqMG0zZ2dvOGdqSnVmZERQcVRtUmdDZFlXZjB3Rkg3VVhFU2dDZUJScWM0Rjg?oc=5",
+          "published": "Sun, 29 Nov 2026 06:05:10 GMT",
+          "subreddit": "facebook",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         },
@@ -170,22 +170,6 @@
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pY3cxVHVXN3l5cHVYX3Y2TzhrbzBGcVdZcXVsQzYxeEM4MG5uclhLS1hQR0xJUkR1elRSaXFkS3N1alpFRk94c3MweG4tWGhwYUE?oc=5",
           "published": "Sat, 28 Nov 2026 07:32:08 GMT",
           "subreddit": "instagram",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Indian markets fell sharply on Monday after a five-session rally, with the Nifty 50 dropping below 25,500 and the Sensex losing about 1.5%. Metal, banking and finance stocks led the decline, as Tata Steel, Hindalco, Axis Bank, ICICI Bank and HDFC Bank weig - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb0hxeUlBb3ctNC1UNHIwZmRWUlZvMXl3QTdRcHZzY2paM2hmYUVyY0FxNm10U3lJY0ctak9VUDJxUUZqdVkxNUlldHFoUE9fRE81XzdwdWZ5RFd4Nk5lenBIVzZ6NGVGbVVMX0NzUExqZVhsRGkzOEpEa0N2MU53eUVfSnQ1LWxVcjN3SFZOaEQ4NjZ6X3YzMDZYNUNjbHl1djlSbWpjbWxFTndIRVFCLWNsTVB0QVpmeTBRMTFHR0NLcUNCN252UHp2Sm5tdUJzdk5KRA?oc=5",
-          "published": "Mon, 23 Nov 2026 09:16:28 GMT",
-          "subreddit": "facebook",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "HDFC Bank Share Analysis 2026 | \u092c\u0948\u0902\u0915 \u0915\u093e \u092c\u093f\u091c\u0928\u0947\u0938, \u092e\u0941\u0928\u093e\u092b\u093e, \u0935\u0948\u0932\u094d\u092f\u0942\u090f\u0936\u0928 \u0914\u0930 \u092d\u0935\u093f\u0937\u094d\u092f #HDFCBank #HDFCBankShare #FundamentalAnalysis #StockAnalysis #BankingStocks #IndianStockMarket #LongTermInvestment #ShareMarketHindi #Investm - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMizARBVV95cUxNWlR0QkNZTTZxYXhzR05FZW9qOGRJa0ZWV0xNS2N2RkZ1bENlTDl4M1FHMFk3dGlhcWZUVDdSY1VCS05XQmw3Z0RORmU2YlNLMngxRmtBcmVXbV9jRkhkOUtBSkN5ZGdoZ3lVdEdVaTFIakJveXNuRG82OFZ0Y0JGSDIwV0VjLWlJVFBIbDNXLXdGNVFDTlpOSHN4UkhfNW1iWkpVQ29mR2QyNGFwcldrcEJteG10YXhtREhleXZsWHl3MWFaZGtyTWhoVlp5Zm50MDlfLUdFMzZTTzFIa1dGMHlsaGQ4aUFBeWtrRG5DbTJSTFRRVVFOWjhBa3BDVUp0WWpzdkgwNy1MZmpSU0JoUlJLcmZIbTA4Y18yX1MzUVhBNE9yQ1RuQk0zQVRPWGJWQ0FpcjNfM3g3NUlCUFVnTFNqckVoR2NlU1I1c0ZKcmNfTXRmOWZfVDVlUkNxLW1oeEVNWnJkcjF4NFJEZm4wbFB5VFlFTDh0QlhqLWktYVF1Q0NsUmdlS0NuRXhyWGFlMnVTZHNQaGJBdUtfODlwVkdlQnl4X1R6SFlPU1NaTGFlRndOZENUVXE3WVVLZ21VUU03ek12U3Q0M0JfaUVjbXpicFVXdldaTUlMRlJDclJuNHNxbHlMMVJlMkg0SXNfWTlNZVB5dGtfZ1lsTE5HMzBEQ0VyVjVEMHJ6Q0psZWZNTnlrc0xFT245WFZZbzBqMG0zZ2dvOGdqSnVmZERQcVRtUmdDZFlXZjB3Rkg3VVhFU2dDZUJScWM0Rjg?oc=5",
-          "published": "Sun, 29 Nov 2026 06:05:10 GMT",
-          "subreddit": "facebook",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         },
@@ -279,6 +263,45 @@
       "sufficient": false
     },
     {
+      "name": "IRFC",
+      "mentions": 3,
+      "investor_mentions": 0,
+      "commentary_mentions": 3,
+      "commentary_bullish": 1,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "Stock Market Live | Jio Financial, Vedanta, IRFC, Relaxo Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? | Stock Market News - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rZF90SWZPMHR0Tm1jTFgxRkVXdnBuZVhoVTBMTW40UXVhWnBZaEFtRFVZb2RlRFVORHg5d0RDNUJYRlhtaFdwT3ZvbWhrS1J6aXhrSTZR?oc=5",
+          "published": "Thu, 26 Nov 2026 22:07:06 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Here are 15 listed companies trading below \u20b9100 that are known for paying dividends, including IRFC, NBCC, NHPC, NMDC, SJVN and Bank of Maharashtra. However, a low share price doesn\u2019t automatically mean a stock is undervalued. Investors should als - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qV3dNYzNQbEp6NnpaNU9Ec05jU3YzU2RKb1MwNDRsY0pOQWFIYUlYeUpxZ3VXQU5kQWJNLV90Y2NYcG1oSjNqNEpuNUpJRFo0emc?oc=5",
+          "published": "Sat, 28 Nov 2026 08:12:37 GMT",
+          "subreddit": "instagram",
+          "sentiment": "bullish",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "BSE SHARE \ud83d\udca5 KAYNES TECH | IRFC | WIPRO RELIANCE | STOCK MARKET INDIA - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZSnZnY3RNVEdiRHA5QjhoV01zekQzV3V5cGtfRzFEWlNrbmtVUUk4Q2pKRFE1WURuelp2eWkxdVN3ck1ZNkZvR1c1UjJad3VjVm14NGpB?oc=5",
+          "published": "Thu, 26 Nov 2026 14:54:07 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
       "name": "ICICI Bank",
       "mentions": 2,
       "investor_mentions": 0,
@@ -291,9 +314,9 @@
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "Stock Insights: IT \u092e\u0947\u0902 Breakout, RIL, HDFC \u0914\u0930 ICICI Bank \u092e\u0947\u0902 \u0905\u092c \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8taGctOVVMMlhSZ2hTbmpvbEgySFpjaHZzTTdsUFQtZWwwNUpyeE0zVkpBQmp6YTljak01RGpHRWJPWmU4aklhNngyenQ5ZWltSlpLcUNB?oc=5",
-          "published": "Thu, 26 Nov 2026 03:20:50 GMT",
+          "title": "Stock Insights: Tata Steel-APL Apollo Deal, IT \u092e\u0947\u0902 Breakout? RIL, HDFC \u0914\u0930 ICICI Bank \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpdUdESFZhNVlCZXQ4S2c0cFI3UER1QnFvWHYwU2hIMnVOak14WjBjVlYwdTRFbW5RV19zU2Q3Yy1WU0dDVjhDOUY0dWhCeUFwbzBUemZB?oc=5",
+          "published": "Wed, 25 Nov 2026 03:20:55 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -365,37 +388,6 @@
           "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNTm9mSEhaejNPem5IZF9SUFpQYkVvUFFBOTNDalNSLWZzNlpRTV9aLXkyRVN5dS1pay1EV2FXQWtNYjJMZHpLV0J5LUtLOEJWS3doNS1FcDFEWTFYaGo2UkM4U0NYbHBod21mVmVTalRfaVNDT0dXRE1rdkZ1Y1Y5SG1LZHN3NFY1UXl0WTl5NHR6eVJrRjk2WEY4XzFrdXlRbXl3VFZXLXY5cmhfSG16WDZTeU1jVjBfUDZyU0FLbWtmWUE0bnFiZDVldDRlbXFkcWYtVzhBWmZrbkx4cTBZeFN2NXk2a19lRUx3N2lsU2FHci1BNWZPcXVFTTRvT3dVMjJVdTE0eGpkbG9rRXdPM2xHVWFoVlNTNHF2ekR3VVdOZWZNQTFXREZ3Y0NPcTZZOFpIUk5PVDV0bUhWZUE5RlZ0QXM2d1RvX0otZUpDSVNLcWs?oc=5",
           "published": "Sun, 29 Nov 2026 04:30:02 GMT",
           "subreddit": "facebook",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "IRFC",
-      "mentions": 2,
-      "investor_mentions": 0,
-      "commentary_mentions": 2,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "Stock Market Live | Jio Financial, Vedanta, IRFC, Relaxo Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? | Stock Market News - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rZF90SWZPMHR0Tm1jTFgxRkVXdnBuZVhoVTBMTW40UXVhWnBZaEFtRFVZb2RlRFVORHg5d0RDNUJYRlhtaFdwT3ZvbWhrS1J6aXhrSTZR?oc=5",
-          "published": "Thu, 26 Nov 2026 22:07:06 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "BSE SHARE \ud83d\udca5 KAYNES TECH | IRFC | WIPRO RELIANCE | STOCK MARKET INDIA - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZSnZnY3RNVEdiRHA5QjhoV01zekQzV3V5cGtfRzFEWlNrbmtVUUk4Q2pKRFE1WURuelp2eWkxdVN3ck1ZNkZvR1c1UjJad3VjVm14NGpB?oc=5",
-          "published": "Thu, 26 Nov 2026 14:54:07 GMT",
-          "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         }
@@ -574,6 +566,52 @@
           "published": "Fri, 27 Nov 2026 13:00:26 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
+      "name": "NHPC",
+      "mentions": 1,
+      "investor_mentions": 0,
+      "commentary_mentions": 1,
+      "commentary_bullish": 1,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "Here are 15 listed companies trading below \u20b9100 that are known for paying dividends, including IRFC, NBCC, NHPC, NMDC, SJVN and Bank of Maharashtra. However, a low share price doesn\u2019t automatically mean a stock is undervalued. Investors should als - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qV3dNYzNQbEp6NnpaNU9Ec05jU3YzU2RKb1MwNDRsY0pOQWFIYUlYeUpxZ3VXQU5kQWJNLV90Y2NYcG1oSjNqNEpuNUpJRFo0emc?oc=5",
+          "published": "Sat, 28 Nov 2026 08:12:37 GMT",
+          "subreddit": "instagram",
+          "sentiment": "bullish",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
+      "name": "NBCC",
+      "mentions": 1,
+      "investor_mentions": 0,
+      "commentary_mentions": 1,
+      "commentary_bullish": 1,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "Here are 15 listed companies trading below \u20b9100 that are known for paying dividends, including IRFC, NBCC, NHPC, NMDC, SJVN and Bank of Maharashtra. However, a low share price doesn\u2019t automatically mean a stock is undervalued. Investors should als - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qV3dNYzNQbEp6NnpaNU9Ec05jU3YzU2RKb1MwNDRsY0pOQWFIYUlYeUpxZ3VXQU5kQWJNLV90Y2NYcG1oSjNqNEpuNUpJRFo0emc?oc=5",
+          "published": "Sat, 28 Nov 2026 08:12:37 GMT",
+          "subreddit": "instagram",
+          "sentiment": "bullish",
           "evidence_type": "market_commentary"
         }
       ],
@@ -841,34 +879,6 @@
     },
     {
       "name": "JP Power",
-      "mentions": 0,
-      "investor_mentions": 0,
-      "commentary_mentions": 0,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [],
-      "sufficient": false
-    },
-    {
-      "name": "NHPC",
-      "mentions": 0,
-      "investor_mentions": 0,
-      "commentary_mentions": 0,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [],
-      "sufficient": false
-    },
-    {
-      "name": "NBCC",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
