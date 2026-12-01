@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-30T22:57:53.671337+00:00",
+  "collected_at": "2026-12-01T11:40:08.141695+00:00",
   "method": "explicit_forward_looking_retail_opinion_v16_dedup",
   "sources": [
     "https://www.reddit.com/r/IndianStockMarket/new/.rss?limit=100",
@@ -17,18 +17,19 @@
     "HTTPError: HTTP Error 429: Too Many Requests",
     "HTTPError: HTTP Error 429: Too Many Requests",
     "HTTPError: HTTP Error 429: Too Many Requests",
-    "HTTPError: HTTP Error 429: Too Many Requests"
+    "HTTPError: HTTP Error 429: Too Many Requests",
+    "Indexed search HTTPError"
   ],
   "coverage": "Expanded direct Reddit and Discourse RSS plus search-indexed titles, with a seven-day freshness filter. Indexed platform labels are inferred from publisher titles, not verified platform API access. Coverage varies sharply and is not a representative poll.",
-  "posts_collected": 509,
+  "posts_collected": 608,
   "source_counts": {
-    "tradingqna": 30,
-    "valuepickr": 7,
-    "indexed_reddit": 89,
-    "youtube": 198,
+    "tradingqna": 32,
+    "valuepickr": 8,
+    "indexed_reddit": 191,
+    "youtube": 196,
     "instagram": 100,
-    "facebook": 85,
-    "total_unique": 509
+    "facebook": 81,
+    "total_unique": 608
   },
   "direct_feed_health": {
     "tradingqna": {
@@ -37,11 +38,11 @@
     },
     "valuepickr": {
       "status": "ok",
-      "recent_items": 6
+      "recent_items": 7
     },
     "valuepickr_top": {
       "status": "ok",
-      "recent_items": 4
+      "recent_items": 6
     },
     "tradingqna_active": {
       "status": "ok",
@@ -52,9 +53,9 @@
   "stocks": [
     {
       "name": "Tata Motors",
-      "mentions": 9,
+      "mentions": 11,
       "investor_mentions": 0,
-      "commentary_mentions": 9,
+      "commentary_mentions": 11,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
@@ -71,6 +72,14 @@
           "evidence_type": "market_commentary"
         },
         {
+          "title": "TMPV Share Price: Tata Motors PV \u092e\u0947\u0902 \u091c\u094b\u0930 \u0915\u0940 \u0924\u0947\u091c\u0940, Long Term \u0915\u0947 \u0932\u093f\u090f \u091c\u093e\u0928\u093f\u090f Expert \u0915\u0940 \u0930\u093e\u092f | ETNS - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qb19iaEpQaFFEM25rcXMzS2tLT1c2LUIzeU4wY0xyd01fOVBCN1hmTHJ1UDJxQnZkVjdibTBlWUc0bURCOWJWbE9pY0JiQWtiX1lsUURB?oc=5",
+          "published": "Tue, 01 Dec 2026 08:59:11 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
           "title": "Cars To Get Costlier From December? Hyundai, Tata Motors Announce Price Hikes! - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93VFJ1cDJmZm5mWGJGWG9hSV9yR2ozMFVwZFNEOEQ4T0twU0trZm92Sll4WEx5QjJqTk5pQUdKOHJsUGFCM3lNLVFKZ2N0dUt1ekMxeXdB?oc=5",
           "published": "Tue, 24 Nov 2026 12:30:45 GMT",
@@ -82,6 +91,14 @@
           "title": "Tata Motors PV Share Price: TMPV \u092e\u0947\u0902 Long Term \u0915\u0940 \u0916\u0930\u0940\u0926\u093e\u0930\u0940, \u0915\u094d\u092f\u093e \u0915\u0930\u0928\u093e \u091a\u093e\u0939\u093f\u090f \u0928\u093f\u0935\u0947\u0936\u0915 \u0915\u094b? | Business - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VOXNaR0NTN3llclUxSXhfdzRISm40a3dBWGJrdEF6Q1FmZGF0eWc1by1na0ZzM2toRm5EdS1aeV9JalZGdDIzYjZuTl9TOUYxU2Q2aTNn?oc=5",
           "published": "Fri, 27 Nov 2026 08:45:02 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "TATA Motors CV | Stocks in News | Investment | Returns | Sectors in Focus | Business News | Updates - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GN2xJRkNXeGFtQk1ucFFCNW01U016MHAyM3NRSVNFZVUxelVpU3ZqeGpEbnd5Vms5QXpYVHpDV1NxRUY1SEczWHdvcDVkUGNHNTl5SkRn?oc=5",
+          "published": "Tue, 01 Dec 2026 07:22:45 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -139,9 +156,9 @@
     },
     {
       "name": "HDFC Bank",
-      "mentions": 5,
+      "mentions": 3,
       "investor_mentions": 0,
-      "commentary_mentions": 5,
+      "commentary_mentions": 3,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
@@ -166,64 +183,9 @@
           "evidence_type": "market_commentary"
         },
         {
-          "title": "Stock Market LIVE | Reliance, HDFC Bank, PCJ, Mahanadi Coalfields IPO Listing \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WQkpsMDN4NGd5dUIwVk1ESmlxMG1lMGpJSzZUdGxQSmo5Mk9CWm1NX3BVYWVyaURTNHVQOTdYT0c0UmFnRWdXd2Y3cEdlOUZ0dXhDNDJB?oc=5",
-          "published": "Fri, 27 Nov 2026 07:35:23 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Swiggy, BSE, NSE, Jio Financial, TCS, RIL, HDFC Bank \u0915\u0947 \u0936\u0947\u092f\u0930\u094b\u0902 \u092a\u0930 \u0930\u093e\u092f - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEOHlUTVcyWTk3Q0R1N2tVV1RfaXZxcERWMW9SYUJGV3RpbkN2TWY5VjEzdnVBdGFGaVdvUU9ET0NxcThuRXpFVVRqeGlrWU93RnIxWWNB?oc=5",
-          "published": "Thu, 26 Nov 2026 12:30:14 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
           "title": "HDFC Bank \u0915\u093e \u092c\u0921\u093c\u093e \u0927\u092e\u093e\u0915\u093e! Market Cap \u092e\u0947\u0902 Bharti Airtel \u0915\u094b \u092a\u091b\u093e\u0921\u093c\u093e, \u20b913.2 \u0932\u093e\u0916 \u0915\u0930\u094b\u0921\u093c \u0915\u093e \u0915\u092e\u093e\u0932! - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DQWdlWUU4SHBuNlZhMFJTalB0Y19LZjVZakdCT1R2MnBWVmNfaVZmdTZsMHNSYVRsSXhsMk4zbHFvOXROaWlwQW9VZ19ZQjFFZUhOV2pR?oc=5",
           "published": "Thu, 26 Nov 2026 09:26:44 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "RVNL",
-      "mentions": 3,
-      "investor_mentions": 0,
-      "commentary_mentions": 3,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "GDP Data \u0938\u0947 \u092a\u0939\u0932\u0947 \u0915\u093f\u0938 Trade \u092e\u0947\u0902 \u092b\u093e\u092f\u0926\u093e, RVNL, SRF, Indo Count \u092a\u0930 \u0930\u093e\u092f? Watch Pahala Ishara - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpa3NRcGJYdWJna09vdTdrRlNVY002TTRQSnFScGl5OG50TXJxLTFQaEFPWHQzUzZHc3BCbmpUZlQ1Zmo5MDhuRml0UndSYkg1M1pHOFhB?oc=5",
-          "published": "Mon, 30 Nov 2026 06:30:11 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "IREDA, HAL, BEL, MCX, BHEL, GMDC, Titagarh, GRSE, Vedanta, RVNL \u0915\u0947 Stock \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Vipul Singh - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LOUV2czRlX1RUTlVqd0pIcEhFWmNfdkE1MFFwbzlJaVU4VHMzeThNSG9UMWVOeUlDN2trc2FzN1VpN1Y2bjFkaUdiczFqaHR1OUltR1J3?oc=5",
-          "published": "Mon, 30 Nov 2026 14:30:30 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Reliance Industries, BSE, Paytm, Axis Bank, Canara Bank, RVNL, SRF, PB Fintech Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91QTZDajF5QkRjLTVoZmgtQ3kxSmlFNHhwUHBnX2tjc05nbFg2ZXlnN29COTRQeElsWUp0Y3BKVjMxSUpTeTR1RUZKNjB4YWF5cjdSQ1pn?oc=5",
-          "published": "Fri, 27 Nov 2026 13:00:26 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -263,7 +225,7 @@
       "sufficient": false
     },
     {
-      "name": "Bharti Airtel",
+      "name": "IREDA",
       "mentions": 2,
       "investor_mentions": 0,
       "commentary_mentions": 2,
@@ -275,17 +237,79 @@
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "#OpeningBell: Sensex rallies over 700 pts, Nifty above 25,700; Kotak Bank, Bharti Airtel rise up to 2% #ETMarkets https://m.economictimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-bse-share-price-30-nove - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRUJRMmJ4YVN0dzVLcF9vcDZOdEowTTA3ckM0V1c1OVE1eU15YmFkOWoyQWJ4YkQwcERkdzl6aWN0cWdRNFFWY2k0YWdOaWVRV3NFc0o5Yl9yREJRb29GR2wwZjI3Z0xhRi00TWNudUxxMW9zMm9GSVJBYnFhOFRMQXpGS0RFcllZR1AxUUFscUxDUnpmenJ2cTVGb0ZhNWZ4a0JlSmpCM2tPeERjV25xR1BKUFU0R3NIVTVfMlU3R1JSeDNsd093NDZXNHlSM1gxMzRKNzd3?oc=5",
-          "published": "Mon, 30 Nov 2026 03:47:40 GMT",
-          "subreddit": "facebook",
+          "title": "IREDA, HAL, BEL, MCX, BHEL, GMDC, Titagarh, GRSE, Vedanta, RVNL \u0915\u0947 Stock \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Vipul Singh - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LOUV2czRlX1RUTlVqd0pIcEhFWmNfdkE1MFFwbzlJaVU4VHMzeThNSG9UMWVOeUlDN2trc2FzN1VpN1Y2bjFkaUdiczFqaHR1OUltR1J3?oc=5",
+          "published": "Mon, 30 Nov 2026 14:30:30 GMT",
+          "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         },
         {
-          "title": "HDFC Bank \u0915\u093e \u092c\u0921\u093c\u093e \u0927\u092e\u093e\u0915\u093e! Market Cap \u092e\u0947\u0902 Bharti Airtel \u0915\u094b \u092a\u091b\u093e\u0921\u093c\u093e, \u20b913.2 \u0932\u093e\u0916 \u0915\u0930\u094b\u0921\u093c \u0915\u093e \u0915\u092e\u093e\u0932! - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DQWdlWUU4SHBuNlZhMFJTalB0Y19LZjVZakdCT1R2MnBWVmNfaVZmdTZsMHNSYVRsSXhsMk4zbHFvOXROaWlwQW9VZ19ZQjFFZUhOV2pR?oc=5",
-          "published": "Thu, 26 Nov 2026 09:26:44 GMT",
+          "title": "IREDA, Physicswallah, Urban Comp, HAL, BEL, Mazagon, Astra Micro Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902?Vipul Singh - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10Q2RDQWo4cVlzbkdkZHdjYU1wZU9tbjM1aVU4a0hJTWp0eUxabktZWWdWWFM5dXFFaUhiNUlUMjFfanV0ZGJ6MXEyS0NxNTJWUGVkZm1B?oc=5",
+          "published": "Tue, 01 Dec 2026 09:00:34 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
+      "name": "RVNL",
+      "mentions": 2,
+      "investor_mentions": 0,
+      "commentary_mentions": 2,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "IREDA, HAL, BEL, MCX, BHEL, GMDC, Titagarh, GRSE, Vedanta, RVNL \u0915\u0947 Stock \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Vipul Singh - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LOUV2czRlX1RUTlVqd0pIcEhFWmNfdkE1MFFwbzlJaVU4VHMzeThNSG9UMWVOeUlDN2trc2FzN1VpN1Y2bjFkaUdiczFqaHR1OUltR1J3?oc=5",
+          "published": "Mon, 30 Nov 2026 14:30:30 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Reliance Industries, BSE, Paytm, Axis Bank, Canara Bank, RVNL, SRF, PB Fintech Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91QTZDajF5QkRjLTVoZmgtQ3kxSmlFNHhwUHBnX2tjc05nbFg2ZXlnN29COTRQeElsWUp0Y3BKVjMxSUpTeTR1RUZKNjB4YWF5cjdSQ1pn?oc=5",
+          "published": "Fri, 27 Nov 2026 13:00:26 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
+      "name": "Axis Bank",
+      "mentions": 2,
+      "investor_mentions": 0,
+      "commentary_mentions": 2,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "Brokerage Report on Indian stock: Axis bank Stock | Zydus Lifesciences Share | Adani Energy - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54Ql9TX1lJTXNNcEFDRkdEeXNqXzFya3JMeklTLU91MDBLM0hyZTJBbDlraXhQbm5hYTdMUGdfcHpVcmxRdkkybURvck5ZcnQyV19OdE5R?oc=5",
+          "published": "Tue, 01 Dec 2026 03:44:09 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Reliance Industries, BSE, Paytm, Axis Bank, Canara Bank, RVNL, SRF, PB Fintech Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91QTZDajF5QkRjLTVoZmgtQ3kxSmlFNHhwUHBnX2tjc05nbFg2ZXlnN29COTRQeElsWUp0Y3BKVjMxSUpTeTR1RUZKNjB4YWF5cjdSQ1pn?oc=5",
+          "published": "Fri, 27 Nov 2026 13:00:26 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -340,6 +364,29 @@
       "sufficient": false
     },
     {
+      "name": "Bharti Airtel",
+      "mentions": 1,
+      "investor_mentions": 0,
+      "commentary_mentions": 1,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "HDFC Bank \u0915\u093e \u092c\u0921\u093c\u093e \u0927\u092e\u093e\u0915\u093e! Market Cap \u092e\u0947\u0902 Bharti Airtel \u0915\u094b \u092a\u091b\u093e\u0921\u093c\u093e, \u20b913.2 \u0932\u093e\u0916 \u0915\u0930\u094b\u0921\u093c \u0915\u093e \u0915\u092e\u093e\u0932! - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DQWdlWUU4SHBuNlZhMFJTalB0Y19LZjVZakdCT1R2MnBWVmNfaVZmdTZsMHNSYVRsSXhsMk4zbHFvOXROaWlwQW9VZ19ZQjFFZUhOV2pR?oc=5",
+          "published": "Thu, 26 Nov 2026 09:26:44 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
       "name": "BHEL",
       "mentions": 1,
       "investor_mentions": 0,
@@ -355,52 +402,6 @@
           "title": "IREDA, HAL, BEL, MCX, BHEL, GMDC, Titagarh, GRSE, Vedanta, RVNL \u0915\u0947 Stock \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Vipul Singh - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LOUV2czRlX1RUTlVqd0pIcEhFWmNfdkE1MFFwbzlJaVU4VHMzeThNSG9UMWVOeUlDN2trc2FzN1VpN1Y2bjFkaUdiczFqaHR1OUltR1J3?oc=5",
           "published": "Mon, 30 Nov 2026 14:30:30 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "IREDA",
-      "mentions": 1,
-      "investor_mentions": 0,
-      "commentary_mentions": 1,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "IREDA, HAL, BEL, MCX, BHEL, GMDC, Titagarh, GRSE, Vedanta, RVNL \u0915\u0947 Stock \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Vipul Singh - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LOUV2czRlX1RUTlVqd0pIcEhFWmNfdkE1MFFwbzlJaVU4VHMzeThNSG9UMWVOeUlDN2trc2FzN1VpN1Y2bjFkaUdiczFqaHR1OUltR1J3?oc=5",
-          "published": "Mon, 30 Nov 2026 14:30:30 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "Jio Financial",
-      "mentions": 1,
-      "investor_mentions": 0,
-      "commentary_mentions": 1,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "Swiggy, BSE, NSE, Jio Financial, TCS, RIL, HDFC Bank \u0915\u0947 \u0936\u0947\u092f\u0930\u094b\u0902 \u092a\u0930 \u0930\u093e\u092f - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEOHlUTVcyWTk3Q0R1N2tVV1RfaXZxcERWMW9SYUJGV3RpbkN2TWY5VjEzdnVBdGFGaVdvUU9ET0NxcThuRXpFVVRqeGlrWU93RnIxWWNB?oc=5",
-          "published": "Thu, 26 Nov 2026 12:30:14 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -432,70 +433,24 @@
       "sufficient": false
     },
     {
-      "name": "IRFC",
+      "name": "Yes Bank",
       "mentions": 1,
-      "investor_mentions": 0,
-      "commentary_mentions": 1,
-      "commentary_bullish": 1,
+      "investor_mentions": 1,
+      "commentary_mentions": 0,
+      "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
       "bearish": 0,
-      "neutral": 0,
+      "neutral": 1,
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "Here are 15 listed companies trading below \u20b9100 that are known for paying dividends, including IRFC, NBCC, NHPC, NMDC, SJVN and Bank of Maharashtra. However, a low share price doesn\u2019t automatically mean a stock is undervalued. Investors should als - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qV3dNYzNQbEp6NnpaNU9Ec05jU3YzU2RKb1MwNDRsY0pOQWFIYUlYeUpxZ3VXQU5kQWJNLV90Y2NYcG1oSjNqNEpuNUpJRFo0emc?oc=5",
-          "published": "Sat, 28 Nov 2026 08:12:37 GMT",
-          "subreddit": "instagram",
-          "sentiment": "bullish",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "NHPC",
-      "mentions": 1,
-      "investor_mentions": 0,
-      "commentary_mentions": 1,
-      "commentary_bullish": 1,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "Here are 15 listed companies trading below \u20b9100 that are known for paying dividends, including IRFC, NBCC, NHPC, NMDC, SJVN and Bank of Maharashtra. However, a low share price doesn\u2019t automatically mean a stock is undervalued. Investors should als - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qV3dNYzNQbEp6NnpaNU9Ec05jU3YzU2RKb1MwNDRsY0pOQWFIYUlYeUpxZ3VXQU5kQWJNLV90Y2NYcG1oSjNqNEpuNUpJRFo0emc?oc=5",
-          "published": "Sat, 28 Nov 2026 08:12:37 GMT",
-          "subreddit": "instagram",
-          "sentiment": "bullish",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "NBCC",
-      "mentions": 1,
-      "investor_mentions": 0,
-      "commentary_mentions": 1,
-      "commentary_bullish": 1,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "Here are 15 listed companies trading below \u20b9100 that are known for paying dividends, including IRFC, NBCC, NHPC, NMDC, SJVN and Bank of Maharashtra. However, a low share price doesn\u2019t automatically mean a stock is undervalued. Investors should als - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qV3dNYzNQbEp6NnpaNU9Ec05jU3YzU2RKb1MwNDRsY0pOQWFIYUlYeUpxZ3VXQU5kQWJNLV90Y2NYcG1oSjNqNEpuNUpJRFo0emc?oc=5",
-          "published": "Sat, 28 Nov 2026 08:12:37 GMT",
-          "subreddit": "instagram",
-          "sentiment": "bullish",
-          "evidence_type": "market_commentary"
+          "title": "Any thoughts on manika and yes bank? - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaUM5MDhzdVBHOURzYnZPVFY2SnlreTR2WFZLdlYwQlZ5SkFLaDdKLW1nN2kxTjZiaXNRUFhFY1VwU3BmejRpT014ZWwxeHpMbm13LWhJNmtZdVRHTzVlTnMwR0Nwb19kdGRiMTZBMkVoVENxNkl6RWwzNzdQY0J6bXdESmV5ZmlaNWF0a0FoUWVPdnlJR2dURV9TN3g?oc=5",
+          "published": "Tue, 01 Dec 2026 05:31:11 GMT",
+          "subreddit": "indexed_reddit",
+          "sentiment": "neutral",
+          "evidence_type": "investor_discussion"
         }
       ],
       "sufficient": false
@@ -540,52 +495,6 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91QTZDajF5QkRjLTVoZmgtQ3kxSmlFNHhwUHBnX2tjc05nbFg2ZXlnN29COTRQeElsWUp0Y3BKVjMxSUpTeTR1RUZKNjB4YWF5cjdSQ1pn?oc=5",
           "published": "Fri, 27 Nov 2026 13:00:26 GMT",
           "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "Axis Bank",
-      "mentions": 1,
-      "investor_mentions": 0,
-      "commentary_mentions": 1,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "Reliance Industries, BSE, Paytm, Axis Bank, Canara Bank, RVNL, SRF, PB Fintech Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91QTZDajF5QkRjLTVoZmgtQ3kxSmlFNHhwUHBnX2tjc05nbFg2ZXlnN29COTRQeElsWUp0Y3BKVjMxSUpTeTR1RUZKNjB4YWF5cjdSQ1pn?oc=5",
-          "published": "Fri, 27 Nov 2026 13:00:26 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "Kotak Bank",
-      "mentions": 1,
-      "investor_mentions": 0,
-      "commentary_mentions": 1,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "#OpeningBell: Sensex rallies over 700 pts, Nifty above 25,700; Kotak Bank, Bharti Airtel rise up to 2% #ETMarkets https://m.economictimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-bse-share-price-30-nove - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRUJRMmJ4YVN0dzVLcF9vcDZOdEowTTA3ckM0V1c1OVE1eU15YmFkOWoyQWJ4YkQwcERkdzl6aWN0cWdRNFFWY2k0YWdOaWVRV3NFc0o5Yl9yREJRb29GR2wwZjI3Z0xhRi00TWNudUxxMW9zMm9GSVJBYnFhOFRMQXpGS0RFcllZR1AxUUFscUxDUnpmenJ2cTVGb0ZhNWZ4a0JlSmpCM2tPeERjV25xR1BKUFU0R3NIVTVfMlU3R1JSeDNsd093NDZXNHlSM1gxMzRKNzd3?oc=5",
-          "published": "Mon, 30 Nov 2026 03:47:40 GMT",
-          "subreddit": "facebook",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         }
@@ -714,6 +623,20 @@
       "sufficient": false
     },
     {
+      "name": "Jio Financial",
+      "mentions": 0,
+      "investor_mentions": 0,
+      "commentary_mentions": 0,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [],
+      "sufficient": false
+    },
+    {
       "name": "Trent",
       "mentions": 0,
       "investor_mentions": 0,
@@ -770,20 +693,6 @@
       "sufficient": false
     },
     {
-      "name": "Yes Bank",
-      "mentions": 0,
-      "investor_mentions": 0,
-      "commentary_mentions": 0,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [],
-      "sufficient": false
-    },
-    {
       "name": "Suzlon Energy",
       "mentions": 0,
       "investor_mentions": 0,
@@ -799,6 +708,48 @@
     },
     {
       "name": "JP Power",
+      "mentions": 0,
+      "investor_mentions": 0,
+      "commentary_mentions": 0,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [],
+      "sufficient": false
+    },
+    {
+      "name": "IRFC",
+      "mentions": 0,
+      "investor_mentions": 0,
+      "commentary_mentions": 0,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [],
+      "sufficient": false
+    },
+    {
+      "name": "NHPC",
+      "mentions": 0,
+      "investor_mentions": 0,
+      "commentary_mentions": 0,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [],
+      "sufficient": false
+    },
+    {
+      "name": "NBCC",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
@@ -897,6 +848,20 @@
     },
     {
       "name": "Bank of Baroda",
+      "mentions": 0,
+      "investor_mentions": 0,
+      "commentary_mentions": 0,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [],
+      "sufficient": false
+    },
+    {
+      "name": "Kotak Bank",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
