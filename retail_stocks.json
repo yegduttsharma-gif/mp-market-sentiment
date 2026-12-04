@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-04T07:26:19.493021+00:00",
+  "collected_at": "2026-12-04T16:11:36.476286+00:00",
   "method": "explicit_forward_looking_retail_opinion_v16_dedup",
   "sources": [
     "https://www.reddit.com/r/IndianStockMarket/new/.rss?limit=100",
@@ -17,45 +17,44 @@
     "HTTPError: HTTP Error 429: Too Many Requests",
     "HTTPError: HTTP Error 429: Too Many Requests",
     "HTTPError: HTTP Error 429: Too Many Requests",
-    "HTTPError: HTTP Error 429: Too Many Requests",
-    "Indexed search HTTPError"
+    "HTTPError: HTTP Error 429: Too Many Requests"
   ],
   "coverage": "Expanded direct Reddit and Discourse RSS plus search-indexed titles, with a seven-day freshness filter. Indexed platform labels are inferred from publisher titles, not verified platform API access. Coverage varies sharply and is not a representative poll.",
-  "posts_collected": 636,
+  "posts_collected": 540,
   "source_counts": {
-    "tradingqna": 28,
-    "valuepickr": 10,
-    "indexed_reddit": 219,
-    "youtube": 194,
+    "tradingqna": 26,
+    "valuepickr": 9,
+    "indexed_reddit": 127,
+    "youtube": 195,
     "instagram": 100,
-    "facebook": 85,
-    "total_unique": 636
+    "facebook": 83,
+    "total_unique": 540
   },
   "direct_feed_health": {
     "tradingqna": {
       "status": "ok",
-      "recent_items": 24
+      "recent_items": 22
     },
     "valuepickr": {
       "status": "ok",
-      "recent_items": 8
+      "recent_items": 7
     },
     "valuepickr_top": {
       "status": "ok",
-      "recent_items": 8
+      "recent_items": 6
     },
     "tradingqna_active": {
       "status": "ok",
-      "recent_items": 24
+      "recent_items": 22
     }
   },
   "status": "available",
   "stocks": [
     {
       "name": "Tata Motors",
-      "mentions": 7,
+      "mentions": 6,
       "investor_mentions": 0,
-      "commentary_mentions": 7,
+      "commentary_mentions": 6,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
@@ -72,25 +71,9 @@
           "evidence_type": "market_commentary"
         },
         {
-          "title": "Tata Motors PV Share Price: TMPV \u092e\u0947\u0902 Long Term \u0915\u0940 \u0916\u0930\u0940\u0926\u093e\u0930\u0940, \u0915\u094d\u092f\u093e \u0915\u0930\u0928\u093e \u091a\u093e\u0939\u093f\u090f \u0928\u093f\u0935\u0947\u0936\u0915 \u0915\u094b? | Business - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VOXNaR0NTN3llclUxSXhfdzRISm40a3dBWGJrdEF6Q1FmZGF0eWc1by1na0ZzM2toRm5EdS1aeV9JalZGdDIzYjZuTl9TOUYxU2Q2aTNn?oc=5",
-          "published": "Fri, 27 Nov 2026 08:45:02 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
           "title": "TATA Motors CV | Stocks in News | Investment | Returns | Sectors in Focus | Business News | Updates - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GN2xJRkNXeGFtQk1ucFFCNW01U016MHAyM3NRSVNFZVUxelVpU3ZqeGpEbnd5Vms5QXpYVHpDV1NxRUY1SEczWHdvcDVkUGNHNTl5SkRn?oc=5",
           "published": "Tue, 01 Dec 2026 07:22:45 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Should You Sell Tata Motors Before It's Too Late? Watch THIS First #tata - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fY29wWGpqdnBPSlFJTnBfaVlobjM4VV9NNDVkLUdJT2F4bWRKek1jSG83amVDS1premd6eFFGd2dDSXJjalJHMGdaY3JTNno4N0pKM0ZB?oc=5",
-          "published": "Fri, 27 Nov 2026 13:20:57 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -104,17 +87,25 @@
           "evidence_type": "market_commentary"
         },
         {
-          "title": "Tata Motors Stock Crash: From \u20b91,179 to \u20b9262 \u2013 What Went Wrong? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOUlpObkM3Y2J6VzNnTGthLWNBUHlVaHpzdG5Kc1BObjJmZFVCV09BdGtFVmVEYUMxY0hoQnFUSjRnM0hkSVItZXBCSXhCN0JvWndwVnln?oc=5",
-          "published": "Fri, 27 Nov 2026 11:55:34 GMT",
+          "title": "Tata Motors Passenger Veh (TMPV) - Valuation Explained | Stock Analysis & Future Forecast for FY30 - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzU09qRXNmXzF3RkxDLWp2Z1hmU2tySG16VEgxS3BWY1ZHZWNBNnlfczN0N0FSTWF1Tjh6Mk1KN2ZFdkZVQlQwM2xVa2lXT3FRWnVUdDFn?oc=5",
+          "published": "Fri, 04 Dec 2026 13:59:05 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         },
         {
-          "title": "Tata Motors Share \u2013 \u0915\u093f\u0938\u0915\u0940 Growth \u091c\u094d\u092f\u093e\u0926\u093e? Long term analysis - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BRWdQeWl0bHg1T0tUTHFfWVcwM3NGS1BlOXNxaUdKbU8yTWVZTl9hV2NxbmRScV9EeWZfUktEdUd6RE9OSFgtSlpyLW1FN053bWMwOHN3?oc=5",
-          "published": "Fri, 27 Nov 2026 12:30:36 GMT",
+          "title": "Ashok Leyland vs Tata Motors: Why Ashok Leyland Gets a Valuation Premium - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2MU1lcjB4ZXNJSW9wSHhfVTZ1NTVHOTVpdGVCVXBaaWdOdmhRVzk4ZnYyLXU0UVNxT1JFY0oyY2NIRlpDbWxFbXlMZVN1OGplbllB?oc=5",
+          "published": "Fri, 04 Dec 2026 07:15:00 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "BSE, Tata Motors, Shipping Corporation of India, SAIL, Nuvoco Vistas, IIFL Finance Share - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CaHM4NVRHdW9MTzhQZzU0WVJCX1hOYkRRd1g3QlVQVWlaNFoyaTEyZDZZcGpsU1lpakZtSHB2dklUd0QxMGhkSHRxSjZSbVcwOHV3SGNB?oc=5",
+          "published": "Tue, 01 Dec 2026 10:30:11 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -135,9 +126,9 @@
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "Stock Insights: IT Stocks, Reliance \u0914\u0930 HDFC Bank \u092e\u0947\u0902 \u0915\u092c \u0932\u094c\u091f\u0947\u0917\u0940 \u0924\u0947\u091c\u0940? | Anil Singhvi - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yRldxb29oanoyTUdEcFkwUFFDWEd6NER4TUdSRzJFZ014R1JvVUQ1bnJrRkUxOGl6X0xCUHBuOTNlZ1l4djhWNDZBMm9pQ2RfZHpMaEJB?oc=5",
-          "published": "Thu, 03 Dec 2026 03:08:37 GMT",
+          "title": "Stock Market Live: RIL, Trent, PayTM, Divis Labs, HAL, SAIL, HDFC Bank \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DNXptUjU3OENRdkt2Q0tqUTU4YlVmODRVTm9tbUQxclUzNllzWjN2ellCMjVOa1pRZnlOa25xaVRaWDNmQVRFM01GWEEtNndfb3RVbS1n?oc=5",
+          "published": "Thu, 03 Dec 2026 00:30:37 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -179,9 +170,9 @@
     },
     {
       "name": "Suzlon Energy",
-      "mentions": 3,
+      "mentions": 5,
       "investor_mentions": 0,
-      "commentary_mentions": 3,
+      "commentary_mentions": 5,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
@@ -189,14 +180,6 @@
       "neutral": 0,
       "bullish_pct": null,
       "evidence": [
-        {
-          "title": "Suzlon, MCX, BSE, Jio Platform, HAL, BEL, FirstCry, Urban Comp. \u0915\u0947 Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Vipul Singh - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VeEktMHBGNDVFdkVUVEloR0VtZ1E2TVE2SzNGTUpueFNBT1lmV2lHVlpBS2xRa0VZWFhuS0Joc19TM1dtYTREYmFEd1NTeHAzNGhCRF93?oc=5",
-          "published": "Thu, 03 Dec 2026 14:30:00 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
         {
           "title": "Suzlon Stock Crashed 40%! Is Its Comeback Over? - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvNE1SYnpNRkJ0Q3EyVExCTHoycERiRHA4ZkxQZ0Y3M0s5cFczaXdwSTlSaERvYWlnMDl6cWlOckQ2RGdHRGs2bkx0ckF1RG5qLTRQYmR3?oc=5",
@@ -206,9 +189,33 @@
           "evidence_type": "market_commentary"
         },
         {
-          "title": "Suzlon, Astra Micro, GROWW, Urban Comp., Cupid, VMM, Apollo Mic \u0915\u0947 Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Vipul Singh - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4Y3Vzd2lxcjBkVktsVzNDNGszWk4xOXVadk9ZekFkbWVBc1ZKSmdmamYwazRPVVVjRjVOY2wtOE5FUUxkSkRkZnFXU21ZeHFUNVp4NldR?oc=5",
-          "published": "Mon, 30 Nov 2026 11:30:14 GMT",
+          "title": "Stock Market LIVE | Suzlon, SpiceJet, KSH, IEX, Paras, INOX India, Dr. Reddy's share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZaTF6ZTltY0c4SDNreldWcUFyZHhoM081TVpQZjRLUGd1QVRUa3pxTnNTSlFqQ3Bqb3JTME4zTHdGcUNPdkRUWjJSYnBBOFN0YlRJZjF3?oc=5",
+          "published": "Fri, 04 Dec 2026 04:37:55 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Suzlon Energy Share Price: \u20b956 \u0915\u0947 \u092d\u093e\u0935 \u092a\u0930 Suzlon \u0915\u0947 2000 \u0936\u0947\u092f\u0930 \u0916\u0930\u0940\u0926 \u0932\u093f\u090f, \u0905\u092c \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902 \u0928\u093f\u0935\u0947\u0936\u0915? | ETNS - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CRWo2TjA0Y3docno2ZlFmWUFidW4wM1pva28ycE9ndEhRZ2ZrRkhPZHhmdjlfajNJZXJ1ZTZVZlhfVm05anNzT3dla3BKeEFjSFdUUFN3?oc=5",
+          "published": "Tue, 01 Dec 2026 14:30:30 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Suzlon, Firstcry, Urban Company, Netweb, Angel One, MCX, BSE, HAL Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Vipul Singh - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zczRhaUs4U3VCd2JqNFlFVlc4N2t1ZWRheGJSSUpSeC1ZcGJDR0dVWGpxZnBpcERDX1NlRVlVbjFjMl9WVGROWTVqQkZlZHcyZVlVR0hB?oc=5",
+          "published": "Thu, 03 Dec 2026 07:31:31 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "IREDA, SUZLON, OLA, PARAS, PNB, ADANI POWER, NSE, BSE, INOX India Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Vipul Singh - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1cDFJaVZlM2ZrdXFwUm5NY25JeDJFa0pkaVdpcHVqM2hLUVZTLTNndjNJWjFFRDdCemVNTlhQSmN0ZG5KVXpLb3RBNDZWRFZuQTdrT1N3?oc=5",
+          "published": "Fri, 04 Dec 2026 11:30:07 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -217,24 +224,24 @@
       "sufficient": false
     },
     {
-      "name": "Reliance Industries",
+      "name": "ICICI Bank",
       "mentions": 1,
-      "investor_mentions": 0,
-      "commentary_mentions": 1,
+      "investor_mentions": 1,
+      "commentary_mentions": 0,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
       "bearish": 0,
-      "neutral": 0,
+      "neutral": 1,
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "Reliance Industries Stock Analysis: The Big Picture for the Next 5 Years - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10eWt1UW5EQ3lQRHFZNmdGcjJldHRGbkljOFdkc0RUSzUzbGJWUXNWWFQwVExfRWl0NWE3ajMyYzBPck14MUpBODFOQzEzSVN0MHlKdnJB?oc=5",
-          "published": "Sun, 29 Nov 2026 13:00:37 GMT",
-          "subreddit": "youtube",
+          "title": "155 of 178 active equity funds own ICICI Bank. Check your fund overlap ! - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUkc5dmtyMk9tUlhGWklNMHBpOGNPTEp6MHhjWG9GcnBXYUZNOTN6MWNRSHZwLWdmT1ZSQnp3dmo5MVBfZXBHOVRiRU1Cbm5peXl6TzJob2JLSmlNbjlDOEtqQUNtRWFSZFRjU1VBRERJTVlRUlpJdURUSVRFX3k2MldRSE0zS2g1cktGN2ZCZ0tJWWxVdFlJQkVTQWtCaTUxN2hDM0RyUHdzUQ?oc=5",
+          "published": "Fri, 04 Dec 2026 11:28:54 GMT",
+          "subreddit": "indexed_reddit",
           "sentiment": "neutral",
-          "evidence_type": "market_commentary"
+          "evidence_type": "investor_discussion"
         }
       ],
       "sufficient": false
@@ -263,29 +270,6 @@
       "sufficient": false
     },
     {
-      "name": "Infosys",
-      "mentions": 1,
-      "investor_mentions": 0,
-      "commentary_mentions": 1,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "Anuj Singhal: Banking Stocks \u092e\u0947\u0902 \u0916\u0930\u0940\u0926\u093e\u0930\u0940 \u0915\u093e \u092e\u094c\u0915\u093e? ZYDUS LIFE | INFOSYS | Editor's Take | \u0906\u091c \u0915\u093e \u0926\u093e\u0902\u0935 - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51U0hyLS16ZDI5UUdJRjJLWGlSb0djS3FwMFMtR2NJaW5wcWp4cXItQXprbWpXS19qVlBTd0JrNHQzNkZpS3BYVnpYWWJPbmkzZWJCaVFR?oc=5",
-          "published": "Tue, 01 Dec 2026 03:35:58 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
       "name": "Bharti Airtel",
       "mentions": 1,
       "investor_mentions": 0,
@@ -302,6 +286,29 @@
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRUJRMmJ4YVN0dzVLcF9vcDZOdEowTTA3ckM0V1c1OVE1eU15YmFkOWoyQWJ4YkQwcERkdzl6aWN0cWdRNFFWY2k0YWdOaWVRV3NFc0o5Yl9yREJRb29GR2wwZjI3Z0xhRi00TWNudUxxMW9zMm9GSVJBYnFhOFRMQXpGS0RFcllZR1AxUUFscUxDUnpmenJ2cTVGb0ZhNWZ4a0JlSmpCM2tPeERjV25xR1BKUFU0R3NIVTVfMlU3R1JSeDNsd093NDZXNHlSM1gxMzRKNzd3?oc=5",
           "published": "Mon, 30 Nov 2026 03:47:40 GMT",
           "subreddit": "facebook",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
+      "name": "IREDA",
+      "mentions": 1,
+      "investor_mentions": 0,
+      "commentary_mentions": 1,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "IREDA, SUZLON, OLA, PARAS, PNB, ADANI POWER, NSE, BSE, INOX India Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Vipul Singh - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1cDFJaVZlM2ZrdXFwUm5NY25JeDJFa0pkaVdpcHVqM2hLUVZTLTNndjNJWjFFRDdCemVNTlhQSmN0ZG5KVXpLb3RBNDZWRFZuQTdrT1N3?oc=5",
+          "published": "Fri, 04 Dec 2026 11:30:07 GMT",
+          "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         }
@@ -344,9 +351,9 @@
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "Stock Insights: Paytm, Lenskart, Meesho \u092e\u0947\u0902 Block Deals \u0915\u093e \u0927\u092e\u093e\u0915\u093e! \u0915\u093f\u0928 \u0936\u0947\u092f\u0930\u094b\u0902 \u092e\u0947\u0902 \u092c\u0921\u093c\u093e Action? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqaGFoeXZ6cDRubHV3WjIxdERod3NDRVpCd1JiQUkxdDNvS3RTTXMwZU9LYWhYTG1CazdGa3lHSzVDOGNPMnZpOEJROF9sMUVrX21nX3BR?oc=5",
-          "published": "Wed, 02 Dec 2026 03:17:19 GMT",
+          "title": "Stock Market Live: RIL, Trent, PayTM, Divis Labs, HAL, SAIL, HDFC Bank \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DNXptUjU3OENRdkt2Q0tqUTU4YlVmODRVTm9tbUQxclUzNllzWjN2ellCMjVOa1pRZnlOa25xaVRaWDNmQVRFM01GWEEtNndfb3RVbS1n?oc=5",
+          "published": "Thu, 03 Dec 2026 00:30:37 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -378,7 +385,7 @@
       "sufficient": false
     },
     {
-      "name": "NHPC",
+      "name": "Adani Power",
       "mentions": 1,
       "investor_mentions": 0,
       "commentary_mentions": 1,
@@ -390,9 +397,9 @@
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "Foodlinks IPO | Jio Platform, BEL, Shakti Pumps, NHPC share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902?| Stock Market LIVE - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iU2tKYktaZUg1MzRfUm1LMktEc2k5dXpNeHJ6OHl5RWFnRXREcERLYjNtem1GWFphdnJoOFIyeEdRLUNwX21KTWxJa1plbzdNQjJqX21R?oc=5",
-          "published": "Thu, 03 Dec 2026 07:34:28 GMT",
+          "title": "IREDA, SUZLON, OLA, PARAS, PNB, ADANI POWER, NSE, BSE, INOX India Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Vipul Singh - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1cDFJaVZlM2ZrdXFwUm5NY25JeDJFa0pkaVdpcHVqM2hLUVZTLTNndjNJWjFFRDdCemVNTlhQSmN0ZG5KVXpLb3RBNDZWRFZuQTdrT1N3?oc=5",
+          "published": "Fri, 04 Dec 2026 11:30:07 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -470,29 +477,6 @@
       "sufficient": false
     },
     {
-      "name": "Polycab",
-      "mentions": 1,
-      "investor_mentions": 0,
-      "commentary_mentions": 1,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "\ud83d\udcc8 Top 10 Brokerage Buy Picks are here! \ud83d\ude80 Big brokerages have shared their latest stock recommendations, with potential upside ranging from 15% to 50%+. Welspun Corp, Aarti Industries, Tata Steel, Polycab, Coforge, Divi\u2019s Labs and more stocks are on the l - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbGlTMjk0RVdrSk82YVhadnF3SGhsb0V1SGRod1NzN2tuaGRTeTZhR1ozdXdrdWdxMGJPSXh2YnZHNGpnblAyRGstcEQzbmZybFhCSGNtNmNkMmZERWYwTVl1NmNzQjJIcmtPZ2ZadXptbzFkWHR0SXNqMm9VMVFZdmZ5alhyUUVuZHphaHR4NGpJZV93SkJyUENQRXA5Y2EyampadmhiM052clI3V3hkY3BMMEo5eEJOTFV5NVZETUZfUkJWUzQzX2cwNWwzeWVFUHBtM29wemxJdmc?oc=5",
-          "published": "Mon, 30 Nov 2026 02:32:41 GMT",
-          "subreddit": "facebook",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
       "name": "Indian Hotels",
       "mentions": 1,
       "investor_mentions": 0,
@@ -516,7 +500,7 @@
       "sufficient": false
     },
     {
-      "name": "ICICI Bank",
+      "name": "Reliance Industries",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
@@ -531,6 +515,20 @@
     },
     {
       "name": "Tata Consultancy Services",
+      "mentions": 0,
+      "investor_mentions": 0,
+      "commentary_mentions": 0,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [],
+      "sufficient": false
+    },
+    {
+      "name": "Infosys",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
@@ -587,20 +585,6 @@
     },
     {
       "name": "BHEL",
-      "mentions": 0,
-      "investor_mentions": 0,
-      "commentary_mentions": 0,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [],
-      "sufficient": false
-    },
-    {
-      "name": "IREDA",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
@@ -740,6 +724,20 @@
       "sufficient": false
     },
     {
+      "name": "NHPC",
+      "mentions": 0,
+      "investor_mentions": 0,
+      "commentary_mentions": 0,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [],
+      "sufficient": false
+    },
+    {
       "name": "NBCC",
       "mentions": 0,
       "investor_mentions": 0,
@@ -769,20 +767,6 @@
     },
     {
       "name": "JSW Energy",
-      "mentions": 0,
-      "investor_mentions": 0,
-      "commentary_mentions": 0,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [],
-      "sufficient": false
-    },
-    {
-      "name": "Adani Power",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
@@ -1077,6 +1061,20 @@
     },
     {
       "name": "Persistent Systems",
+      "mentions": 0,
+      "investor_mentions": 0,
+      "commentary_mentions": 0,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [],
+      "sufficient": false
+    },
+    {
+      "name": "Polycab",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
