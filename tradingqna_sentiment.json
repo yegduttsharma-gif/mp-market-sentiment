@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-03T11:52:12.397173+00:00",
+  "collected_at": "2026-12-04T02:03:28.082948+00:00",
   "platform": "TradingQnA",
   "method": "public_forum_expanded_stock_search_unique_author_v3",
   "source_health": {
@@ -33,12 +33,12 @@
         "topics": 50
       },
       "icici bank": {
-        "status": "ok",
-        "topics": 50
-      },
-      "tcs": {
         "status": "unavailable",
         "error": "HTTPError"
+      },
+      "tcs": {
+        "status": "ok",
+        "topics": 50
       },
       "infosys": {
         "status": "ok",
@@ -58,7 +58,7 @@
     "NIFTY 50": {
       "bullish": 1,
       "bearish": 0,
-      "neutral": 56,
+      "neutral": 32,
       "directional": 1,
       "independent_authors": 1,
       "conflicting_authors_excluded": 0,
@@ -97,6 +97,6 @@
       "evidence": []
     }
   },
-  "posts_checked": 135,
+  "posts_checked": 112,
   "status": "collected"
 }
