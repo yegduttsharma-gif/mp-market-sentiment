@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-05T21:20:36.326185+00:00",
+  "collected_at": "2026-12-05T21:26:47.026253+00:00",
   "method": "explicit_forward_looking_retail_opinion_v16_dedup",
   "sources": [
     "https://www.reddit.com/r/IndianStockMarket/new/.rss?limit=100",
@@ -17,19 +17,18 @@
     "HTTPError: HTTP Error 429: Too Many Requests",
     "HTTPError: HTTP Error 429: Too Many Requests",
     "HTTPError: HTTP Error 429: Too Many Requests",
-    "HTTPError: HTTP Error 429: Too Many Requests",
-    "Indexed search HTTPError"
+    "HTTPError: HTTP Error 429: Too Many Requests"
   ],
   "coverage": "Expanded direct Reddit and Discourse RSS plus search-indexed titles, with a seven-day freshness filter. Indexed platform labels are inferred from publisher titles, not verified platform API access. Coverage varies sharply and is not a representative poll.",
-  "posts_collected": 534,
+  "posts_collected": 538,
   "source_counts": {
     "tradingqna": 33,
-    "valuepickr": 9,
-    "indexed_reddit": 115,
+    "valuepickr": 10,
+    "indexed_reddit": 117,
+    "youtube": 194,
     "instagram": 100,
     "facebook": 84,
-    "youtube": 193,
-    "total_unique": 534
+    "total_unique": 538
   },
   "direct_feed_health": {
     "tradingqna": {
@@ -323,10 +322,41 @@
           "evidence_type": "market_commentary"
         },
         {
-          "title": "Stocks near 52-week low: Tata Steel, ONGC and Coal India are trading close to their yearly lows. Check key support and resistance levels and what technical analysts expect next. READ HERE: https://www.financialexpress.com/market/tata-steel-to-coal-india- - Facebook",
+          "title": "Stocks near 52-week low: Tata Steel, ONGC and Coal India are trading close to their yearly lows. Check key support and resistance levels and what technical analysts expect next. READ HERE:  https://www.financialexpress.com/market/tata-steel-to-coal-india-3-nifty-stocks-near-52-week-lowswhy-analysts-urge-caution-now-4399439/?utm_term=Autofeed&utm_medium=Echobox&utm_source=Facebook#Echobox=1796176047 - Facebook",
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdWZwMUJJRVN6dkZDclptZXViX25NM0lOVWdMUDVHS3plbC00M2tzYXFUTDB2Qi1weVpwTGsxRDhoU2VwMWNYamJjQ0lxWGJSWFNVal9DS1FjZ2lWcXAtQ0xtQnJJMHFDbFVzQzdDVTFQV3B1YzduaUJPVUlGNldwVEpMZzdHWjIyVmtHcFRTM3RNM0ZDNWRmYUNIbk5ZcnJmVTRZU2RsRU9qTVNCaXNjNGo5eU9HRTVDWmdJRi1iN3FvUUhnSi15Y2s2d21GSDVKc0E3SWlSbWg4VE5mWFlvODVTWQ?oc=5",
           "published": "Wed, 02 Dec 2026 02:26:45 GMT",
           "subreddit": "facebook",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
+      "name": "Paytm",
+      "mentions": 2,
+      "investor_mentions": 0,
+      "commentary_mentions": 2,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "#MintMarkets | Indian stock market benchmark indices, the Sensex and Nifty 50, are likely to open higher on Thursday, 3 December, amid broadly positive global cues.\n\nTop stocks to watch today \ud83d\udcc8\nhttps://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-bse-jio-platforms-paytm-ntpc-meesho-lenskart-and-11-others-in-focus-on-3-december-11796264763951.html - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVTY4dVltVFlHYzB2SXdiQWdMUXN1TmE4NDhBTEU4LXJGd0RSVWFTRDNXX3hNRlBkZFdXUGw2U0F5em15bXZwUWF1VFhuWUMzSk1RcUdVdnpla0tlSVd4X2FzS3dwTUJ0WEFKUnNmUFl5RHpGTW1sWlJxZjZPc2w2TG9uWHRPT29xMEtvdGMtZjY3VU95NmNVblA2eGdIQ3lyUlAwYnN4R1FucmRBWHFEeHV1Slk3Nm5zU2hSZzdiWjVLRUFzUjlhdXBpNHJaTVNHMWhZcWZ3?oc=5",
+          "published": "Thu, 03 Dec 2026 03:38:30 GMT",
+          "subreddit": "facebook",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "HDFC Bank, NSE, Paytm, Lenskart, HEG, Tata Steel, Welspun Corp. \u0915\u0947 Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Vipul Singh - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XLTE5dF9mVUZDSGxKOW1SZTlydWgtODJCRVNIamVWZno1Z2t3SkZOVmh3V3VtOFVlejkyYTFvWUt5Wng1VENiMnJEdk9fSV9vVnZKWVFn?oc=5",
+          "published": "Wed, 02 Dec 2026 11:30:25 GMT",
+          "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         }
@@ -535,29 +565,6 @@
       "sufficient": false
     },
     {
-      "name": "Paytm",
-      "mentions": 1,
-      "investor_mentions": 0,
-      "commentary_mentions": 1,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "HDFC Bank, NSE, Paytm, Lenskart, HEG, Tata Steel, Welspun Corp. \u0915\u0947 Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Vipul Singh - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XLTE5dF9mVUZDSGxKOW1SZTlydWgtODJCRVNIamVWZno1Z2t3SkZOVmh3V3VtOFVlejkyYTFvWUt5Wng1VENiMnJEdk9fSV9vVnZKWVFn?oc=5",
-          "published": "Wed, 02 Dec 2026 11:30:25 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
       "name": "Yes Bank",
       "mentions": 1,
       "investor_mentions": 1,
@@ -639,7 +646,7 @@
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "Stocks near 52-week low: Tata Steel, ONGC and Coal India are trading close to their yearly lows. Check key support and resistance levels and what technical analysts expect next. READ HERE: https://www.financialexpress.com/market/tata-steel-to-coal-india- - Facebook",
+          "title": "Stocks near 52-week low: Tata Steel, ONGC and Coal India are trading close to their yearly lows. Check key support and resistance levels and what technical analysts expect next. READ HERE:  https://www.financialexpress.com/market/tata-steel-to-coal-india-3-nifty-stocks-near-52-week-lowswhy-analysts-urge-caution-now-4399439/?utm_term=Autofeed&utm_medium=Echobox&utm_source=Facebook#Echobox=1796176047 - Facebook",
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdWZwMUJJRVN6dkZDclptZXViX25NM0lOVWdMUDVHS3plbC00M2tzYXFUTDB2Qi1weVpwTGsxRDhoU2VwMWNYamJjQ0lxWGJSWFNVal9DS1FjZ2lWcXAtQ0xtQnJJMHFDbFVzQzdDVTFQV3B1YzduaUJPVUlGNldwVEpMZzdHWjIyVmtHcFRTM3RNM0ZDNWRmYUNIbk5ZcnJmVTRZU2RsRU9qTVNCaXNjNGo5eU9HRTVDWmdJRi1iN3FvUUhnSi15Y2s2d21GSDVKc0E3SWlSbWg4VE5mWFlvODVTWQ?oc=5",
           "published": "Wed, 02 Dec 2026 02:26:45 GMT",
           "subreddit": "facebook",
@@ -685,7 +692,7 @@
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "\ud83d\udcc8 Top 10 Brokerage Buy Picks are here! \ud83d\ude80 Big brokerages have shared their latest stock recommendations, with potential upside ranging from 15% to 50%+. Welspun Corp, Aarti Industries, Tata Steel, Polycab, Coforge, Divi\u2019s Labs and more stocks are on the l - Facebook",
+          "title": "\ud83d\udcc8 Top 10 Brokerage Buy Picks are here! \ud83d\ude80\n\nBig brokerages have shared their latest stock recommendations, with potential upside ranging from 15% to 50%+.\n\nWelspun Corp, Aarti Industries, Tata Steel, Polycab, Coforge, Divi\u2019s Labs and more stocks are on the list!\n\nFor enquiries: +91 79878 91810\n\n\u26a0\ufe0fDisclaimer: This content is shared for educational and informational purposes only. It should not be considered investment advice or a recommendation to buy or sell any security.\n\n#StockMarket #BrokerageCalls #StockMarketIndia #ShareMarket #StockRecommendations\n\n[ best stocks to buy, brokerage stock recommendations, stocks with upside potential, stock market updates, Jefferies buy calls, HSBC stock picks, Indian stock market, NSE stocks, share market news] - Facebook",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbGlTMjk0RVdrSk82YVhadnF3SGhsb0V1SGRod1NzN2tuaGRTeTZhR1ozdXdrdWdxMGJPSXh2YnZHNGpnblAyRGstcEQzbmZybFhCSGNtNmNkMmZERWYwTVl1NmNzQjJIcmtPZ2ZadXptbzFkWHR0SXNqMm9VMVFZdmZ5alhyUUVuZHphaHR4NGpJZV93SkJyUENQRXA5Y2EyampadmhiM052clI3V3hkY3BMMEo5eEJOTFV5NVZETUZfUkJWUzQzX2cwNWwzeWVFUHBtM29wemxJdmc?oc=5",
           "published": "Mon, 30 Nov 2026 02:32:41 GMT",
           "subreddit": "facebook",
