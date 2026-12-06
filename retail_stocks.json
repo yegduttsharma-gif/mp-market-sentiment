@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-06T10:46:48.656763+00:00",
+  "collected_at": "2026-12-06T13:44:33.157177+00:00",
   "method": "explicit_forward_looking_retail_opinion_v16_dedup",
   "sources": [
     "https://www.reddit.com/r/IndianStockMarket/new/.rss?limit=100",
@@ -20,15 +20,15 @@
     "HTTPError: HTTP Error 429: Too Many Requests"
   ],
   "coverage": "Expanded direct Reddit and Discourse RSS plus search-indexed titles, with a seven-day freshness filter. Indexed platform labels are inferred from publisher titles, not verified platform API access. Coverage varies sharply and is not a representative poll.",
-  "posts_collected": 539,
+  "posts_collected": 543,
   "source_counts": {
     "tradingqna": 33,
     "valuepickr": 11,
-    "indexed_reddit": 114,
+    "indexed_reddit": 117,
     "youtube": 196,
     "instagram": 100,
-    "facebook": 85,
-    "total_unique": 539
+    "facebook": 86,
+    "total_unique": 543
   },
   "direct_feed_health": {
     "tradingqna": {
@@ -146,9 +146,9 @@
     },
     {
       "name": "IREDA",
-      "mentions": 4,
+      "mentions": 3,
       "investor_mentions": 0,
-      "commentary_mentions": 4,
+      "commentary_mentions": 3,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
@@ -160,14 +160,6 @@
           "title": "IREDA, OLA, IdeaForge, HAL, PFC, Adani Power, GRSE, Mazagon \u0915\u0947 Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Vipul Singh - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51Y2ZobkI4UGVrZUYtc25xUjNEVHFmcWt0VTNRSGJIX1dqbHBGRzlzbHZtVzlMRTl3bE81OVd6b1cxTmNjQTdZNWJjQy1sc2xnS3NacHd3?oc=5",
           "published": "Fri, 04 Dec 2026 09:00:26 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "IREDA,HEGAM, Adani Ports, HAL, SAIL, Urban Comp., Afcons Infra \u0915\u0947 Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Vipul Singh - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzbEJzMkRYQW9hRXJmaDlDRGM0VDRCdjllb19oWVJNN2NTZ2hpOUF6bW9DVWpUWFRVaFpvcFgwZlRGeUFJYVZQcmVoTHdFeERybmJlRlhn?oc=5",
-          "published": "Wed, 02 Dec 2026 09:04:14 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -262,6 +254,37 @@
       "sufficient": false
     },
     {
+      "name": "NHPC",
+      "mentions": 2,
+      "investor_mentions": 0,
+      "commentary_mentions": 2,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "Foodlinks IPO | Jio Platform, BEL, Shakti Pumps, NHPC share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902?| Stock Market LIVE - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iU2tKYktaZUg1MzRfUm1LMktEc2k5dXpNeHJ6OHl5RWFnRXREcERLYjNtem1GWFphdnJoOFIyeEdRLUNwX21KTWxJa1plbzdNQjJqX21R?oc=5",
+          "published": "Thu, 03 Dec 2026 07:34:28 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "IREDA, NSE, Kalyan, Tejas, RIL, NHPC, JWL, BSE, HAL, Tata Steel \u0915\u0947 Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Vipul Singh - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCRVJZRjRSRnZ2VW9hRndPeTNzbUR0VGwxUDVUSk55UlZKeF94VHpRdERMVlVuMkJOZlFMYnNOa1VSSTBnM0wyOGtnTGZmLUhXVThDUnNB?oc=5",
+          "published": "Tue, 01 Dec 2026 14:30:10 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
       "name": "IDFC First Bank",
       "mentions": 2,
       "investor_mentions": 0,
@@ -316,29 +339,6 @@
           "title": "Samsung & SK Hynix Selloff, Axis Bank Up | Stock Movers - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QcjBuejhaUzdIZG1XTkVjTHdOd2tpUjh3N2NOR0Y0dS1PcWJrZUZfd1lEZkE1M3hCeUJqc0hXYXBoSDV6RnpqTnZkTnhRZ2c4LWxIWEFB?oc=5",
           "published": "Fri, 04 Dec 2026 09:22:06 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "Reliance Industries",
-      "mentions": 1,
-      "investor_mentions": 0,
-      "commentary_mentions": 1,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "Reliance Industries Stock Analysis: The Big Picture for the Next 5 Years - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10eWt1UW5EQ3lQRHFZNmdGcjJldHRGbkljOFdkc0RUSzUzbGJWUXNWWFQwVExfRWl0NWE3ajMyYzBPck14MUpBODFOQzEzSVN0MHlKdnJB?oc=5",
-          "published": "Sun, 29 Nov 2026 13:00:37 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -416,24 +416,24 @@
       "sufficient": false
     },
     {
-      "name": "NHPC",
+      "name": "Yes Bank",
       "mentions": 1,
-      "investor_mentions": 0,
-      "commentary_mentions": 1,
+      "investor_mentions": 1,
+      "commentary_mentions": 0,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
       "bearish": 0,
-      "neutral": 0,
+      "neutral": 1,
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "IREDA, NSE, Kalyan, Tejas, RIL, NHPC, JWL, BSE, HAL, Tata Steel \u0915\u0947 Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Vipul Singh - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCRVJZRjRSRnZ2VW9hRndPeTNzbUR0VGwxUDVUSk55UlZKeF94VHpRdERMVlVuMkJOZlFMYnNOa1VSSTBnM0wyOGtnTGZmLUhXVThDUnNB?oc=5",
-          "published": "Tue, 01 Dec 2026 14:30:10 GMT",
-          "subreddit": "youtube",
+          "title": "Any thoughts on manika and yes bank? - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaUM5MDhzdVBHOURzYnZPVFY2SnlreTR2WFZLdlYwQlZ5SkFLaDdKLW1nN2kxTjZiaXNRUFhFY1VwU3BmejRpT014ZWwxeHpMbm13LWhJNmtZdVRHTzVlTnMwR0Nwb19kdGRiMTZBMkVoVENxNkl6RWwzNzdQY0J6bXdESmV5ZmlaNWF0a0FoUWVPdnlJR2dURV9TN3g?oc=5",
+          "published": "Tue, 01 Dec 2026 05:31:11 GMT",
+          "subreddit": "indexed_reddit",
           "sentiment": "neutral",
-          "evidence_type": "market_commentary"
+          "evidence_type": "investor_discussion"
         }
       ],
       "sufficient": false
@@ -508,29 +508,6 @@
       "sufficient": false
     },
     {
-      "name": "Adani Ports",
-      "mentions": 1,
-      "investor_mentions": 0,
-      "commentary_mentions": 1,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "IREDA,HEGAM, Adani Ports, HAL, SAIL, Urban Comp., Afcons Infra \u0915\u0947 Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Vipul Singh - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzbEJzMkRYQW9hRXJmaDlDRGM0VDRCdjllb19oWVJNN2NTZ2hpOUF6bW9DVWpUWFRVaFpvcFgwZlRGeUFJYVZQcmVoTHdFeERybmJlRlhn?oc=5",
-          "published": "Wed, 02 Dec 2026 09:04:14 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
       "name": "ONGC",
       "mentions": 1,
       "investor_mentions": 0,
@@ -597,6 +574,20 @@
           "evidence_type": "market_commentary"
         }
       ],
+      "sufficient": false
+    },
+    {
+      "name": "Reliance Industries",
+      "mentions": 0,
+      "investor_mentions": 0,
+      "commentary_mentions": 0,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [],
       "sufficient": false
     },
     {
@@ -796,20 +787,6 @@
       "sufficient": false
     },
     {
-      "name": "Yes Bank",
-      "mentions": 0,
-      "investor_mentions": 0,
-      "commentary_mentions": 0,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [],
-      "sufficient": false
-    },
-    {
       "name": "JP Power",
       "mentions": 0,
       "investor_mentions": 0,
@@ -853,6 +830,20 @@
     },
     {
       "name": "JSW Energy",
+      "mentions": 0,
+      "investor_mentions": 0,
+      "commentary_mentions": 0,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [],
+      "sufficient": false
+    },
+    {
+      "name": "Adani Ports",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
