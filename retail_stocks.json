@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-06T18:53:34.836470+00:00",
+  "collected_at": "2026-12-07T00:44:05.710807+00:00",
   "method": "explicit_forward_looking_retail_opinion_v16_dedup",
   "sources": [
     "https://www.reddit.com/r/IndianStockMarket/new/.rss?limit=100",
@@ -20,15 +20,15 @@
     "HTTPError: HTTP Error 429: Too Many Requests"
   ],
   "coverage": "Expanded direct Reddit and Discourse RSS plus search-indexed titles, with a seven-day freshness filter. Indexed platform labels are inferred from publisher titles, not verified platform API access. Coverage varies sharply and is not a representative poll.",
-  "posts_collected": 549,
+  "posts_collected": 546,
   "source_counts": {
     "tradingqna": 33,
     "valuepickr": 11,
-    "indexed_reddit": 123,
+    "indexed_reddit": 120,
     "youtube": 196,
     "instagram": 100,
     "facebook": 86,
-    "total_unique": 549
+    "total_unique": 546
   },
   "direct_feed_health": {
     "tradingqna": {
@@ -50,53 +50,6 @@
   },
   "status": "available",
   "stocks": [
-    {
-      "name": "HDFC Bank",
-      "mentions": 4,
-      "investor_mentions": 1,
-      "commentary_mentions": 3,
-      "commentary_bullish": 1,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 1,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "Fun Fact: Crypto wiped out more than the entire market cap of Reliance, HDFC Bank and ITC combined. In just 7 days. \ud83d\udc80 - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU2JlT3ZWUW5LZHNqVEJlcVBvYTJybDNtSkIwQjlodTBmN09paUExVGhvdU5tZmZuVF9mVDRMcWxSS2ZEelBES0c0YU9MZllrd1o1TzVtZ3QzVk4yN0FYWmYyaUtuY3FWSDBMQlZNWHBjdnFVYnJib1lZRWIwdjF5Wmp2V1gyczFQX1B5VklGSVk5SG1YU0ZEUE9ZdnBfUWozQ1hCYWx4ek42UQ?oc=5",
-          "published": "Sun, 06 Dec 2026 13:45:00 GMT",
-          "subreddit": "indexed_reddit",
-          "sentiment": "neutral",
-          "evidence_type": "investor_discussion"
-        },
-        {
-          "title": "Stock Insights: IT Stocks, Reliance \u0914\u0930 HDFC Bank \u092e\u0947\u0902 \u0915\u092c \u0932\u094c\u091f\u0947\u0917\u0940 \u0924\u0947\u091c\u0940? | Anil Singhvi - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yRldxb29oanoyTUdEcFkwUFFDWEd6NER4TUdSRzJFZ014R1JvVUQ1bnJrRkUxOGl6X0xCUHBuOTNlZ1l4djhWNDZBMm9pQ2RfZHpMaEJB?oc=5",
-          "published": "Thu, 03 Dec 2026 03:08:37 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Bernstein names 6 Indian bank stocks, with HDFC Bank leading at 32.5% upside. Check target prices and ratings. Read full story via link in bio - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OeVlXTFlRdEVwS0ZxNm5mdXFCV2hESlRHOVVSSjF1OVBSZFVzOGZ1Zm1KcnFxWTZuQmhJdDJVV090Q0FaTWtJNlBzaXJuRDdwVXc?oc=5",
-          "published": "Fri, 04 Dec 2026 13:34:30 GMT",
-          "subreddit": "instagram",
-          "sentiment": "bullish",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Stock Market Live: HDFC Bank, Adani Green, Tejas Networks, Swiggy, Tata Motors \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zRk1DYnh1RjBMNndQeHBEMGtZcl9jRDFObDJRcURsZHd1akRCcy0wbkJWbDM4ZVdQQmhVenFhcDA0by13Y25oaXBkRTJmMm9EWnVjR21B?oc=5",
-          "published": "Wed, 02 Dec 2026 00:33:35 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
     {
       "name": "Tata Motors",
       "mentions": 4,
@@ -184,6 +137,45 @@
           "title": "Ola Electric, Morepen Labs, E2E Networks, IREDA, South Indian Bank, Ujjivan SFB Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nOVU3eTJSaUVXX0p0QjhyR3lyWldQalE4am5vVXVzOElpSUFCOXpmX0gzUWF5V1NZRWJCeVFqOUlnc0xZbzhhZlljSWJUYlNSTjNpYTd3?oc=5",
           "published": "Sun, 06 Dec 2026 14:30:11 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
+      "name": "HDFC Bank",
+      "mentions": 3,
+      "investor_mentions": 1,
+      "commentary_mentions": 2,
+      "commentary_bullish": 1,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 1,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "Fun Fact: Crypto wiped out more than the entire market cap of Reliance, HDFC Bank and ITC combined. In just 7 days. \ud83d\udc80 - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU2JlT3ZWUW5LZHNqVEJlcVBvYTJybDNtSkIwQjlodTBmN09paUExVGhvdU5tZmZuVF9mVDRMcWxSS2ZEelBES0c0YU9MZllrd1o1TzVtZ3QzVk4yN0FYWmYyaUtuY3FWSDBMQlZNWHBjdnFVYnJib1lZRWIwdjF5Wmp2V1gyczFQX1B5VklGSVk5SG1YU0ZEUE9ZdnBfUWozQ1hCYWx4ek42UQ?oc=5",
+          "published": "Sun, 06 Dec 2026 13:45:00 GMT",
+          "subreddit": "indexed_reddit",
+          "sentiment": "neutral",
+          "evidence_type": "investor_discussion"
+        },
+        {
+          "title": "Bernstein names 6 Indian bank stocks, with HDFC Bank leading at 32.5% upside. Check target prices and ratings. Read full story via link in bio - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OeVlXTFlRdEVwS0ZxNm5mdXFCV2hESlRHOVVSSjF1OVBSZFVzOGZ1Zm1KcnFxWTZuQmhJdDJVV090Q0FaTWtJNlBzaXJuRDdwVXc?oc=5",
+          "published": "Fri, 04 Dec 2026 13:34:30 GMT",
+          "subreddit": "instagram",
+          "sentiment": "bullish",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Stock Market Live: HDFC Bank, Adani Green, Tejas Networks, Swiggy, Tata Motors \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zRk1DYnh1RjBMNndQeHBEMGtZcl9jRDFObDJRcURsZHd1akRCcy0wbkJWbDM4ZVdQQmhVenFhcDA0by13Y25oaXBkRTJmMm9EWnVjR21B?oc=5",
+          "published": "Wed, 02 Dec 2026 00:33:35 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -385,6 +377,29 @@
       "sufficient": false
     },
     {
+      "name": "Vodafone Idea",
+      "mentions": 1,
+      "investor_mentions": 0,
+      "commentary_mentions": 1,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "PC Jeweller, Ola, Groww, Tata, HEG, Kitex, Veegaland, Blue Cloud, SpiceJet, Vi Stock \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oT1VTMmhKWkRvbFRGc3VDbjRPYlZVMC1nTHlMTE9nYmhyVHE5VmFfaHZVTFZnVUJSRUpBZHNOVFE4bVFlSXFkMWVSWENLa3BCLUY4cFd3?oc=5",
+          "published": "Sat, 05 Dec 2026 04:30:13 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
       "name": "IRFC",
       "mentions": 1,
       "investor_mentions": 0,
@@ -518,29 +533,6 @@
           "subreddit": "facebook",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "HFCL",
-      "mentions": 1,
-      "investor_mentions": 1,
-      "commentary_mentions": 0,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 1,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "Anyone holding HFCL. , I wanna ask you if HFCL showing NA in your pf too ? - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUTQ3R0laOWlXeDF3X0Naak9tUmhER3o4Ml9UTC1sNlltSDFGN2poSTVCZ004NW9JTWVFQkgxSjFLSXdUeHBtZkFuT1dVUUY3MUdZSk14ZENZMGpNSVVnek4zQTVlMTVhZXR6eDdlcWNuaGNpQVhUa0REMkVfeTluNkNpWDcyS2hGTnI0WUx1MmFPOTBhR2REYkUxVEN1cXBkUDdNLUZ5bw?oc=5",
-          "published": "Sat, 05 Dec 2026 06:14:04 GMT",
-          "subreddit": "indexed_reddit",
-          "sentiment": "neutral",
-          "evidence_type": "investor_discussion"
         }
       ],
       "sufficient": false
@@ -788,20 +780,6 @@
       "sufficient": false
     },
     {
-      "name": "Vodafone Idea",
-      "mentions": 0,
-      "investor_mentions": 0,
-      "commentary_mentions": 0,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [],
-      "sufficient": false
-    },
-    {
       "name": "Yes Bank",
       "mentions": 0,
       "investor_mentions": 0,
@@ -985,6 +963,20 @@
     },
     {
       "name": "Hindustan Zinc",
+      "mentions": 0,
+      "investor_mentions": 0,
+      "commentary_mentions": 0,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [],
+      "sufficient": false
+    },
+    {
+      "name": "HFCL",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
