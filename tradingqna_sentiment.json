@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-07T22:42:48.561211+00:00",
+  "collected_at": "2026-12-08T07:52:53.362587+00:00",
   "platform": "TradingQnA",
   "method": "public_forum_expanded_stock_search_unique_author_v3",
   "source_health": {
@@ -17,8 +17,8 @@
         "topics": 50
       },
       "sensex": {
-        "status": "unavailable",
-        "error": "HTTPError"
+        "status": "ok",
+        "topics": 50
       },
       "kpit": {
         "status": "ok",
@@ -33,20 +33,20 @@
         "topics": 50
       },
       "icici bank": {
-        "status": "ok",
-        "topics": 50
-      },
-      "tcs": {
         "status": "unavailable",
         "error": "HTTPError"
+      },
+      "tcs": {
+        "status": "ok",
+        "topics": 50
       },
       "infosys": {
         "status": "ok",
         "topics": 50
       },
       "sbi": {
-        "status": "ok",
-        "topics": 50
+        "status": "unavailable",
+        "error": "HTTPError"
       }
     },
     "topics": {
@@ -58,7 +58,7 @@
     "NIFTY 50": {
       "bullish": 1,
       "bearish": 0,
-      "neutral": 30,
+      "neutral": 31,
       "directional": 1,
       "independent_authors": 1,
       "conflicting_authors_excluded": 0,
@@ -72,7 +72,7 @@
     "BANK NIFTY": {
       "bullish": 0,
       "bearish": 0,
-      "neutral": 17,
+      "neutral": 16,
       "directional": 0,
       "independent_authors": 0,
       "conflicting_authors_excluded": 0,
@@ -97,6 +97,6 @@
       "evidence": []
     }
   },
-  "posts_checked": 101,
+  "posts_checked": 115,
   "status": "collected"
 }
