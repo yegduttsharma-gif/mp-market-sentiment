@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-09T18:04:30.332786+00:00",
+  "collected_at": "2026-12-10T07:32:21.912827+00:00",
   "method": "explicit_directional_index_forum_titles_v2",
   "minimum_directional": 10,
   "source_health": {
@@ -21,7 +21,7 @@
     },
     "tradingqna": {
       "status": "ok",
-      "recent": 29
+      "recent": 30
     },
     "valuepickr": {
       "status": "ok",
@@ -44,7 +44,7 @@
       "error": "HTTPError"
     }
   },
-  "unique_titles": 34,
+  "unique_titles": 35,
   "indices": {
     "NIFTY 50": {
       "bullish": 0,
@@ -73,11 +73,18 @@
     "BANK NIFTY": {
       "bullish": 0,
       "bearish": 0,
-      "neutral": 1,
+      "neutral": 2,
       "directional": 0,
       "bullish_pct": null,
       "label": "Insufficient Evidence",
       "evidence": [
+        {
+          "title": "Feedback: Improve Search Relevance & Priority for Major Indices (NIFTY, BANKNIFTY, SENSEX, MIDCPNIFTY)",
+          "url": "https://tradingqna.com/t/feedback-improve-search-relevance-priority-for-major-indices-nifty-banknifty-sensex-midcpnifty/199990",
+          "source": "tradingqna",
+          "published": "2026-12-10T06:30:45+00:00",
+          "sentiment": "neutral"
+        },
         {
           "title": "Learning and Discussing the Indian Stock Market \u2013 NIFTY, Bank NIFTY & Trading Strategies",
           "url": "https://tradingqna.com/t/learning-and-discussing-the-indian-stock-market-nifty-bank-nifty-trading-strategies/199891",
@@ -90,11 +97,19 @@
     "SENSEX": {
       "bullish": 0,
       "bearish": 0,
-      "neutral": 0,
+      "neutral": 1,
       "directional": 0,
       "bullish_pct": null,
       "label": "Insufficient Evidence",
-      "evidence": []
+      "evidence": [
+        {
+          "title": "Feedback: Improve Search Relevance & Priority for Major Indices (NIFTY, BANKNIFTY, SENSEX, MIDCPNIFTY)",
+          "url": "https://tradingqna.com/t/feedback-improve-search-relevance-priority-for-major-indices-nifty-banknifty-sensex-midcpnifty/199990",
+          "source": "tradingqna",
+          "published": "2026-12-10T06:30:45+00:00",
+          "sentiment": "neutral"
+        }
+      ]
     }
   }
 }
