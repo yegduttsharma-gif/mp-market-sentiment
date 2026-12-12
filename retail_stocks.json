@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-11T15:40:32.912542+00:00",
+  "collected_at": "2026-12-12T07:50:47.071282+00:00",
   "method": "explicit_forward_looking_retail_opinion_v16_dedup",
   "sources": [
     "https://www.reddit.com/r/IndianStockMarket/new/.rss?limit=100",
@@ -20,20 +20,20 @@
     "HTTPError: HTTP Error 429: Too Many Requests"
   ],
   "coverage": "Expanded direct Reddit and Discourse RSS plus search-indexed titles, with a seven-day freshness filter. Indexed platform labels are inferred from publisher titles, not verified platform API access. Coverage varies sharply and is not a representative poll.",
-  "posts_collected": 506,
+  "posts_collected": 492,
   "source_counts": {
-    "tradingqna": 33,
+    "tradingqna": 32,
     "valuepickr": 7,
-    "indexed_reddit": 92,
-    "youtube": 190,
+    "indexed_reddit": 74,
     "instagram": 100,
-    "facebook": 84,
-    "total_unique": 506
+    "youtube": 193,
+    "facebook": 86,
+    "total_unique": 492
   },
   "direct_feed_health": {
     "tradingqna": {
       "status": "ok",
-      "recent_items": 30
+      "recent_items": 29
     },
     "valuepickr": {
       "status": "ok",
@@ -41,15 +41,62 @@
     },
     "valuepickr_top": {
       "status": "ok",
-      "recent_items": 4
+      "recent_items": 6
     },
     "tradingqna_active": {
       "status": "ok",
-      "recent_items": 30
+      "recent_items": 29
     }
   },
   "status": "available",
   "stocks": [
+    {
+      "name": "Tata Motors",
+      "mentions": 4,
+      "investor_mentions": 0,
+      "commentary_mentions": 4,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "TATA Motors PV | Stocks in News | Sectors in Focus | Longterm Investment | Business News | Updates - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YenhrNEJ6WEFkTFhOZ0ttRjhPVDZIWjF6SG5tTjF5ci1fX2l0eTA5MFI3T0Y1OXBUN2FLZU1ZdEEtdkhIUDF3cXBTT0xHMjE2X2N1dVV3?oc=5",
+          "published": "Fri, 11 Dec 2026 07:17:00 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Stocks In News: Vodafone Idea, SpiceJet, Tata Motors \u0938\u092e\u0947\u0924 \u0915\u093f\u0928 \u0936\u0947\u092f\u0930\u094b\u0902 \u092e\u0947\u0902 \u0926\u093f\u0916\u0947\u0917\u093e \u0924\u0917\u0921\u093c\u093e Action? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fbV8ybTJkSXhRa2o2VGdZMlVmdEZqcDBlTktESExWLTBDSnlhMEJkS055UjVTRXNUQVp3TFdkMHYwZEdLQjl0bUNCd0o1OFEyT204TDJn?oc=5",
+          "published": "Mon, 07 Dec 2026 02:00:13 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Dcw, Kwality Walls, Swiggy, BEL, M&M, ASK Auto, Tata Motors Stock \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902?Watch Momentum Radar - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTOGd0amRaOFhITG1ScXFTN0lsVUNyRTVDTnpzWnhpX0NqMlFHSU9EZVNlZnJlS1M3ZWFoQ0VhZlRPUlVkREFaeVNEWE1wek1HcC1rSzFn?oc=5",
+          "published": "Fri, 11 Dec 2026 12:30:05 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Tata Sons IPO: Which Tata Stocks Will Gain or Lose? Tata Chemicals, Tata Motors, TCS Explained - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSa3o2SFJqWHhXOUxLdlZVVm1TMDdGMXBwX0t3Y2d3SnRiXzdoVVRUWUxmUGQ4YktYa2xfT3RNeGM2bDZrSGdmLVRaLXVWVEs0X1NsUUdR?oc=5",
+          "published": "Tue, 08 Dec 2026 11:39:38 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
     {
       "name": "Infosys",
       "mentions": 4,
@@ -98,6 +145,53 @@
       "sufficient": false
     },
     {
+      "name": "Jio Financial",
+      "mentions": 4,
+      "investor_mentions": 0,
+      "commentary_mentions": 4,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "Reliance Industries, HDFC Bank, Jio Financial, Tata Steel, FCL, BEL Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPejRKWnZuMnFteENLLTZEdExGMWhwdDVwUjZodFhsSXhDbDVjVFQtbHR0SWdmaUNaNWNfUW9OYy1YekJjUG9NVXk2enpIYTF3cnNmakpR?oc=5",
+          "published": "Tue, 08 Dec 2026 15:00:09 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Reliance Industries, Jio Financial, Vodafone Idea, GMR Airports Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? | Finance Gyani - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PQWZjc0dWdEQ3ZlM5UFpldWdUQnF4Mkw3Ui1kWjNEM2tTSmxKU3AyVDd2SjlxeXYwdU5LRjhqWXE1b0xxQkx3T3BVM3MyWm9RVnN5eVN3?oc=5",
+          "published": "Sat, 05 Dec 2026 12:00:10 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Jio Financial, TCS, TMPV, Tata Consumer, IRFC, RailTel, Cochin Shipyard Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42VkZ5S0FnMDZtRmxwRF9ReUlGeE1oVFFpRUhCdE9OV2t2dkdzdDdsN3IzSWpab1FwZ0xRaWFCSmJmZGpySDg0eUo0ZTVFeWxhTFZyMUVn?oc=5",
+          "published": "Sat, 05 Dec 2026 10:30:18 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "HDFC Bank, Jio Financial, TCS, TMPV, Tata Consumer, IRFC, Karur Vysya Bank Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Sa0M0ZW81MXU4WG1UbnhFNnhRaXpBbVJVQk1XRXE4SklpV0dmcmJadGdudTVEeThwMkFkdGJnN2gtWGpPZHRjbk44NmlHX3FJeHRaRld3?oc=5",
+          "published": "Sat, 05 Dec 2026 14:30:10 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
       "name": "IRFC",
       "mentions": 4,
       "investor_mentions": 0,
@@ -110,18 +204,18 @@
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "NSE, BSE, BEL, BDL, RVNL, IRFC, NTPC Green, SAIL, JWL, RailTel \u0915\u0947 Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Vipul Singh - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQc3hucVMxTEhTZE9abGJtejQ2LWR1V29WR1hudjg0VGlMSmw5VHhFNXhxdmhfNGlDREp3dlZRcVFQZzJvN3pBSG5weTZMX2xhNUtkcTJR?oc=5",
-          "published": "Fri, 11 Dec 2026 09:00:27 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
           "title": "Railway Stocks Buzz Ahead Of Budget! Should You Buy Or Wait? Market Expert Reveals Top Pick Now! #RailwayStocks #IRFC #Budget2027 #IndianRailways #StockMarketIndia #StocksToBuy #PSUStocks #Sagarmala2 #0 - Instagram",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mOV9rc3ItcUhMakxUYlM3elFITzVqTkp5V3I4UnpQcWpoRWo3bzdTaS03OHBLc1pEQmVrVE1YLTNYOW5ScHdzcXZVYWdlVFVxYmdUNmpn?oc=5",
           "published": "Thu, 10 Dec 2026 09:01:34 GMT",
           "subreddit": "instagram",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "NSE, BSE, BEL, BDL, RVNL, IRFC, NTPC Green, SAIL, JWL, RailTel \u0915\u0947 Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Vipul Singh - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQc3hucVMxTEhTZE9abGJtejQ2LWR1V29WR1hudjg0VGlMSmw5VHhFNXhxdmhfNGlDREp3dlZRcVFQZzJvN3pBSG5weTZMX2xhNUtkcTJR?oc=5",
+          "published": "Fri, 11 Dec 2026 09:00:27 GMT",
+          "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         },
@@ -165,14 +259,6 @@
           "evidence_type": "investor_discussion"
         },
         {
-          "title": "HDFC Bank, Vodafone Idea, Adani Power, Wockhardt, Indian Oil Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e\u0915\u0930\u0947\u0902? | Stock Market Live - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VQ2RHNnBxdWFuTXlrbDJxYmdjamhLbVhxWVd0aFAxTnh3WUh5UHlnZUZ6dDBUakRtREw1R0k0MDZGeDdKdm9PZkd0VXVrQk9MSTB1QlB3?oc=5",
-          "published": "Mon, 07 Dec 2026 22:04:18 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
           "title": "Stock Of The Day \n\nBuy Adani Power Futures:\nSL 183 Tgt 189, 191, 193\nPost block deal, stock is at good level. \n\nZydus Life Futures:\nCompany entered an exclusive license for a big drug\n\nPB Fin Tech Futures:\nMarket expecting final IRDA guidelines will be less stringent\n\n#StockOfTheDay #AdaniPower #ZydusLife #PBFintech #Policybazaar #BlockDeal - Facebook",
           "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYnVXR2NwZ0YtRW41WmNwcko2RktybDB6YUZHZHZwX0xZWEgzcXRsTGNDYllpRWJfS3JoczZPeU43cU9oV3NWUVFraVVNRmpnLUdYdjZfQ1N0WDNGS2NlS2RtZ3pYVjBwak83QTVsMDN5WkdwaXM2ZUY2SlFHcFpaLWdIWnVfWldaX3V4THo4MVE3YkdsYlBKT21ia2RXVVY4U05fOW1JWXhYZkNYdjlTQnpsVkIySU4tOU5FT1F4MWNXU3dTaGw3d05HRGRZX1FRcTU5NGNTNjRUV3ZfdWlzcQ?oc=5",
           "published": "Thu, 10 Dec 2026 03:48:33 GMT",
@@ -181,48 +267,17 @@
           "evidence_type": "market_commentary"
         },
         {
+          "title": "Stock Market : RVNL, Adani Power, Gail, Milky Mist, Crystal Crop Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kVnFERW9URDBVcGZnV1FMdjhtcG9GbVJPMjlrREluVy1Qem5MQlVSeUU5NXhBRE9ka3YyYzIzWHE0YzZZX2ljcHdRNFA4LVViM2ktS3l3?oc=5",
+          "published": "Wed, 09 Dec 2026 04:00:43 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
           "title": "Cupid, PWL, BBOX, Moschip, GMDC, Tata Steel, Adani Power, Avantel, Reliance \u0915\u0947 Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53S1pEU2tHT2JURXJLNmNIX1J1N0c0UVVNNVZVNi1Jbm1PSWZrRFF4aWVzSzdnMHJJRzFjSE0zVnVtNzF5UUpLdmlnLWktTzY0ZmZ0TjR3?oc=5",
           "published": "Wed, 09 Dec 2026 14:30:04 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "HDFC Bank",
-      "mentions": 3,
-      "investor_mentions": 0,
-      "commentary_mentions": 3,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "HDFC Bank, Vodafone Idea, Adani Power, Wockhardt, Indian Oil Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e\u0915\u0930\u0947\u0902? | Stock Market Live - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VQ2RHNnBxdWFuTXlrbDJxYmdjamhLbVhxWVd0aFAxTnh3WUh5UHlnZUZ6dDBUakRtREw1R0k0MDZGeDdKdm9PZkd0VXVrQk9MSTB1QlB3?oc=5",
-          "published": "Mon, 07 Dec 2026 22:04:18 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Reliance Industries, HDFC Bank, Jio Financial, Tata Steel, FCL, BEL Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPejRKWnZuMnFteENLLTZEdExGMWhwdDVwUjZodFhsSXhDbDVjVFQtbHR0SWdmaUNaNWNfUW9OYy1YekJjUG9NVXk2enpIYTF3cnNmakpR?oc=5",
-          "published": "Tue, 08 Dec 2026 15:00:09 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "HDFC Bank, Jio Financial, TCS, TMPV, Tata Consumer, IRFC, Karur Vysya Bank Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Sa0M0ZW81MXU4WG1UbnhFNnhRaXpBbVJVQk1XRXE4SklpV0dmcmJadGdudTVEeThwMkFkdGJnN2gtWGpPZHRjbk44NmlHX3FJeHRaRld3?oc=5",
-          "published": "Sat, 05 Dec 2026 14:30:10 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -270,7 +325,7 @@
       "sufficient": false
     },
     {
-      "name": "Jio Financial",
+      "name": "Tata Power",
       "mentions": 3,
       "investor_mentions": 0,
       "commentary_mentions": 3,
@@ -282,64 +337,25 @@
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "Reliance Industries, HDFC Bank, Jio Financial, Tata Steel, FCL, BEL Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPejRKWnZuMnFteENLLTZEdExGMWhwdDVwUjZodFhsSXhDbDVjVFQtbHR0SWdmaUNaNWNfUW9OYy1YekJjUG9NVXk2enpIYTF3cnNmakpR?oc=5",
-          "published": "Tue, 08 Dec 2026 15:00:09 GMT",
+          "title": "Tata Sons IPO Latest News | Tata Steel, Tata Power, Tata Investment shareholdres strategy? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qS0pYaUFTd1JKZHhQc3dVRXhZWTI5R3Q5MXlpUkM5eUpWSEtEdjZFR1lkTlo2SE44Q2ljb2t1dzhrUVZXZ3R2QXl6NlMweTZvMFZkWk53?oc=5",
+          "published": "Fri, 11 Dec 2026 14:00:00 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         },
         {
-          "title": "Jio Financial, TCS, TMPV, Tata Consumer, IRFC, RailTel, Cochin Shipyard Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42VkZ5S0FnMDZtRmxwRF9ReUlGeE1oVFFpRUhCdE9OV2t2dkdzdDdsN3IzSWpab1FwZ0xRaWFCSmJmZGpySDg0eUo0ZTVFeWxhTFZyMUVn?oc=5",
-          "published": "Sat, 05 Dec 2026 10:30:18 GMT",
+          "title": "Tata Power - Stock Analysis & Valuation using SOTP Method - FY30 Targets & Management Vision - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43eDg3Y25BeS01MUE3TUxlc2pLa2VkOEk2WjBsTFY4dFFLcDlLSXZWMkwxeWpVcVdGaWdGalpydlVzUTUxTGdvQkNHWUpwdTNKS00zYjBB?oc=5",
+          "published": "Wed, 09 Dec 2026 10:00:35 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         },
         {
-          "title": "HDFC Bank, Jio Financial, TCS, TMPV, Tata Consumer, IRFC, Karur Vysya Bank Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Sa0M0ZW81MXU4WG1UbnhFNnhRaXpBbVJVQk1XRXE4SklpV0dmcmJadGdudTVEeThwMkFkdGJnN2gtWGpPZHRjbk44NmlHX3FJeHRaRld3?oc=5",
-          "published": "Sat, 05 Dec 2026 14:30:10 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "Vodafone Idea",
-      "mentions": 3,
-      "investor_mentions": 0,
-      "commentary_mentions": 3,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "HDFC Bank, Vodafone Idea, Adani Power, Wockhardt, Indian Oil Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e\u0915\u0930\u0947\u0902? | Stock Market Live - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VQ2RHNnBxdWFuTXlrbDJxYmdjamhLbVhxWVd0aFAxTnh3WUh5UHlnZUZ6dDBUakRtREw1R0k0MDZGeDdKdm9PZkd0VXVrQk9MSTB1QlB3?oc=5",
-          "published": "Mon, 07 Dec 2026 22:04:18 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Stocks In News: Vodafone Idea, SpiceJet, Tata Motors \u0938\u092e\u0947\u0924 \u0915\u093f\u0928 \u0936\u0947\u092f\u0930\u094b\u0902 \u092e\u0947\u0902 \u0926\u093f\u0916\u0947\u0917\u093e \u0924\u0917\u0921\u093c\u093e Action? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fbV8ybTJkSXhRa2o2VGdZMlVmdEZqcDBlTktESExWLTBDSnlhMEJkS055UjVTRXNUQVp3TFdkMHYwZEdLQjl0bUNCd0o1OFEyT204TDJn?oc=5",
-          "published": "Mon, 07 Dec 2026 02:00:13 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "PC Jeweller, Ola, Groww, Tata, HEG, Kitex, Veegaland, Blue Cloud, SpiceJet, Vi Stock \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oT1VTMmhKWkRvbFRGc3VDbjRPYlZVMC1nTHlMTE9nYmhyVHE5VmFfaHZVTFZnVUJSRUpBZHNOVFE4bVFlSXFkMWVSWENLa3BCLUY4cFd3?oc=5",
-          "published": "Sat, 05 Dec 2026 04:30:13 GMT",
+          "title": "Stock Market Next Week \u0c32\u0c4b \u0c1c\u0c30\u0c3f\u0c17\u0c47 \u0c35\u0c3f\u0c02\u0c24 ,Reliance,JioFlatforms,Tata Power,Indigo,NIFTY,BANK NIFTY. - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPTUZ2OHBvZlZWS2V6NHBWaV9nQVBLbVpSVEI5NDB3ZHlrcmFKcWl5b2ZQVFFFdXp2U25mU3pWS1ZueDFuNTBmUHZDN1c4d2h0T2NyUm1B?oc=5",
+          "published": "Sun, 06 Dec 2026 07:49:13 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -387,7 +403,100 @@
       "sufficient": false
     },
     {
-      "name": "Tata Motors",
+      "name": "Reliance Industries",
+      "mentions": 2,
+      "investor_mentions": 0,
+      "commentary_mentions": 2,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "Reliance Industries, HDFC Bank, Jio Financial, Tata Steel, FCL, BEL Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPejRKWnZuMnFteENLLTZEdExGMWhwdDVwUjZodFhsSXhDbDVjVFQtbHR0SWdmaUNaNWNfUW9OYy1YekJjUG9NVXk2enpIYTF3cnNmakpR?oc=5",
+          "published": "Tue, 08 Dec 2026 15:00:09 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Reliance Industries, Jio Financial, Vodafone Idea, GMR Airports Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? | Finance Gyani - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PQWZjc0dWdEQ3ZlM5UFpldWdUQnF4Mkw3Ui1kWjNEM2tTSmxKU3AyVDd2SjlxeXYwdU5LRjhqWXE1b0xxQkx3T3BVM3MyWm9RVnN5eVN3?oc=5",
+          "published": "Sat, 05 Dec 2026 12:00:10 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
+      "name": "HDFC Bank",
+      "mentions": 2,
+      "investor_mentions": 0,
+      "commentary_mentions": 2,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "Reliance Industries, HDFC Bank, Jio Financial, Tata Steel, FCL, BEL Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPejRKWnZuMnFteENLLTZEdExGMWhwdDVwUjZodFhsSXhDbDVjVFQtbHR0SWdmaUNaNWNfUW9OYy1YekJjUG9NVXk2enpIYTF3cnNmakpR?oc=5",
+          "published": "Tue, 08 Dec 2026 15:00:09 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "HDFC Bank, Jio Financial, TCS, TMPV, Tata Consumer, IRFC, Karur Vysya Bank Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Sa0M0ZW81MXU4WG1UbnhFNnhRaXpBbVJVQk1XRXE4SklpV0dmcmJadGdudTVEeThwMkFkdGJnN2gtWGpPZHRjbk44NmlHX3FJeHRaRld3?oc=5",
+          "published": "Sat, 05 Dec 2026 14:30:10 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
+      "name": "RVNL",
+      "mentions": 2,
+      "investor_mentions": 0,
+      "commentary_mentions": 2,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "Stock Market : RVNL, Adani Power, Gail, Milky Mist, Crystal Crop Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kVnFERW9URDBVcGZnV1FMdjhtcG9GbVJPMjlrREluVy1Qem5MQlVSeUU5NXhBRE9ka3YyYzIzWHE0YzZZX2ljcHdRNFA4LVViM2ktS3l3?oc=5",
+          "published": "Wed, 09 Dec 2026 04:00:43 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "NSE, BSE, BEL, BDL, RVNL, IRFC, NTPC Green, SAIL, JWL, RailTel \u0915\u0947 Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Vipul Singh - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQc3hucVMxTEhTZE9abGJtejQ2LWR1V29WR1hudjg0VGlMSmw5VHhFNXhxdmhfNGlDREp3dlZRcVFQZzJvN3pBSG5weTZMX2xhNUtkcTJR?oc=5",
+          "published": "Fri, 11 Dec 2026 09:00:27 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
+      "name": "Vodafone Idea",
       "mentions": 2,
       "investor_mentions": 0,
       "commentary_mentions": 2,
@@ -407,40 +516,9 @@
           "evidence_type": "market_commentary"
         },
         {
-          "title": "Tata Sons IPO: Which Tata Stocks Will Gain or Lose? Tata Chemicals, Tata Motors, TCS Explained - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSa3o2SFJqWHhXOUxLdlZVVm1TMDdGMXBwX0t3Y2d3SnRiXzdoVVRUWUxmUGQ4YktYa2xfT3RNeGM2bDZrSGdmLVRaLXVWVEs0X1NsUUdR?oc=5",
-          "published": "Tue, 08 Dec 2026 11:39:38 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "Tata Power",
-      "mentions": 2,
-      "investor_mentions": 0,
-      "commentary_mentions": 2,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "Tata Power - Stock Analysis & Valuation using SOTP Method - FY30 Targets & Management Vision - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43eDg3Y25BeS01MUE3TUxlc2pLa2VkOEk2WjBsTFY4dFFLcDlLSXZWMkwxeWpVcVdGaWdGalpydlVzUTUxTGdvQkNHWUpwdTNKS00zYjBB?oc=5",
-          "published": "Wed, 09 Dec 2026 10:00:35 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Stock Market Next Week \u0c32\u0c4b \u0c1c\u0c30\u0c3f\u0c17\u0c47 \u0c35\u0c3f\u0c02\u0c24 ,Reliance,JioFlatforms,Tata Power,Indigo,NIFTY,BANK NIFTY. - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPTUZ2OHBvZlZWS2V6NHBWaV9nQVBLbVpSVEI5NDB3ZHlrcmFKcWl5b2ZQVFFFdXp2U25mU3pWS1ZueDFuNTBmUHZDN1c4d2h0T2NyUm1B?oc=5",
-          "published": "Sun, 06 Dec 2026 07:49:13 GMT",
+          "title": "Reliance Industries, Jio Financial, Vodafone Idea, GMR Airports Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? | Finance Gyani - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PQWZjc0dWdEQ3ZlM5UFpldWdUQnF4Mkw3Ui1kWjNEM2tTSmxKU3AyVDd2SjlxeXYwdU5LRjhqWXE1b0xxQkx3T3BVM3MyWm9RVnN5eVN3?oc=5",
+          "published": "Sat, 05 Dec 2026 12:00:10 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -472,29 +550,6 @@
           "title": "Jio Financial, TCS, TMPV, Tata Consumer, IRFC, RailTel, Cochin Shipyard Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42VkZ5S0FnMDZtRmxwRF9ReUlGeE1oVFFpRUhCdE9OV2t2dkdzdDdsN3IzSWpab1FwZ0xRaWFCSmJmZGpySDg0eUo0ZTVFeWxhTFZyMUVn?oc=5",
           "published": "Sat, 05 Dec 2026 10:30:18 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "Reliance Industries",
-      "mentions": 1,
-      "investor_mentions": 0,
-      "commentary_mentions": 1,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "Reliance Industries, HDFC Bank, Jio Financial, Tata Steel, FCL, BEL Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPejRKWnZuMnFteENLLTZEdExGMWhwdDVwUjZodFhsSXhDbDVjVFQtbHR0SWdmaUNaNWNfUW9OYy1YekJjUG9NVXk2enpIYTF3cnNmakpR?oc=5",
-          "published": "Tue, 08 Dec 2026 15:00:09 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -595,29 +650,6 @@
       "sufficient": false
     },
     {
-      "name": "RVNL",
-      "mentions": 1,
-      "investor_mentions": 0,
-      "commentary_mentions": 1,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "NSE, BSE, BEL, BDL, RVNL, IRFC, NTPC Green, SAIL, JWL, RailTel \u0915\u0947 Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Vipul Singh - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQc3hucVMxTEhTZE9abGJtejQ2LWR1V29WR1hudjg0VGlMSmw5VHhFNXhxdmhfNGlDREp3dlZRcVFQZzJvN3pBSG5weTZMX2xhNUtkcTJR?oc=5",
-          "published": "Fri, 11 Dec 2026 09:00:27 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
       "name": "BEL",
       "mentions": 1,
       "investor_mentions": 0,
@@ -634,6 +666,29 @@
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xaG5kOUgwTVFCdFRibzNpRzVjTHRsR0JVeU1FRGZPZmxJN29YM3N0X0Z6VGtiRE5KZ20wRnVyTnM1eG1DTFROTXhfNnE3czFwb1E?oc=5",
           "published": "Sun, 06 Dec 2026 04:54:17 GMT",
           "subreddit": "instagram",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
+      "name": "Paytm",
+      "mentions": 1,
+      "investor_mentions": 0,
+      "commentary_mentions": 1,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "Stock In Action: Paytm \u0915\u0947 \u0938\u092d\u0940 Sell Targets Hit, PI Industries \u092e\u0947\u0902 \u0917\u093f\u0930\u093e\u0935\u091f \u0915\u094d\u092f\u094b\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85VE9GWXRqQ1AxdXF3dWVzUkctai1MOFBLZmJVWUZHQVN6bnZqYlRKbUtLV1BadVQxUVpEUGhlNmNMNGl1dWJjYVNLMkVfNmJWcF96YTBn?oc=5",
+          "published": "Wed, 09 Dec 2026 09:08:15 GMT",
+          "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         }
@@ -924,20 +979,6 @@
     },
     {
       "name": "Coal India",
-      "mentions": 0,
-      "investor_mentions": 0,
-      "commentary_mentions": 0,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [],
-      "sufficient": false
-    },
-    {
-      "name": "Paytm",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,

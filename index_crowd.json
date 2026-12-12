@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-11T15:40:28.463246+00:00",
+  "collected_at": "2026-12-12T07:50:41.991348+00:00",
   "method": "explicit_directional_index_forum_titles_v2",
   "minimum_directional": 10,
   "source_health": {
@@ -21,7 +21,7 @@
     },
     "tradingqna": {
       "status": "ok",
-      "recent": 30
+      "recent": 29
     },
     "valuepickr": {
       "status": "ok",
@@ -44,16 +44,23 @@
       "error": "HTTPError"
     }
   },
-  "unique_titles": 36,
+  "unique_titles": 35,
   "indices": {
     "NIFTY 50": {
       "bullish": 0,
       "bearish": 0,
-      "neutral": 1,
+      "neutral": 2,
       "directional": 0,
       "bullish_pct": null,
       "label": "Insufficient Evidence",
       "evidence": [
+        {
+          "title": "Monday ( 14th December) prediction >> NIFTY 50 & BANK NIFTY \u2013 Bullish or Bearish? Topic:",
+          "url": "https://tradingqna.com/t/monday-14th-december-prediction-nifty-50-bank-nifty-bullish-or-bearish-topic/200028",
+          "source": "tradingqna",
+          "published": "2026-12-12T06:02:48+00:00",
+          "sentiment": "neutral"
+        },
         {
           "title": "Weekly Market Metrics (Week 49 (30 Nov\u20134 Dec 2026) | Nifty Struggles at 26,000 | What's Next?",
           "url": "https://tradingqna.com/t/weekly-market-metrics-week-49-30-nov-4-dec-2026-nifty-struggles-at-26-000-whats-next/199910",
@@ -66,11 +73,18 @@
     "BANK NIFTY": {
       "bullish": 0,
       "bearish": 0,
-      "neutral": 2,
+      "neutral": 3,
       "directional": 0,
       "bullish_pct": null,
       "label": "Insufficient Evidence",
       "evidence": [
+        {
+          "title": "Monday ( 14th December) prediction >> NIFTY 50 & BANK NIFTY \u2013 Bullish or Bearish? Topic:",
+          "url": "https://tradingqna.com/t/monday-14th-december-prediction-nifty-50-bank-nifty-bullish-or-bearish-topic/200028",
+          "source": "tradingqna",
+          "published": "2026-12-12T06:02:48+00:00",
+          "sentiment": "neutral"
+        },
         {
           "title": "Feedback: Improve Search Relevance & Priority for Major Indices (NIFTY, BANKNIFTY, SENSEX, MIDCPNIFTY)",
           "url": "https://tradingqna.com/t/feedback-improve-search-relevance-priority-for-major-indices-nifty-banknifty-sensex-midcpnifty/199990",
