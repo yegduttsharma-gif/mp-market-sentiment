@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-15T12:53:07.094391+00:00",
+  "collected_at": "2026-12-16T06:09:44.278204+00:00",
   "method": "explicit_forward_looking_retail_opinion_v16_dedup",
   "sources": [
     "https://www.reddit.com/r/IndianStockMarket/new/.rss?limit=100",
@@ -17,27 +17,28 @@
     "HTTPError: HTTP Error 429: Too Many Requests",
     "HTTPError: HTTP Error 429: Too Many Requests",
     "HTTPError: HTTP Error 429: Too Many Requests",
-    "HTTPError: HTTP Error 429: Too Many Requests"
+    "HTTPError: HTTP Error 429: Too Many Requests",
+    "Indexed search HTTPError"
   ],
   "coverage": "Expanded direct Reddit and Discourse RSS plus search-indexed titles, with a seven-day freshness filter. Indexed platform labels are inferred from publisher titles, not verified platform API access. Coverage varies sharply and is not a representative poll.",
-  "posts_collected": 589,
+  "posts_collected": 580,
   "source_counts": {
-    "tradingqna": 32,
-    "valuepickr": 9,
-    "indexed_reddit": 167,
-    "youtube": 193,
-    "facebook": 93,
-    "instagram": 95,
-    "total_unique": 589
+    "tradingqna": 34,
+    "valuepickr": 5,
+    "indexed_reddit": 160,
+    "youtube": 194,
+    "instagram": 100,
+    "facebook": 87,
+    "total_unique": 580
   },
   "direct_feed_health": {
     "tradingqna": {
       "status": "ok",
-      "recent_items": 27
+      "recent_items": 28
     },
     "valuepickr": {
       "status": "ok",
-      "recent_items": 6
+      "recent_items": 5
     },
     "valuepickr_top": {
       "status": "ok",
@@ -45,7 +46,7 @@
     },
     "tradingqna_active": {
       "status": "ok",
-      "recent_items": 27
+      "recent_items": 28
     }
   },
   "status": "available",
@@ -87,17 +88,9 @@
           "evidence_type": "market_commentary"
         },
         {
-          "title": "Tata Motors PV Share \ud83d\udd25 Market Cap 98,000 Cr \ud83e\udd14 Revenue 4 Lakh Cr \u2705 \u092e\u094c\u0915\u093c\u093e \u0939\u0948 \ud83c\udf1f For Investors - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HZ1JmRnB3Rmd2Y1ZZUnJJb1V5RTJxdXF3cHVtWUNqTVZQT1BzQ212SzVQd0ItdV9mbjdOYVlKd3N5OTBzc1IyUjBXLV83endsS2VTNDVR?oc=5",
-          "published": "Sun, 13 Dec 2026 07:29:30 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Vodafone Idea, Vedanta, Morepen Labs, Swiggy, Tata Motors, HCL Tech Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lUThnVGljV1JoRUJoZFFCYzdBbm9JcXR1WEE0cjVmQmh6RU5QX040ZFFoa0VEdGJ5Y2w4Z2lFc2tWYWdpNXRoVWFKRzBOQkxqY3BVWVJB?oc=5",
-          "published": "Mon, 14 Dec 2026 15:30:08 GMT",
+          "title": "BAD NEWS FOR INDIA\ud83d\ude22\ud83d\udd34 infosys Q3 Results\ud83d\udd34 Vodafone idea\ud83d\udd34 SBI FD Rate Hike\ud83d\udd34 Tata Power\ud83d\udd34 Tata Motors - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14Qm1wX2VtTjB2V2Zxd2pNdmV3R09FSHV1b0RMWmVXVWEzcmUzV1Z1QWdyYUhZVnk2cS12OGE5RXc3dTVrNXNaelZ5QUJJdmRyR3ZZVTd3?oc=5",
+          "published": "Tue, 15 Dec 2026 15:48:55 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -109,15 +102,23 @@
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Vodafone Idea, Vedanta, Morepen Labs, Swiggy, Tata Motors, HCL Tech Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lUThnVGljV1JoRUJoZFFCYzdBbm9JcXR1WEE0cjVmQmh6RU5QX040ZFFoa0VEdGJ5Y2w4Z2lFc2tWYWdpNXRoVWFKRzBOQkxqY3BVWVJB?oc=5",
+          "published": "Mon, 14 Dec 2026 15:30:08 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
         }
       ],
       "sufficient": false
     },
     {
       "name": "IRFC",
-      "mentions": 6,
+      "mentions": 5,
       "investor_mentions": 1,
-      "commentary_mentions": 5,
+      "commentary_mentions": 4,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
@@ -150,72 +151,9 @@
           "evidence_type": "market_commentary"
         },
         {
-          "title": "Kalyanji, BHEL, IRFC, VISL, VOGL, NTPC Green, SunPharma, HDFC Life \u0915\u0947 Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JU0hHQ1ZBNHNWN1EwWkpwOThoSGtWT1BQSG1sLTdUcjJBRFdydlVBc2JGd2NsOWo1djZ2SmtVUVhqWXJ0VzFZNnJpelFWUFRPZUdoWG53?oc=5",
-          "published": "Mon, 14 Dec 2026 02:30:38 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
           "title": "NSE, BSE, BEL, BDL, RVNL, IRFC, NTPC Green, SAIL, JWL, RailTel \u0915\u0947 Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Vipul Singh - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQc3hucVMxTEhTZE9abGJtejQ2LWR1V29WR1hudjg0VGlMSmw5VHhFNXhxdmhfNGlDREp3dlZRcVFQZzJvN3pBSG5weTZMX2xhNUtkcTJR?oc=5",
           "published": "Fri, 11 Dec 2026 09:00:27 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "IRFC, BoB, VISL, Tata Power, PayTM, ASHOKLEY, BBOX, HubTown, Adani Power \u0915\u0947 Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKd3pneGVsWnRWdi1CaXM3Qk1ldGpQd1Z2ZmNva251OVh1aFpQZ3cwSkdFbVJrQ1puTFpBNUI5dXRWaHcxdGFTOXBFTjhSZlpzMEFkRlNn?oc=5",
-          "published": "Mon, 14 Dec 2026 04:00:16 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "Tata Power",
-      "mentions": 5,
-      "investor_mentions": 1,
-      "commentary_mentions": 4,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 1,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "Tata Power and Suzlon both grew revenue by 26%. But their profit numbers tell a very different story \ud83d\udc40 - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMmFNS3VORGtsTmxzdlJuaDFzTGx1b1duNW1XT2MxT0cwa0NWTkllbVVOZVVwZlBxVWNDNjlmaTRvVWViNWE3LXNTSW90RU1oV2dWa19DX29UUUYxUGRZdHNEZzZ6T0RIelVRclZPeEt6bGx1NUlxd3FDeFowV3g0eS1FUlpVbDJDOVJNVWNva090UHNOdXRRX3dyT2pMcERLX3p3ZnhVanBwckJ3Tmc?oc=5",
-          "published": "Mon, 14 Dec 2026 08:33:50 GMT",
-          "subreddit": "indexed_reddit",
-          "sentiment": "neutral",
-          "evidence_type": "investor_discussion"
-        },
-        {
-          "title": "SBI BANK HACKED?\ud83d\ude22\ud83d\udd34 IRFC (MAHARATNA)\ud83d\udd34ADANI,WIPRO SEMICONDUCTOR?\ud83d\udd34TATA POWER LIC\ud83d\udd34RELIANCE\ud83d\udd34TATA SONS IPO - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fdmxSdFhqcXhsWTVGOW9YUjIycEg5aEVZTFlSYkw1UmRtbU5xLXBxTzVjRWxGS21KOEtCSUVyZndjZHZJNUszeFV5LU5WMTloajZFSjln?oc=5",
-          "published": "Sun, 13 Dec 2026 14:15:27 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Tata Sons IPO Latest News | Tata Steel, Tata Power, Tata Investment shareholdres strategy? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qS0pYaUFTd1JKZHhQc3dVRXhZWTI5R3Q5MXlpUkM5eUpWSEtEdjZFR1lkTlo2SE44Q2ljb2t1dzhrUVZXZ3R2QXl6NlMweTZvMFZkWk53?oc=5",
-          "published": "Fri, 11 Dec 2026 14:00:00 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "\u0c35\u0c1a\u0c4d\u0c1a\u0c47 \u0c35\u0c3e\u0c30\u0c02 Stock market \u0c32\u0c4b \u0c18\u0c4b\u0c30\u0c02,TCS,Reliance,Auro pharma,Tata Power,Nazara,NTPC green,Reliance,NIFTY - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtN0VBNTJXZVZfN3RlVFJocWlBSzFNbDBHcmFndTU5SU0zMlNGR2tGOVlZTHNoMzNBUUNtOWE2VThnOWdIdFFMZGV1SDBOcXpRUlNFbDVB?oc=5",
-          "published": "Sun, 13 Dec 2026 12:31:34 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -244,18 +182,18 @@
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "Stock Of The Day \n\nBuy HDFC Bank Futures:\nSL 865 Tgt 883, 890, 898\nFIIs favourite stock\n\nBuy Bajaj Finance Futures:\nSL 1090 Tgt 1114, 1125, 1135\nAnother FIIs favourite stock\n\nSell Muthoot Fin Futures:\nSL 2505 Tgt 2450, 2425, 2400\nSharp fall in gold prices\n\n#StockOfTheDay #HDFCBank #BajajFinance #MuthootFinance #FIIs #GoldPrices #TradingStrategy #StockMarket - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNmh6YVNmblNtMnJGNE1laThMUHhkYnVYbVB1d2pidHZuZzNKeUpMYUotVnNHMXMwZXFhZVF4aGpsMGJoOHRrbEJRbHBfRkl1M1ZJWWF1aWhTTVd5bTkyTG5fMVg5aDZOaGFoY1V3VjZGRVY4Q3RkXzVDb3k4VTg0Z2swM0F4QWZPRE1maDJneU45N0ZYM1R1TEJWOWppS2xrTGxpci1Kc3ZaWHBKSWxpVGltejkwNW5Sb2pKTm9Nak0wOWZKcndsc1R3ZUsyUXJ2QU85ZmlabmwwS1EyLVZoNEl3?oc=5",
-          "published": "Tue, 15 Dec 2026 04:30:12 GMT",
-          "subreddit": "facebook",
+          "title": "The leaders of the Nifty 50 have evolved over time, but how much have their stock prices changed? From Reliance and HDFC Bank to Airtel, ICICI Bank and SBI, this comparison looks at their price movements over five years, highlighting how different compani - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oSU81VjVjUTN0bEt6TlhfcFFST3FKT2ZYcHZEVU16MlhMTVJqTXBXLVJPMDh3Q1FuejU4RjY3bXpILXFuZzRrZGJaUWkzTWUwanc?oc=5",
+          "published": "Tue, 15 Dec 2026 12:19:57 GMT",
+          "subreddit": "instagram",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         },
         {
-          "title": "Reliance Industries, HDFC Bank, Jio Financial, Tata Steel, FCL, BEL Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPejRKWnZuMnFteENLLTZEdExGMWhwdDVwUjZodFhsSXhDbDVjVFQtbHR0SWdmaUNaNWNfUW9OYy1YekJjUG9NVXk2enpIYTF3cnNmakpR?oc=5",
-          "published": "Tue, 08 Dec 2026 15:00:09 GMT",
-          "subreddit": "youtube",
+          "title": "Stock Of The Day \n\nBuy HDFC Bank Futures:\nSL 865 Tgt 883, 890, 898\nFIIs favourite stock\n\nBuy Bajaj Finance Futures:\nSL 1090 Tgt 1114, 1125, 1135\nAnother FIIs favourite stock\n\nSell Muthoot Fin Futures:\nSL 2505 Tgt 2450, 2425, 2400\nSharp fall in gold prices\n\n#StockOfTheDay #HDFCBank #BajajFinance #MuthootFinance #FIIs #GoldPrices #TradingStrategy #StockMarket - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNmh6YVNmblNtMnJGNE1laThMUHhkYnVYbVB1d2pidHZuZzNKeUpMYUotVnNHMXMwZXFhZVF4aGpsMGJoOHRrbEJRbHBfRkl1M1ZJWWF1aWhTTVd5bTkyTG5fMVg5aDZOaGFoY1V3VjZGRVY4Q3RkXzVDb3k4VTg0Z2swM0F4QWZPRE1maDJneU45N0ZYM1R1TEJWOWppS2xrTGxpci1Kc3ZaWHBKSWxpVGltejkwNW5Sb2pKTm9Nak0wOWZKcndsc1R3ZUsyUXJ2QU85ZmlabmwwS1EyLVZoNEl3?oc=5",
+          "published": "Tue, 15 Dec 2026 04:30:12 GMT",
+          "subreddit": "facebook",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         },
@@ -279,11 +217,11 @@
       "sufficient": false
     },
     {
-      "name": "Adani Power",
+      "name": "Tata Power",
       "mentions": 4,
       "investor_mentions": 0,
       "commentary_mentions": 4,
-      "commentary_bullish": 1,
+      "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
       "bearish": 0,
@@ -291,13 +229,91 @@
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "One stock. \u20b91.8 lakh crore in market cap gains! \n\nICICI Bank leads the Nifty 500 in 2026 so far, followed by Divi\u2019s Labs and SBI.\n\nWhich stock surprised you the most this year? \n\nShare this with someone who follows the stock market!\n\n#nifty #sbi #adani #kotak #bajaj\n Nifty 500, stock market 2026, ICICI Bank, Divi's Laboratories, SBI shares, Adani Power, Adani Ports, Eternal stock, Laurus Labs, Solar Industries, Kotak Mahindra Bank, Bajaj Finance, market cap gainers, Indian stock market, stock market news 2026 - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSGRLNGVYT2Zub05yb3pIeXo3NUg0ZkI2eW5BcFJid1BMeE92UkpEVnpxclBCWVZyaHRfb2VELTUxUF81czFPVHJXaVVZZTZFU0M1ZTh2bmhpYUE2QnV1UV8xSlJVWWJIRFJFRFhaS1l4YTNIM1dBZFhjZmRDUHJiRnZwMUlyczZnZ0tPVDM0Rm1xa1p2STFrR3V2U1hEc0N4Q3R1cTBoazVYblBJNkNmdEQ1Ukp6S2ZkSFhUTk9IRzl4UFh6MWVNa0tTeFVBU2RQVTFUX1FTTQ?oc=5",
-          "published": "Tue, 15 Dec 2026 11:58:06 GMT",
-          "subreddit": "facebook",
+          "title": "SBI BANK HACKED?\ud83d\ude22\ud83d\udd34 IRFC (MAHARATNA)\ud83d\udd34ADANI,WIPRO SEMICONDUCTOR?\ud83d\udd34TATA POWER LIC\ud83d\udd34RELIANCE\ud83d\udd34TATA SONS IPO - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fdmxSdFhqcXhsWTVGOW9YUjIycEg5aEVZTFlSYkw1UmRtbU5xLXBxTzVjRWxGS21KOEtCSUVyZndjZHZJNUszeFV5LU5WMTloajZFSjln?oc=5",
+          "published": "Sun, 13 Dec 2026 14:15:27 GMT",
+          "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         },
+        {
+          "title": "BAD NEWS FOR INDIA\ud83d\ude22\ud83d\udd34 infosys Q3 Results\ud83d\udd34 Vodafone idea\ud83d\udd34 SBI FD Rate Hike\ud83d\udd34 Tata Power\ud83d\udd34 Tata Motors - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14Qm1wX2VtTjB2V2Zxd2pNdmV3R09FSHV1b0RMWmVXVWEzcmUzV1Z1QWdyYUhZVnk2cS12OGE5RXc3dTVrNXNaelZ5QUJJdmRyR3ZZVTd3?oc=5",
+          "published": "Tue, 15 Dec 2026 15:48:55 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Tata Sons IPO Latest News | Tata Steel, Tata Power, Tata Investment shareholdres strategy? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qS0pYaUFTd1JKZHhQc3dVRXhZWTI5R3Q5MXlpUkM5eUpWSEtEdjZFR1lkTlo2SE44Q2ljb2t1dzhrUVZXZ3R2QXl6NlMweTZvMFZkWk53?oc=5",
+          "published": "Fri, 11 Dec 2026 14:00:00 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "IRFC, BoB, VISL, Tata Power, PayTM, ASHOKLEY, BBOX, HubTown, Adani Power \u0915\u0947 Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKd3pneGVsWnRWdi1CaXM3Qk1ldGpQd1Z2ZmNva251OVh1aFpQZ3cwSkdFbVJrQ1puTFpBNUI5dXRWaHcxdGFTOXBFTjhSZlpzMEFkRlNn?oc=5",
+          "published": "Mon, 14 Dec 2026 04:00:16 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
+      "name": "ICICI Bank",
+      "mentions": 3,
+      "investor_mentions": 1,
+      "commentary_mentions": 2,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 1,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "One stock. \u20b91.8 lakh crore in market cap gains! ICICI Bank leads the Nifty 500 in 2026 so far, followed by Divi\u2019s Labs and SBI. Which stock surprised you the most this year? Share this with someone who follows the stock market! #nifty #sbi #adani #kotak #bajaj - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45TzNXc29LYTJZUVhOeUN5YV9MZjRENTJFTlNGMl9Wc0dTZmgwQ25MeGlWT0tad092UDk4cnRPeTN1NlZwNHl4M3FFNjVoZ2xuMFE?oc=5",
+          "published": "Tue, 15 Dec 2026 11:57:54 GMT",
+          "subreddit": "instagram",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "The leaders of the Nifty 50 have evolved over time, but how much have their stock prices changed? From Reliance and HDFC Bank to Airtel, ICICI Bank and SBI, this comparison looks at their price movements over five years, highlighting how different compani - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oSU81VjVjUTN0bEt6TlhfcFFST3FKT2ZYcHZEVU16MlhMTVJqTXBXLVJPMDh3Q1FuejU4RjY3bXpILXFuZzRrZGJaUWkzTWUwanc?oc=5",
+          "published": "Tue, 15 Dec 2026 12:19:57 GMT",
+          "subreddit": "instagram",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Nov 2026: what 786 active mutual funds bought and sold. HDFC Bank in, ICICI Bank out - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcExxNzJXdXo1MGc3YmNBTHNOWUhlZ0I3VVhXTExDTVcyV2w2dk1uVDJSa2RaVWdMZ1VWdGlhRDRES0ladTRqQ3FxZUdBQndqVjZ6UEN6OW9XT3QyVzE0bFMzTF9Nbm9pQTBvWUFuR1BNU3BGTE5UaEZtWktUbEtVM1l1enMtX0ZYWlpUcUpGb0dpalFlTFRkaldKNlZtRE5QRUgtNG5NVHpZNVdXX2c?oc=5",
+          "published": "Sat, 12 Dec 2026 14:32:29 GMT",
+          "subreddit": "indexed_reddit",
+          "sentiment": "neutral",
+          "evidence_type": "investor_discussion"
+        }
+      ],
+      "sufficient": false
+    },
+    {
+      "name": "Adani Power",
+      "mentions": 3,
+      "investor_mentions": 0,
+      "commentary_mentions": 3,
+      "commentary_bullish": 1,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
         {
           "title": "Stock Of The Day \n\nBuy Adani Power Futures:\nSL 183 Tgt 189, 191, 193\nPost block deal, stock is at good level. \n\nZydus Life Futures:\nCompany entered an exclusive license for a big drug\n\nPB Fin Tech Futures:\nMarket expecting final IRDA guidelines will be less stringent\n\n#StockOfTheDay #AdaniPower #ZydusLife #PBFintech #Policybazaar #BlockDeal - Facebook",
           "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYnVXR2NwZ0YtRW41WmNwcko2RktybDB6YUZHZHZwX0xZWEgzcXRsTGNDYllpRWJfS3JoczZPeU43cU9oV3NWUVFraVVNRmpnLUdYdjZfQ1N0WDNGS2NlS2RtZ3pYVjBwak83QTVsMDN5WkdwaXM2ZUY2SlFHcFpaLWdIWnVfWldaX3V4THo4MVE3YkdsYlBKT21ia2RXVVY4U05fOW1JWXhYZkNYdjlTQnpsVkIySU4tOU5FT1F4MWNXU3dTaGw3d05HRGRZX1FRcTU5NGNTNjRUV3ZfdWlzcQ?oc=5",
@@ -326,38 +342,7 @@
       "sufficient": false
     },
     {
-      "name": "ICICI Bank",
-      "mentions": 2,
-      "investor_mentions": 1,
-      "commentary_mentions": 1,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 1,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "One stock. \u20b91.8 lakh crore in market cap gains! \n\nICICI Bank leads the Nifty 500 in 2026 so far, followed by Divi\u2019s Labs and SBI.\n\nWhich stock surprised you the most this year? \n\nShare this with someone who follows the stock market!\n\n#nifty #sbi #adani #kotak #bajaj\n Nifty 500, stock market 2026, ICICI Bank, Divi's Laboratories, SBI shares, Adani Power, Adani Ports, Eternal stock, Laurus Labs, Solar Industries, Kotak Mahindra Bank, Bajaj Finance, market cap gainers, Indian stock market, stock market news 2026 - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSGRLNGVYT2Zub05yb3pIeXo3NUg0ZkI2eW5BcFJid1BMeE92UkpEVnpxclBCWVZyaHRfb2VELTUxUF81czFPVHJXaVVZZTZFU0M1ZTh2bmhpYUE2QnV1UV8xSlJVWWJIRFJFRFhaS1l4YTNIM1dBZFhjZmRDUHJiRnZwMUlyczZnZ0tPVDM0Rm1xa1p2STFrR3V2U1hEc0N4Q3R1cTBoazVYblBJNkNmdEQ1Ukp6S2ZkSFhUTk9IRzl4UFh6MWVNa0tTeFVBU2RQVTFUX1FTTQ?oc=5",
-          "published": "Tue, 15 Dec 2026 11:58:06 GMT",
-          "subreddit": "facebook",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Nov 2026: what 786 active mutual funds bought and sold. HDFC Bank in, ICICI Bank out - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcExxNzJXdXo1MGc3YmNBTHNOWUhlZ0I3VVhXTExDTVcyV2w2dk1uVDJSa2RaVWdMZ1VWdGlhRDRES0ladTRqQ3FxZUdBQndqVjZ6UEN6OW9XT3QyVzE0bFMzTF9Nbm9pQTBvWUFuR1BNU3BGTE5UaEZtWktUbEtVM1l1enMtX0ZYWlpUcUpGb0dpalFlTFRkaldKNlZtRE5QRUgtNG5NVHpZNVdXX2c?oc=5",
-          "published": "Sat, 12 Dec 2026 14:32:29 GMT",
-          "subreddit": "indexed_reddit",
-          "sentiment": "neutral",
-          "evidence_type": "investor_discussion"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "BHEL",
+      "name": "Vodafone Idea",
       "mentions": 2,
       "investor_mentions": 0,
       "commentary_mentions": 2,
@@ -369,79 +354,17 @@
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "#MintMarkets | The Indian stock market benchmark indices, Sensex and Nifty 50, are likely to open higher today, supported by optimism surrounding the India-Canada trade deal.\n\nTop stocks to watch today \ud83d\udc47\nhttps://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-wipro-black-box-bhel-vedanta-oil-g-shares-in-focus-on-monday-14-dec-full-list-11797212253373.html - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdkxsYkVMMTdPVUtlVDZvUTJ1TmZfRERjY01GZkRyczNaemtjOTF6WEpLekwxTEdOb2lLaFdVMVNXUXlmVEtqdVQ1UzZIQUNrd3FnYnJxS3RELXc4WTZxN2dfb3pUcTE2blJTakwxTHBydFFxRlY2Z3g5OEYyVV9HRnIySnptRUNLMmc4ZjVjeTVUQVNQaFREMGJqREpFcDNwa2E1a0ZnNm9hdFI3X01BS2lhdXlmU3E4SGhKTzRPVXVVeVA0VVNJMk1oQktfbHFpbDhrQVVn?oc=5",
-          "published": "Mon, 14 Dec 2026 02:19:52 GMT",
-          "subreddit": "facebook",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Kalyanji, BHEL, IRFC, VISL, VOGL, NTPC Green, SunPharma, HDFC Life \u0915\u0947 Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JU0hHQ1ZBNHNWN1EwWkpwOThoSGtWT1BQSG1sLTdUcjJBRFdydlVBc2JGd2NsOWo1djZ2SmtVUVhqWXJ0VzFZNnJpelFWUFRPZUdoWG53?oc=5",
-          "published": "Mon, 14 Dec 2026 02:30:38 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "Zomato / Eternal",
-      "mentions": 2,
-      "investor_mentions": 0,
-      "commentary_mentions": 2,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "One stock. \u20b91.8 lakh crore in market cap gains! \n\nICICI Bank leads the Nifty 500 in 2026 so far, followed by Divi\u2019s Labs and SBI.\n\nWhich stock surprised you the most this year? \n\nShare this with someone who follows the stock market!\n\n#nifty #sbi #adani #kotak #bajaj\n Nifty 500, stock market 2026, ICICI Bank, Divi's Laboratories, SBI shares, Adani Power, Adani Ports, Eternal stock, Laurus Labs, Solar Industries, Kotak Mahindra Bank, Bajaj Finance, market cap gainers, Indian stock market, stock market news 2026 - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSGRLNGVYT2Zub05yb3pIeXo3NUg0ZkI2eW5BcFJid1BMeE92UkpEVnpxclBCWVZyaHRfb2VELTUxUF81czFPVHJXaVVZZTZFU0M1ZTh2bmhpYUE2QnV1UV8xSlJVWWJIRFJFRFhaS1l4YTNIM1dBZFhjZmRDUHJiRnZwMUlyczZnZ0tPVDM0Rm1xa1p2STFrR3V2U1hEc0N4Q3R1cTBoazVYblBJNkNmdEQ1Ukp6S2ZkSFhUTk9IRzl4UFh6MWVNa0tTeFVBU2RQVTFUX1FTTQ?oc=5",
-          "published": "Tue, 15 Dec 2026 11:58:06 GMT",
-          "subreddit": "facebook",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Eternal stock opened at \u20b9382 apiece on NSE today, as compared to previous close of \u20b9379.40 on Tuesday and touched an intraday high of \u20b9405.65 on December 9. - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSjhSU0hiVVctc3RHcTlnbDF2a2ltcUJHdEhZN1NmUjhEanpGVDhmRzloZnRTblRLLThOb0IxMzJ3YVJfUXd4UGIwcXE5S1VqX0piOU81d0MwNmNweW1OcHBiaHQ1TWFxc0NfMHZ5TlpoSzB5dUhpbU5Gcml0V1ZDVWRuS0w5WV84cHBYUk5ZcWVQVGluejVkb1JFVnFvaU5Pdk5XSUJ0VWEyaWV3bDI1R1pCRFYtN182MklqWVdFZlQybG14STFza3AwWG5xT0R6bGV2WC1n?oc=5",
-          "published": "Wed, 09 Dec 2026 11:31:16 GMT",
-          "subreddit": "facebook",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "Paytm",
-      "mentions": 2,
-      "investor_mentions": 0,
-      "commentary_mentions": 2,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "Daily Stock Market News (10 Dec 2026): Fed Hikes Rates, Paytm & Mphasis Block Deals, Sagarmala 2.0 - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQdnNVWjlJZ21FSDhUMVNHMWdBak9qdEVQV1l1S3RfQ2JtYjBZOENmSHlEYjZ4MDVOV2RudFU1RGltcDRxRS1ERVNveTdBYkhGWUtDZVN3?oc=5",
-          "published": "Thu, 10 Dec 2026 01:45:29 GMT",
+          "title": "BAD NEWS FOR INDIA\ud83d\ude22\ud83d\udd34 infosys Q3 Results\ud83d\udd34 Vodafone idea\ud83d\udd34 SBI FD Rate Hike\ud83d\udd34 Tata Power\ud83d\udd34 Tata Motors - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14Qm1wX2VtTjB2V2Zxd2pNdmV3R09FSHV1b0RMWmVXVWEzcmUzV1Z1QWdyYUhZVnk2cS12OGE5RXc3dTVrNXNaelZ5QUJJdmRyR3ZZVTd3?oc=5",
+          "published": "Tue, 15 Dec 2026 15:48:55 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         },
         {
-          "title": "IRFC, BoB, VISL, Tata Power, PayTM, ASHOKLEY, BBOX, HubTown, Adani Power \u0915\u0947 Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKd3pneGVsWnRWdi1CaXM3Qk1ldGpQd1Z2ZmNva251OVh1aFpQZ3cwSkdFbVJrQ1puTFpBNUI5dXRWaHcxdGFTOXBFTjhSZlpzMEFkRlNn?oc=5",
-          "published": "Mon, 14 Dec 2026 04:00:16 GMT",
+          "title": "Vodafone Idea, Vedanta, Morepen Labs, Swiggy, Tata Motors, HCL Tech Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lUThnVGljV1JoRUJoZFFCYzdBbm9JcXR1WEE0cjVmQmh6RU5QX040ZFFoa0VEdGJ5Y2w4Z2lFc2tWYWdpNXRoVWFKRzBOQkxqY3BVWVJB?oc=5",
+          "published": "Mon, 14 Dec 2026 15:30:08 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -481,7 +404,69 @@
       "sufficient": false
     },
     {
-      "name": "Reliance Industries",
+      "name": "Adani Green",
+      "mentions": 2,
+      "investor_mentions": 1,
+      "commentary_mentions": 1,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 1,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "Stock In News SAIL, Adani Green, NLC India \u0938\u092e\u0947\u0924 \u0906\u091c \u0915\u093f\u0928 \u0936\u0947\u092f\u0930\u094b\u0902 \u092a\u0930 \u092b\u094b\u0915\u0938? \u0916\u092c\u0930\u094b\u0902 \u0935\u093e\u0932\u0947 \u0915\u093f\u0928 \u0938\u094d\u091f\u0949\u0915\u094d\u0938 \u0915\u0947 \u0926\u092e \u092a\u0930 \u092c\u093e\u091c\u093e\u0930 \u092e\u0947\u0902 \u0930\u0939\u0947\u0917\u093e \u0924\u0917\u0921\u093c\u093e \u090f\u0915\u094d\u0936\u0928? \u091c\u093e\u0928\u093f\u090f #StockInNews \u092e\u0947\u0902... \u0916\u092c\u0930\u094b\u0902 \u0915\u0947 \u0926\u092e \u092a\u0930 \u0906\u091c \u0915\u0939\u093e\u0902 \u0939\u0948 \u090f\u0915\u094d\u0936\u0928 #SAIL #SAILShare - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RNnBxZHhESmpHZ3AyeEVZYy1qRjVKZkdOZ3dSRnZ1TlJxbGx5VDNmWV9LbFFsWFl1a19aaVdfSGltSVIzd2RHN2Y3clZKWWJFNTdxTlpR?oc=5",
+          "published": "Fri, 11 Dec 2026 01:52:29 GMT",
+          "subreddit": "instagram",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Adani Green Energy is a bad stock to invest. - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZFJsQXNLLUNmWi1ROTB6eFFyOEhhdXNBTEQ2ZDFSTENBNm9SZWNWSjVkbWhhbjNhRDlRRDFVeDZ5VVdlWTk4UlVMdUxNZU10UkZQcEhodlM1bFlEM3owNVc1X1F1ZzVwR2xkQXhmUUNQX1lQVlRMU1pMTDlydG5FSWw2SU55VkJWVHFQR1RCRUhKVnljd2ppRU5FR1E3UVRqM3BoM2UtZw?oc=5",
+          "published": "Wed, 16 Dec 2026 05:09:29 GMT",
+          "subreddit": "indexed_reddit",
+          "sentiment": "neutral",
+          "evidence_type": "investor_discussion"
+        }
+      ],
+      "sufficient": false
+    },
+    {
+      "name": "Maruti Suzuki",
+      "mentions": 2,
+      "investor_mentions": 0,
+      "commentary_mentions": 2,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "Stock Market LIVE : Sky Gold, Maruti Suzuki, HG Infra, Grasim Ind. Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KNzdKOUdPNTY3S1NEeEFDTDJVUWtTYzVMTkIxeDMxcl9WSW5id09Kc0ZPVGVqNmVYOUJfSko0QURQY25VaEtJTllvYWEtcV9kdjB5Qmh3?oc=5",
+          "published": "Wed, 16 Dec 2026 02:30:19 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Hero MotoCorp, Tata Motors PV, Maruti Suzuki, M&M, Swiggy, Ambuja Cements Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XSE1lZ2lsZmFyaVlNWUtscVlaMU0zMzQ3YWwtVkwtVTNLYTB3NDVRR0pWSUlUWlcwUXRrdlpGT0dyNFFwNk5XTGF4SVZaY0NRcVVOOVV3?oc=5",
+          "published": "Tue, 15 Dec 2026 06:30:15 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
+      "name": "Tata Consultancy Services",
       "mentions": 1,
       "investor_mentions": 0,
       "commentary_mentions": 1,
@@ -493,10 +478,10 @@
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "Reliance Industries, HDFC Bank, Jio Financial, Tata Steel, FCL, BEL Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPejRKWnZuMnFteENLLTZEdExGMWhwdDVwUjZodFhsSXhDbDVjVFQtbHR0SWdmaUNaNWNfUW9OYy1YekJjUG9NVXk2enpIYTF3cnNmakpR?oc=5",
-          "published": "Tue, 08 Dec 2026 15:00:09 GMT",
-          "subreddit": "youtube",
+          "title": "[#LinkInBio] Even Dalal Street's most trusted blue chips can quietly drain your portfolio | While India's post-pandemic stock market boom produced spectacular multibaggers, dependable wealth creators such as Tata Consultancy Services (TCS), Hindustan Unil - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwSkQ3N1F2VmhOdWNqZjBtR1lpaWF5a3ZqOHo3UW9hTTV1LUVtcmNqWFN1QmtOcHJRUW9lOVN4bVlMOXk3dFFpXy1aUEVSRDRxeXc?oc=5",
+          "published": "Tue, 15 Dec 2026 16:27:25 GMT",
+          "subreddit": "instagram",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         }
@@ -516,9 +501,9 @@
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "Tata Steel, Vi, IFCI, IRB Infra, SBI, Infosys, HFCL, MTNL, Munjal Auto Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0Q1BTblhRMWY0T2x3TFNrNlFjekpibEE0NUU3OG9nUE1RNVppNHo1OFZNNDVtenluSXViWnJycFM4aWh5NEZ5MjV6cGEya1FRZTZ0NkFR?oc=5",
-          "published": "Sat, 12 Dec 2026 07:30:07 GMT",
+          "title": "BAD NEWS FOR INDIA\ud83d\ude22\ud83d\udd34 infosys Q3 Results\ud83d\udd34 Vodafone idea\ud83d\udd34 SBI FD Rate Hike\ud83d\udd34 Tata Power\ud83d\udd34 Tata Motors - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14Qm1wX2VtTjB2V2Zxd2pNdmV3R09FSHV1b0RMWmVXVWEzcmUzV1Z1QWdyYUhZVnk2cS12OGE5RXc3dTVrNXNaelZ5QUJJdmRyR3ZZVTd3?oc=5",
+          "published": "Tue, 15 Dec 2026 15:48:55 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -573,6 +558,52 @@
       "sufficient": false
     },
     {
+      "name": "BHEL",
+      "mentions": 1,
+      "investor_mentions": 0,
+      "commentary_mentions": 1,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "#MintMarkets | The Indian stock market benchmark indices, Sensex and Nifty 50, are likely to open higher today, supported by optimism surrounding the India-Canada trade deal.\n\nTop stocks to watch today \ud83d\udc47\nhttps://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-wipro-black-box-bhel-vedanta-oil-g-shares-in-focus-on-monday-14-dec-full-list-11797212253373.html - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdkxsYkVMMTdPVUtlVDZvUTJ1TmZfRERjY01GZkRyczNaemtjOTF6WEpLekwxTEdOb2lLaFdVMVNXUXlmVEtqdVQ1UzZIQUNrd3FnYnJxS3RELXc4WTZxN2dfb3pUcTE2blJTakwxTHBydFFxRlY2Z3g5OEYyVV9HRnIySnptRUNLMmc4ZjVjeTVUQVNQaFREMGJqREpFcDNwa2E1a0ZnNm9hdFI3X01BS2lhdXlmU3E4SGhKTzRPVXVVeVA0VVNJMk1oQktfbHFpbDhrQVVn?oc=5",
+          "published": "Mon, 14 Dec 2026 02:19:52 GMT",
+          "subreddit": "facebook",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
+      "name": "IREDA",
+      "mentions": 1,
+      "investor_mentions": 0,
+      "commentary_mentions": 1,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "IREDA, Suzlon, NSE, BSE, BEML, MEESHO, First Cry, HDFC Bk, BCCL \u0915\u0947 Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Vipul Singh - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TZVk5OWppdi1yUlBUaUJpdXJGUWNENHZTY2Q4eC1pTGx0ZVJxem9yU2tYNGxsR1F3TmhKRW1FSTIybExHSzdNeDc0QkctTGVuemVVSTJ3?oc=5",
+          "published": "Tue, 15 Dec 2026 14:30:17 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
       "name": "RVNL",
       "mentions": 1,
       "investor_mentions": 0,
@@ -596,7 +627,7 @@
       "sufficient": false
     },
     {
-      "name": "Jio Financial",
+      "name": "Zomato / Eternal",
       "mentions": 1,
       "investor_mentions": 0,
       "commentary_mentions": 1,
@@ -608,10 +639,10 @@
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "Reliance Industries, HDFC Bank, Jio Financial, Tata Steel, FCL, BEL Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPejRKWnZuMnFteENLLTZEdExGMWhwdDVwUjZodFhsSXhDbDVjVFQtbHR0SWdmaUNaNWNfUW9OYy1YekJjUG9NVXk2enpIYTF3cnNmakpR?oc=5",
-          "published": "Tue, 08 Dec 2026 15:00:09 GMT",
-          "subreddit": "youtube",
+          "title": "Eternal stock opened at \u20b9382 apiece on NSE today, as compared to previous close of \u20b9379.40 on Tuesday and touched an intraday high of \u20b9405.65 on December 9. - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSjhSU0hiVVctc3RHcTlnbDF2a2ltcUJHdEhZN1NmUjhEanpGVDhmRzloZnRTblRLLThOb0IxMzJ3YVJfUXd4UGIwcXE5S1VqX0piOU81d0MwNmNweW1OcHBiaHQ1TWFxc0NfMHZ5TlpoSzB5dUhpbU5Gcml0V1ZDVWRuS0w5WV84cHBYUk5ZcWVQVGluejVkb1JFVnFvaU5Pdk5XSUJ0VWEyaWV3bDI1R1pCRFYtN182MklqWVdFZlQybG14STFza3AwWG5xT0R6bGV2WC1n?oc=5",
+          "published": "Wed, 09 Dec 2026 11:31:16 GMT",
+          "subreddit": "facebook",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         }
@@ -619,7 +650,7 @@
       "sufficient": false
     },
     {
-      "name": "Vodafone Idea",
+      "name": "Paytm",
       "mentions": 1,
       "investor_mentions": 0,
       "commentary_mentions": 1,
@@ -631,9 +662,9 @@
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "Vodafone Idea, Vedanta, Morepen Labs, Swiggy, Tata Motors, HCL Tech Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lUThnVGljV1JoRUJoZFFCYzdBbm9JcXR1WEE0cjVmQmh6RU5QX040ZFFoa0VEdGJ5Y2w4Z2lFc2tWYWdpNXRoVWFKRzBOQkxqY3BVWVJB?oc=5",
-          "published": "Mon, 14 Dec 2026 15:30:08 GMT",
+          "title": "IRFC, BoB, VISL, Tata Power, PayTM, ASHOKLEY, BBOX, HubTown, Adani Power \u0915\u0947 Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKd3pneGVsWnRWdi1CaXM3Qk1ldGpQd1Z2ZmNva251OVh1aFpQZ3cwSkdFbVJrQ1puTFpBNUI5dXRWaHcxdGFTOXBFTjhSZlpzMEFkRlNn?oc=5",
+          "published": "Mon, 14 Dec 2026 04:00:16 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -644,29 +675,6 @@
     {
       "name": "Suzlon Energy",
       "mentions": 1,
-      "investor_mentions": 1,
-      "commentary_mentions": 0,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 1,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "Tata Power and Suzlon both grew revenue by 26%. But their profit numbers tell a very different story \ud83d\udc40 - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMmFNS3VORGtsTmxzdlJuaDFzTGx1b1duNW1XT2MxT0cwa0NWTkllbVVOZVVwZlBxVWNDNjlmaTRvVWViNWE3LXNTSW90RU1oV2dWa19DX29UUUYxUGRZdHNEZzZ6T0RIelVRclZPeEt6bGx1NUlxd3FDeFowV3g0eS1FUlpVbDJDOVJNVWNva090UHNOdXRRX3dyT2pMcERLX3p3ZnhVanBwckJ3Tmc?oc=5",
-          "published": "Mon, 14 Dec 2026 08:33:50 GMT",
-          "subreddit": "indexed_reddit",
-          "sentiment": "neutral",
-          "evidence_type": "investor_discussion"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "Adani Green",
-      "mentions": 1,
       "investor_mentions": 0,
       "commentary_mentions": 1,
       "commentary_bullish": 0,
@@ -677,33 +685,10 @@
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "Stock In News SAIL, Adani Green, NLC India \u0938\u092e\u0947\u0924 \u0906\u091c \u0915\u093f\u0928 \u0936\u0947\u092f\u0930\u094b\u0902 \u092a\u0930 \u092b\u094b\u0915\u0938? \u0916\u092c\u0930\u094b\u0902 \u0935\u093e\u0932\u0947 \u0915\u093f\u0928 \u0938\u094d\u091f\u0949\u0915\u094d\u0938 \u0915\u0947 \u0926\u092e \u092a\u0930 \u092c\u093e\u091c\u093e\u0930 \u092e\u0947\u0902 \u0930\u0939\u0947\u0917\u093e \u0924\u0917\u0921\u093c\u093e \u090f\u0915\u094d\u0936\u0928? \u091c\u093e\u0928\u093f\u090f #StockInNews \u092e\u0947\u0902... \u0916\u092c\u0930\u094b\u0902 \u0915\u0947 \u0926\u092e \u092a\u0930 \u0906\u091c \u0915\u0939\u093e\u0902 \u0939\u0948 \u090f\u0915\u094d\u0936\u0928 #SAIL #SAILShare - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RNnBxZHhESmpHZ3AyeEVZYy1qRjVKZkdOZ3dSRnZ1TlJxbGx5VDNmWV9LbFFsWFl1a19aaVdfSGltSVIzd2RHN2Y3clZKWWJFNTdxTlpR?oc=5",
-          "published": "Fri, 11 Dec 2026 01:52:29 GMT",
-          "subreddit": "instagram",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "Adani Ports",
-      "mentions": 1,
-      "investor_mentions": 0,
-      "commentary_mentions": 1,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "One stock. \u20b91.8 lakh crore in market cap gains! \n\nICICI Bank leads the Nifty 500 in 2026 so far, followed by Divi\u2019s Labs and SBI.\n\nWhich stock surprised you the most this year? \n\nShare this with someone who follows the stock market!\n\n#nifty #sbi #adani #kotak #bajaj\n Nifty 500, stock market 2026, ICICI Bank, Divi's Laboratories, SBI shares, Adani Power, Adani Ports, Eternal stock, Laurus Labs, Solar Industries, Kotak Mahindra Bank, Bajaj Finance, market cap gainers, Indian stock market, stock market news 2026 - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSGRLNGVYT2Zub05yb3pIeXo3NUg0ZkI2eW5BcFJid1BMeE92UkpEVnpxclBCWVZyaHRfb2VELTUxUF81czFPVHJXaVVZZTZFU0M1ZTh2bmhpYUE2QnV1UV8xSlJVWWJIRFJFRFhaS1l4YTNIM1dBZFhjZmRDUHJiRnZwMUlyczZnZ0tPVDM0Rm1xa1p2STFrR3V2U1hEc0N4Q3R1cTBoazVYblBJNkNmdEQ1Ukp6S2ZkSFhUTk9IRzl4UFh6MWVNa0tTeFVBU2RQVTFUX1FTTQ?oc=5",
-          "published": "Tue, 15 Dec 2026 11:58:06 GMT",
-          "subreddit": "facebook",
+          "title": "IREDA, Suzlon, NSE, BSE, BEML, MEESHO, First Cry, HDFC Bk, BCCL \u0915\u0947 Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Vipul Singh - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TZVk5OWppdi1yUlBUaUJpdXJGUWNENHZTY2Q4eC1pTGx0ZVJxem9yU2tYNGxsR1F3TmhKRW1FSTIybExHSzdNeDc0QkctTGVuemVVSTJ3?oc=5",
+          "published": "Tue, 15 Dec 2026 14:30:17 GMT",
+          "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         }
@@ -749,75 +734,6 @@
           "title": "Brokerage Report on Indian Stocks: GS On Life Insurance | Citi On IndusInd Bank | Axis Bank | Nomura - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtZkRtS0FFQmRfNmVkZkw3MXVJTVFrTWtUWFpqQUozSmU5c3cweUloSlVXX0ktOXhTRkZYay0wb1ctQmQwTC1GUDRickVOYm5fZXhkWnB3?oc=5",
           "published": "Tue, 15 Dec 2026 04:00:16 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "Kotak Bank",
-      "mentions": 1,
-      "investor_mentions": 0,
-      "commentary_mentions": 1,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "One stock. \u20b91.8 lakh crore in market cap gains! \n\nICICI Bank leads the Nifty 500 in 2026 so far, followed by Divi\u2019s Labs and SBI.\n\nWhich stock surprised you the most this year? \n\nShare this with someone who follows the stock market!\n\n#nifty #sbi #adani #kotak #bajaj\n Nifty 500, stock market 2026, ICICI Bank, Divi's Laboratories, SBI shares, Adani Power, Adani Ports, Eternal stock, Laurus Labs, Solar Industries, Kotak Mahindra Bank, Bajaj Finance, market cap gainers, Indian stock market, stock market news 2026 - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSGRLNGVYT2Zub05yb3pIeXo3NUg0ZkI2eW5BcFJid1BMeE92UkpEVnpxclBCWVZyaHRfb2VELTUxUF81czFPVHJXaVVZZTZFU0M1ZTh2bmhpYUE2QnV1UV8xSlJVWWJIRFJFRFhaS1l4YTNIM1dBZFhjZmRDUHJiRnZwMUlyczZnZ0tPVDM0Rm1xa1p2STFrR3V2U1hEc0N4Q3R1cTBoazVYblBJNkNmdEQ1Ukp6S2ZkSFhUTk9IRzl4UFh6MWVNa0tTeFVBU2RQVTFUX1FTTQ?oc=5",
-          "published": "Tue, 15 Dec 2026 11:58:06 GMT",
-          "subreddit": "facebook",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "Maruti Suzuki",
-      "mentions": 1,
-      "investor_mentions": 0,
-      "commentary_mentions": 1,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "Hero MotoCorp, Tata Motors PV, Maruti Suzuki, M&M, Swiggy, Ambuja Cements Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XSE1lZ2lsZmFyaVlNWUtscVlaMU0zMzQ3YWwtVkwtVTNLYTB3NDVRR0pWSUlUWlcwUXRrdlpGT0dyNFFwNk5XTGF4SVZaY0NRcVVOOVV3?oc=5",
-          "published": "Tue, 15 Dec 2026 06:30:15 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "HFCL",
-      "mentions": 1,
-      "investor_mentions": 0,
-      "commentary_mentions": 1,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "Tata Steel, Vi, IFCI, IRB Infra, SBI, Infosys, HFCL, MTNL, Munjal Auto Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0Q1BTblhRMWY0T2x3TFNrNlFjekpibEE0NUU3OG9nUE1RNVppNHo1OFZNNDVtenluSXViWnJycFM4aWh5NEZ5MjV6cGEya1FRZTZ0NkFR?oc=5",
-          "published": "Sat, 12 Dec 2026 07:30:07 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -872,7 +788,7 @@
       "sufficient": false
     },
     {
-      "name": "SBI",
+      "name": "Reliance Industries",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
@@ -886,7 +802,7 @@
       "sufficient": false
     },
     {
-      "name": "Tata Consultancy Services",
+      "name": "SBI",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
@@ -928,7 +844,7 @@
       "sufficient": false
     },
     {
-      "name": "IREDA",
+      "name": "Waaree Energies",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
@@ -942,7 +858,7 @@
       "sufficient": false
     },
     {
-      "name": "Waaree Energies",
+      "name": "Jio Financial",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
@@ -1054,6 +970,20 @@
       "sufficient": false
     },
     {
+      "name": "Adani Ports",
+      "mentions": 0,
+      "investor_mentions": 0,
+      "commentary_mentions": 0,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [],
+      "sufficient": false
+    },
+    {
       "name": "Punjab National Bank",
       "mentions": 0,
       "investor_mentions": 0,
@@ -1083,6 +1013,20 @@
     },
     {
       "name": "Bank of Baroda",
+      "mentions": 0,
+      "investor_mentions": 0,
+      "commentary_mentions": 0,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [],
+      "sufficient": false
+    },
+    {
+      "name": "Kotak Bank",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
@@ -1153,6 +1097,20 @@
     },
     {
       "name": "Hindustan Zinc",
+      "mentions": 0,
+      "investor_mentions": 0,
+      "commentary_mentions": 0,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [],
+      "sufficient": false
+    },
+    {
+      "name": "HFCL",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
