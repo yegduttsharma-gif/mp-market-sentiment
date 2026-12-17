@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-17T03:22:38.851436+00:00",
+  "collected_at": "2026-12-17T10:09:09.998049+00:00",
   "method": "explicit_directional_index_forum_titles_v2",
   "minimum_directional": 10,
   "source_health": {
@@ -21,11 +21,11 @@
     },
     "tradingqna": {
       "status": "ok",
-      "recent": 30
+      "recent": 29
     },
     "valuepickr": {
       "status": "ok",
-      "recent": 5
+      "recent": 4
     },
     "nifty_search": {
       "status": "unavailable",
@@ -44,16 +44,23 @@
       "error": "HTTPError"
     }
   },
-  "unique_titles": 35,
+  "unique_titles": 33,
   "indices": {
     "NIFTY 50": {
       "bullish": 0,
       "bearish": 0,
-      "neutral": 1,
+      "neutral": 2,
       "directional": 0,
       "bullish_pct": null,
       "label": "Insufficient Evidence",
       "evidence": [
+        {
+          "title": "AI roasting some Nifty companies \ud83d\ude02",
+          "url": "https://tradingqna.com/t/ai-roasting-some-nifty-companies/200163",
+          "source": "tradingqna",
+          "published": "2026-12-17T08:48:36+00:00",
+          "sentiment": "neutral"
+        },
         {
           "title": "Monday ( 14th December) prediction >> NIFTY 50 & BANK NIFTY \u2013 Bullish or Bearish? Topic:",
           "url": "https://tradingqna.com/t/monday-14th-december-prediction-nifty-50-bank-nifty-bullish-or-bearish-topic/200028",
@@ -66,7 +73,7 @@
     "BANK NIFTY": {
       "bullish": 0,
       "bearish": 0,
-      "neutral": 2,
+      "neutral": 1,
       "directional": 0,
       "bullish_pct": null,
       "label": "Insufficient Evidence",
@@ -77,32 +84,17 @@
           "source": "tradingqna",
           "published": "2026-12-12T06:02:48+00:00",
           "sentiment": "neutral"
-        },
-        {
-          "title": "Feedback: Improve Search Relevance & Priority for Major Indices (NIFTY, BANKNIFTY, SENSEX, MIDCPNIFTY)",
-          "url": "https://tradingqna.com/t/feedback-improve-search-relevance-priority-for-major-indices-nifty-banknifty-sensex-midcpnifty/199990",
-          "source": "tradingqna",
-          "published": "2026-12-10T06:30:45+00:00",
-          "sentiment": "neutral"
         }
       ]
     },
     "SENSEX": {
       "bullish": 0,
       "bearish": 0,
-      "neutral": 1,
+      "neutral": 0,
       "directional": 0,
       "bullish_pct": null,
       "label": "Insufficient Evidence",
-      "evidence": [
-        {
-          "title": "Feedback: Improve Search Relevance & Priority for Major Indices (NIFTY, BANKNIFTY, SENSEX, MIDCPNIFTY)",
-          "url": "https://tradingqna.com/t/feedback-improve-search-relevance-priority-for-major-indices-nifty-banknifty-sensex-midcpnifty/199990",
-          "source": "tradingqna",
-          "published": "2026-12-10T06:30:45+00:00",
-          "sentiment": "neutral"
-        }
-      ]
+      "evidence": []
     }
   }
 }
