@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-18T08:54:23.152193+00:00",
+  "collected_at": "2026-12-18T15:26:47.271336+00:00",
   "method": "explicit_forward_looking_retail_opinion_v16_dedup",
   "sources": [
     "https://www.reddit.com/r/IndianStockMarket/new/.rss?limit=100",
@@ -17,23 +17,24 @@
     "HTTPError: HTTP Error 429: Too Many Requests",
     "HTTPError: HTTP Error 429: Too Many Requests",
     "HTTPError: HTTP Error 429: Too Many Requests",
-    "HTTPError: HTTP Error 429: Too Many Requests"
+    "HTTPError: HTTP Error 429: Too Many Requests",
+    "Indexed search HTTPError"
   ],
   "coverage": "Expanded direct Reddit and Discourse RSS plus search-indexed titles, with a seven-day freshness filter. Indexed platform labels are inferred from publisher titles, not verified platform API access. Coverage varies sharply and is not a representative poll.",
-  "posts_collected": 496,
+  "posts_collected": 508,
   "source_counts": {
-    "tradingqna": 35,
-    "valuepickr": 3,
-    "indexed_reddit": 86,
+    "tradingqna": 33,
+    "valuepickr": 2,
+    "indexed_reddit": 96,
+    "youtube": 190,
     "instagram": 99,
-    "youtube": 185,
     "facebook": 88,
-    "total_unique": 496
+    "total_unique": 508
   },
   "direct_feed_health": {
     "tradingqna": {
       "status": "ok",
-      "recent_items": 29
+      "recent_items": 27
     },
     "valuepickr": {
       "status": "ok",
@@ -45,7 +46,7 @@
     },
     "tradingqna_active": {
       "status": "ok",
-      "recent_items": 29
+      "recent_items": 27
     }
   },
   "status": "available",
@@ -95,9 +96,9 @@
           "evidence_type": "market_commentary"
         },
         {
-          "title": "Dcw, Kwality Walls, Swiggy, BEL, M&M, ASK Auto, Tata Motors Stock \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902?Watch Momentum Radar - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTOGd0amRaOFhITG1ScXFTN0lsVUNyRTVDTnpzWnhpX0NqMlFHSU9EZVNlZnJlS1M3ZWFoQ0VhZlRPUlVkREFaeVNEWE1wek1HcC1rSzFn?oc=5",
-          "published": "Fri, 11 Dec 2026 12:30:05 GMT",
+          "title": "Your Stocks | Tata Motors PV, Jio Platforms \u0938\u092e\u0947\u0924 \u0915\u093f\u0928 Stocks \u092e\u0947\u0902 \u092e\u093f\u0932\u0947\u0917\u093e \u0924\u0917\u0921\u093c\u093e Return? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93LUgzcGJPR0NpNkVnUXVhYk1XeDgyS2hXeThWaTUyQUE4ZUpqTmFpRm40T3BfaF9Pci15dFBMRGxqRlRxVGZKNWVzR2ZlOXFQNjBtV1Jn?oc=5",
+          "published": "Fri, 18 Dec 2026 09:03:41 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -147,9 +148,9 @@
     },
     {
       "name": "Infosys",
-      "mentions": 7,
+      "mentions": 6,
       "investor_mentions": 0,
-      "commentary_mentions": 7,
+      "commentary_mentions": 6,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
@@ -158,18 +159,18 @@
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "NSE has hit a new all-time high just months after its IPO, moving ahead of L&T, LIC and Infosys to enter India\u2019s top 10 most valuable companies. The rally has also attracted strong brokerage confidence, with ICICI Securities assigning a \u2018Buy\u2019 rating and a \u20b92,65 - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aZENnQ2RzQl9Mc19ZR1M0SDRFOVFPbVhhT1l1emRvNVJINkl2eGd1MVVYemUxamJPMllQamdmWHN4RDBPWWNpSUpQWU8xWURyT3cza0ln?oc=5",
-          "published": "Sat, 12 Dec 2026 09:29:10 GMT",
-          "subreddit": "instagram",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
           "title": "Stock Market Crashing? Nifty Below 25,800, Bank Nifty Sinks 1%! Infosys, HCL Tech Lead Market Falls - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fTWJLel93NHBIZ1AxVm1Od1UtLW43U25idlhud1p6bDFmOEp0YnZSc0p6S3NPUzRnQzJ1cnVnWE1IdUVEakRQV3dnVy1IR1Zid2s2OGRB?oc=5",
           "published": "Wed, 16 Dec 2026 05:45:30 GMT",
           "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "NSE has hit a new all-time high just months after its IPO, moving ahead of L&T, LIC and Infosys to enter India\u2019s top 10 most valuable companies. The rally has also attracted strong brokerage confidence, with ICICI Securities assigning a \u2018Buy\u2019 rating and a \u20b92,65 - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aZENnQ2RzQl9Mc19ZR1M0SDRFOVFPbVhhT1l1emRvNVJINkl2eGd1MVVYemUxamJPMllQamdmWHN4RDBPWWNpSUpQWU8xWURyT3cza0ln?oc=5",
+          "published": "Sat, 12 Dec 2026 09:29:10 GMT",
+          "subreddit": "instagram",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         },
@@ -198,75 +199,12 @@
           "evidence_type": "market_commentary"
         },
         {
-          "title": "Among Nifty 50 stocks, Trent, Max Healthcare, ITC, ICICI Bank and Dr Reddys Labs were the top gainers, while TCS, Infosys, BSE, Shriram Finance and HCL Technologies were among the biggest laggards. Sectorally, the IT index declined 2 percent, emerging as the worst performer, while the Auto index slipped 0.4 percent. On the other hand, Pharma advanced 1.4 percent and PSU Bank gained 0.5 percent. - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYmt0ZWdYRE9Za1FmVC1WWGhTUlk1SzUtUWhNZDdLaXN1RVlRS1F6UlVfR1hDNldrTFhrLTlWMTdQeGdnWVd4ZElWV1FBekFKREI2UHg1cVdZMnhlOU1aOE56UmxKc2JHQ3FieC02QVRpdEs1MTQxWVJhUG9lVldlODN0QThhNk44RTZMTjk2dXhvWXZWeTdGaHU5azhFekYyR295Mmxqa1RVOWJlclNjeTZwTWJBbEhPM2FRcmpZUWxCeGh2eGJYRjF4LTN5Wk9pSmRXcGgyQzAtUXEx?oc=5",
-          "published": "Thu, 17 Dec 2026 15:01:30 GMT",
-          "subreddit": "facebook",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
           "title": "BAD NEWS FOR INDIA\ud83d\ude22\ud83d\udd34 infosys Q3 Results\ud83d\udd34 Vodafone idea\ud83d\udd34 SBI FD Rate Hike\ud83d\udd34 Tata Power\ud83d\udd34 Tata Motors - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14Qm1wX2VtTjB2V2Zxd2pNdmV3R09FSHV1b0RMWmVXVWEzcmUzV1Z1QWdyYUhZVnk2cS12OGE5RXc3dTVrNXNaelZ5QUJJdmRyR3ZZVTd3?oc=5",
           "published": "Tue, 15 Dec 2026 15:48:55 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "HDFC Bank",
-      "mentions": 5,
-      "investor_mentions": 1,
-      "commentary_mentions": 4,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 1,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "The leaders of the Nifty 50 have evolved over time, but how much have their stock prices changed? From Reliance and HDFC Bank to Airtel, ICICI Bank and SBI, this comparison looks at their price movements over five years, highlighting how different compani - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oSU81VjVjUTN0bEt6TlhfcFFST3FKT2ZYcHZEVU16MlhMTVJqTXBXLVJPMDh3Q1FuejU4RjY3bXpILXFuZzRrZGJaUWkzTWUwanc?oc=5",
-          "published": "Tue, 15 Dec 2026 12:19:57 GMT",
-          "subreddit": "instagram",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "[#LinkInBio] India's top banking crown hasn't felt this wobbly in over a decade | For the first time in more than ten years, HDFC Bank's position as India's most valuable lender came under serious threat in 2026 as a sharp rally in ICICI Bank shares and a prolong - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GWVNYN2h4OTRHREpwV2hNSy1yNHlrdnhFU0x6bndxY3JCdzhsTnBYQjdzaXlqRUxUcTJPakQtTEJpcnFKQXVOd0k5VW1KZHg0bkE?oc=5",
-          "published": "Thu, 17 Dec 2026 10:16:11 GMT",
-          "subreddit": "instagram",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Stock Of The Day \n\nBuy HDFC Bank Futures:\nSL 865 Tgt 883, 890, 898\nFIIs favourite stock\n\nBuy Bajaj Finance Futures:\nSL 1090 Tgt 1114, 1125, 1135\nAnother FIIs favourite stock\n\nSell Muthoot Fin Futures:\nSL 2505 Tgt 2450, 2425, 2400\nSharp fall in gold prices\n\n#StockOfTheDay #HDFCBank #BajajFinance #MuthootFinance #FIIs #GoldPrices #TradingStrategy #StockMarket - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNmh6YVNmblNtMnJGNE1laThMUHhkYnVYbVB1d2pidHZuZzNKeUpMYUotVnNHMXMwZXFhZVF4aGpsMGJoOHRrbEJRbHBfRkl1M1ZJWWF1aWhTTVd5bTkyTG5fMVg5aDZOaGFoY1V3VjZGRVY4Q3RkXzVDb3k4VTg0Z2swM0F4QWZPRE1maDJneU45N0ZYM1R1TEJWOWppS2xrTGxpci1Kc3ZaWHBKSWxpVGltejkwNW5Sb2pKTm9Nak0wOWZKcndsc1R3ZUsyUXJ2QU85ZmlabmwwS1EyLVZoNEl3?oc=5",
-          "published": "Tue, 15 Dec 2026 04:30:12 GMT",
-          "subreddit": "facebook",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Indian stock market opened lower on Thursday, December 17, amid mixed global cues. The Sensex fell 500 points in early trade while the Nifty 50 slipped to 25,512, dragged by bank and IT heavyweights, including HDFC Bank, Infosys, and TCS.\n\n#StockMarket #Nifty #Sensex #AK@ - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMDZ6NlI1TlNEZ3l6eEpiNDE4cXpVVG5OdkxwcmRDTUVtcEhqaFpiT3ZHdGRaVU1NOW9zVGlLMXJxUDViTW5GTXpVMXFEYnMyZl9sRmJUWDB1d2xvV3hOR3N0X3dQemFlVEItNk5lTVVlem8ydVZhR05Ydm91UkNTbHIzcWc2cGVnUDJNQkF0dXQ5UXp6cXc0N1VyQ1ZDenNtV09aTWh2aTVZTGhIWW5Ma0xyZ3BOSkN5OUdDRHlJMG82RXAyc1ltU2RqWlFnUHM?oc=5",
-          "published": "Thu, 17 Dec 2026 04:05:56 GMT",
-          "subreddit": "facebook",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "HDFC bank! I have gone all in!! - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWF9USDNVNGI4dlRpWGNkRTFpV1pHMTRnMUhTcDI5VnpBTHc3LVVrcjB0QkNfVC12cVZpQ2pOZUd3VkhmM0tvUFBnZGRReXVIa1dGV00tSEVlZDhJSnJpZTBiU2R4bXIzU0szdnlQUU93VG9OUE5hOUZEZExGTWhBdmt6X2F5Z2Y1RVNHbWpqNjBweEE?oc=5",
-          "published": "Sun, 13 Dec 2026 16:33:06 GMT",
-          "subreddit": "indexed_reddit",
-          "sentiment": "neutral",
-          "evidence_type": "investor_discussion"
         }
       ],
       "sufficient": false
@@ -327,25 +265,17 @@
       "sufficient": false
     },
     {
-      "name": "ICICI Bank",
+      "name": "HDFC Bank",
       "mentions": 4,
-      "investor_mentions": 0,
-      "commentary_mentions": 4,
+      "investor_mentions": 1,
+      "commentary_mentions": 3,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
       "bearish": 0,
-      "neutral": 0,
+      "neutral": 1,
       "bullish_pct": null,
       "evidence": [
-        {
-          "title": "One stock. \u20b91.8 lakh crore in market cap gains! ICICI Bank leads the Nifty 500 in 2026 so far, followed by Divi\u2019s Labs and SBI. Which stock surprised you the most this year? Share this with someone who follows the stock market! #nifty #sbi #adani #kotak #bajaj - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45TzNXc29LYTJZUVhOeUN5YV9MZjRENTJFTlNGMl9Wc0dTZmgwQ25MeGlWT0tad092UDk4cnRPeTN1NlZwNHl4M3FFNjVoZ2xuMFE?oc=5",
-          "published": "Tue, 15 Dec 2026 11:57:54 GMT",
-          "subreddit": "instagram",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
         {
           "title": "The leaders of the Nifty 50 have evolved over time, but how much have their stock prices changed? From Reliance and HDFC Bank to Airtel, ICICI Bank and SBI, this comparison looks at their price movements over five years, highlighting how different compani - Instagram",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oSU81VjVjUTN0bEt6TlhfcFFST3FKT2ZYcHZEVU16MlhMTVJqTXBXLVJPMDh3Q1FuejU4RjY3bXpILXFuZzRrZGJaUWkzTWUwanc?oc=5",
@@ -355,29 +285,37 @@
           "evidence_type": "market_commentary"
         },
         {
-          "title": "[#LinkInBio] India's top banking crown hasn't felt this wobbly in over a decade | For the first time in more than ten years, HDFC Bank's position as India's most valuable lender came under serious threat in 2026 as a sharp rally in ICICI Bank shares and a prolong - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GWVNYN2h4OTRHREpwV2hNSy1yNHlrdnhFU0x6bndxY3JCdzhsTnBYQjdzaXlqRUxUcTJPakQtTEJpcnFKQXVOd0k5VW1KZHg0bkE?oc=5",
-          "published": "Thu, 17 Dec 2026 10:16:11 GMT",
-          "subreddit": "instagram",
+          "title": "Stock Of The Day \n\nBuy HDFC Bank Futures:\nSL 865 Tgt 883, 890, 898\nFIIs favourite stock\n\nBuy Bajaj Finance Futures:\nSL 1090 Tgt 1114, 1125, 1135\nAnother FIIs favourite stock\n\nSell Muthoot Fin Futures:\nSL 2505 Tgt 2450, 2425, 2400\nSharp fall in gold prices\n\n#StockOfTheDay #HDFCBank #BajajFinance #MuthootFinance #FIIs #GoldPrices #TradingStrategy #StockMarket - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNmh6YVNmblNtMnJGNE1laThMUHhkYnVYbVB1d2pidHZuZzNKeUpMYUotVnNHMXMwZXFhZVF4aGpsMGJoOHRrbEJRbHBfRkl1M1ZJWWF1aWhTTVd5bTkyTG5fMVg5aDZOaGFoY1V3VjZGRVY4Q3RkXzVDb3k4VTg0Z2swM0F4QWZPRE1maDJneU45N0ZYM1R1TEJWOWppS2xrTGxpci1Kc3ZaWHBKSWxpVGltejkwNW5Sb2pKTm9Nak0wOWZKcndsc1R3ZUsyUXJ2QU85ZmlabmwwS1EyLVZoNEl3?oc=5",
+          "published": "Tue, 15 Dec 2026 04:30:12 GMT",
+          "subreddit": "facebook",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         },
         {
-          "title": "Among Nifty 50 stocks, Trent, Max Healthcare, ITC, ICICI Bank and Dr Reddys Labs were the top gainers, while TCS, Infosys, BSE, Shriram Finance and HCL Technologies were among the biggest laggards. Sectorally, the IT index declined 2 percent, emerging as the worst performer, while the Auto index slipped 0.4 percent. On the other hand, Pharma advanced 1.4 percent and PSU Bank gained 0.5 percent. - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYmt0ZWdYRE9Za1FmVC1WWGhTUlk1SzUtUWhNZDdLaXN1RVlRS1F6UlVfR1hDNldrTFhrLTlWMTdQeGdnWVd4ZElWV1FBekFKREI2UHg1cVdZMnhlOU1aOE56UmxKc2JHQ3FieC02QVRpdEs1MTQxWVJhUG9lVldlODN0QThhNk44RTZMTjk2dXhvWXZWeTdGaHU5azhFekYyR295Mmxqa1RVOWJlclNjeTZwTWJBbEhPM2FRcmpZUWxCeGh2eGJYRjF4LTN5Wk9pSmRXcGgyQzAtUXEx?oc=5",
-          "published": "Thu, 17 Dec 2026 15:01:30 GMT",
+          "title": "Indian stock market opened lower on Thursday, December 17, amid mixed global cues. The Sensex fell 500 points in early trade while the Nifty 50 slipped to 25,512, dragged by bank and IT heavyweights, including HDFC Bank, Infosys, and TCS.\n\n#StockMarket #Nifty #Sensex #AK@ - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMDZ6NlI1TlNEZ3l6eEpiNDE4cXpVVG5OdkxwcmRDTUVtcEhqaFpiT3ZHdGRaVU1NOW9zVGlLMXJxUDViTW5GTXpVMXFEYnMyZl9sRmJUWDB1d2xvV3hOR3N0X3dQemFlVEItNk5lTVVlem8ydVZhR05Ydm91UkNTbHIzcWc2cGVnUDJNQkF0dXQ5UXp6cXc0N1VyQ1ZDenNtV09aTWh2aTVZTGhIWW5Ma0xyZ3BOSkN5OUdDRHlJMG82RXAyc1ltU2RqWlFnUHM?oc=5",
+          "published": "Thu, 17 Dec 2026 04:05:56 GMT",
           "subreddit": "facebook",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
+        },
+        {
+          "title": "HDFC bank! I have gone all in!! - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWF9USDNVNGI4dlRpWGNkRTFpV1pHMTRnMUhTcDI5VnpBTHc3LVVrcjB0QkNfVC12cVZpQ2pOZUd3VkhmM0tvUFBnZGRReXVIa1dGV00tSEVlZDhJSnJpZTBiU2R4bXIzU0szdnlQUU93VG9OUE5hOUZEZExGTWhBdmt6X2F5Z2Y1RVNHbWpqNjBweEE?oc=5",
+          "published": "Sun, 13 Dec 2026 16:33:06 GMT",
+          "subreddit": "indexed_reddit",
+          "sentiment": "neutral",
+          "evidence_type": "investor_discussion"
         }
       ],
       "sufficient": false
     },
     {
       "name": "IRFC",
-      "mentions": 4,
+      "mentions": 3,
       "investor_mentions": 1,
-      "commentary_mentions": 3,
+      "commentary_mentions": 2,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
@@ -402,18 +340,41 @@
           "evidence_type": "market_commentary"
         },
         {
-          "title": "NSE, BSE, BEL, BDL, RVNL, IRFC, NTPC Green, SAIL, JWL, RailTel \u0915\u0947 Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Vipul Singh - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQc3hucVMxTEhTZE9abGJtejQ2LWR1V29WR1hudjg0VGlMSmw5VHhFNXhxdmhfNGlDREp3dlZRcVFQZzJvN3pBSG5weTZMX2xhNUtkcTJR?oc=5",
-          "published": "Fri, 11 Dec 2026 09:00:27 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
           "title": "IRFC, BoB, VISL, Tata Power, PayTM, ASHOKLEY, BBOX, HubTown, Adani Power \u0915\u0947 Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKd3pneGVsWnRWdi1CaXM3Qk1ldGpQd1Z2ZmNva251OVh1aFpQZ3cwSkdFbVJrQ1puTFpBNUI5dXRWaHcxdGFTOXBFTjhSZlpzMEFkRlNn?oc=5",
           "published": "Mon, 14 Dec 2026 04:00:16 GMT",
           "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
+      "name": "ICICI Bank",
+      "mentions": 2,
+      "investor_mentions": 0,
+      "commentary_mentions": 2,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "One stock. \u20b91.8 lakh crore in market cap gains! ICICI Bank leads the Nifty 500 in 2026 so far, followed by Divi\u2019s Labs and SBI. Which stock surprised you the most this year? Share this with someone who follows the stock market! #nifty #sbi #adani #kotak #bajaj - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45TzNXc29LYTJZUVhOeUN5YV9MZjRENTJFTlNGMl9Wc0dTZmgwQ25MeGlWT0tad092UDk4cnRPeTN1NlZwNHl4M3FFNjVoZ2xuMFE?oc=5",
+          "published": "Tue, 15 Dec 2026 11:57:54 GMT",
+          "subreddit": "instagram",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "The leaders of the Nifty 50 have evolved over time, but how much have their stock prices changed? From Reliance and HDFC Bank to Airtel, ICICI Bank and SBI, this comparison looks at their price movements over five years, highlighting how different compani - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oSU81VjVjUTN0bEt6TlhfcFFST3FKT2ZYcHZEVU16MlhMTVJqTXBXLVJPMDh3Q1FuejU4RjY3bXpILXFuZzRrZGJaUWkzTWUwanc?oc=5",
+          "published": "Tue, 15 Dec 2026 12:19:57 GMT",
+          "subreddit": "instagram",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         }
@@ -445,37 +406,6 @@
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTFVuUzZwaFctR055SzhVdFlWTWhBaUhuYllZekdiSHVaUFVCX2JJYzJENXNMOEJaOTlISWZUdTBEOGtUMXBqUVRCZ0U4NEhWc2NSZGhjX2tCZk9iU3pQUmhWRV90dGk0WU1HYXhkY3g2ZnRQWk5veEFFT214a19lUmNHZUR3YXY4bW9lZExHaWZYWXFFWWs2VTF4TEFDWXMwdGl3N29ETzRyTlBxZGJ0dzhSYmlBR0otSGVrNFBtMHg0M19RendhNjFCWFZMVTRteWxORERycDQxc3ZfOVo2bm9zOUtFeDg?oc=5",
           "published": "Wed, 16 Dec 2026 06:26:51 GMT",
           "subreddit": "facebook",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "RVNL",
-      "mentions": 2,
-      "investor_mentions": 1,
-      "commentary_mentions": 1,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 1,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "Isn't RVNL seems attractive @182 (However PE is 41.69 compare to it's industry's PE 22.97) - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVzZ1aDhGVlF0R0E1cC1NcDJzUEpraVpMTzJ1Z1RfNVNjVkpKTkFPY05Da0ktUkFGOEVtaEVNaUVJS3lJU1l2WUp3UFZ2NU10eHFfRWphUXZ6UTU2b3E1SkdObGpvM293Smt1cjcwY3duc1JlbXFMYXcyenR0dUItbWFKaEJJNWxEa3BrZkJKb2J1NlNWMWw5N0V2ZjhId1Fod2swRjl2WU9uZVdjY2Q4?oc=5",
-          "published": "Wed, 16 Dec 2026 08:43:50 GMT",
-          "subreddit": "indexed_reddit",
-          "sentiment": "neutral",
-          "evidence_type": "investor_discussion"
-        },
-        {
-          "title": "NSE, BSE, BEL, BDL, RVNL, IRFC, NTPC Green, SAIL, JWL, RailTel \u0915\u0947 Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Vipul Singh - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQc3hucVMxTEhTZE9abGJtejQ2LWR1V29WR1hudjg0VGlMSmw5VHhFNXhxdmhfNGlDREp3dlZRcVFQZzJvN3pBSG5weTZMX2xhNUtkcTJR?oc=5",
-          "published": "Fri, 11 Dec 2026 09:00:27 GMT",
-          "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         }
@@ -622,6 +552,29 @@
       "sufficient": false
     },
     {
+      "name": "RVNL",
+      "mentions": 1,
+      "investor_mentions": 1,
+      "commentary_mentions": 0,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 1,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "Isn't RVNL seems attractive @182 (However PE is 41.69 compare to it's industry's PE 22.97) - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVzZ1aDhGVlF0R0E1cC1NcDJzUEpraVpMTzJ1Z1RfNVNjVkpKTkFPY05Da0ktUkFGOEVtaEVNaUVJS3lJU1l2WUp3UFZ2NU10eHFfRWphUXZ6UTU2b3E1SkdObGpvM293Smt1cjcwY3duc1JlbXFMYXcyenR0dUItbWFKaEJJNWxEa3BrZkJKb2J1NlNWMWw5N0V2ZjhId1Fod2swRjl2WU9uZVdjY2Q4?oc=5",
+          "published": "Wed, 16 Dec 2026 08:43:50 GMT",
+          "subreddit": "indexed_reddit",
+          "sentiment": "neutral",
+          "evidence_type": "investor_discussion"
+        }
+      ],
+      "sufficient": false
+    },
+    {
       "name": "Vodafone Idea",
       "mentions": 1,
       "investor_mentions": 0,
@@ -691,7 +644,7 @@
       "sufficient": false
     },
     {
-      "name": "RailTel",
+      "name": "BSE Ltd",
       "mentions": 1,
       "investor_mentions": 0,
       "commentary_mentions": 1,
@@ -703,10 +656,10 @@
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "NSE, BSE, BEL, BDL, RVNL, IRFC, NTPC Green, SAIL, JWL, RailTel \u0915\u0947 Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Vipul Singh - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQc3hucVMxTEhTZE9abGJtejQ2LWR1V29WR1hudjg0VGlMSmw5VHhFNXhxdmhfNGlDREp3dlZRcVFQZzJvN3pBSG5weTZMX2xhNUtkcTJR?oc=5",
-          "published": "Fri, 11 Dec 2026 09:00:27 GMT",
-          "subreddit": "youtube",
+          "title": "\ud83d\ude80 BSE STOCK SURGES OVER 9%! BSE was in focus today, closing more than 9% higher! Why? Big changes are coming from 1st January \ud83d\udc47 Trading Sensex options will now cost almost as much as Nifty options on NSE! BSE made two moves: 1\ufe0f\u20e3 Share tra - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RbFZudm9hTi1XOHEzdWtTTjZXLWVvZ2x4TFVNTE53Nk1tYkZpZ2NqLXoyN0k2VFJ3NjVfXzBvY1BqdFVWUXM5YkF5NTNmZFZhRjU2QXN3?oc=5",
+          "published": "Fri, 18 Dec 2026 13:44:22 GMT",
+          "subreddit": "instagram",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         }
@@ -731,6 +684,29 @@
           "published": "Sat, 12 Dec 2026 12:11:49 GMT",
           "subreddit": "instagram",
           "sentiment": "bullish",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
+      "name": "CG Power",
+      "mentions": 1,
+      "investor_mentions": 0,
+      "commentary_mentions": 1,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "What if you had invested Rs 1 crore in India\u2019s fastest wealth-creating stocks five years ago? By March 2026, that investment would have grown to a staggering Rs 13.5 crore! From GE Vernova T&D and Mazagon Dock to Hitachi Energy and CG Power, these 10 - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wZUVIQ1Jza3RVQTRUMVc0OU5uSWp2eVBuTVI0bndoUmJFYWtYWnZhQjZWY3ZTRnV0OFczaFpSMU8xUXZLeGM3ZnN5ZjBIQ1c0UDlMc21R?oc=5",
+          "published": "Fri, 18 Dec 2026 10:34:59 GMT",
+          "subreddit": "instagram",
+          "sentiment": "neutral",
           "evidence_type": "market_commentary"
         }
       ],
@@ -1157,6 +1133,20 @@
       "sufficient": false
     },
     {
+      "name": "RailTel",
+      "mentions": 0,
+      "investor_mentions": 0,
+      "commentary_mentions": 0,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [],
+      "sufficient": false
+    },
+    {
       "name": "Titagarh Rail",
       "mentions": 0,
       "investor_mentions": 0,
@@ -1172,20 +1162,6 @@
     },
     {
       "name": "CDSL",
-      "mentions": 0,
-      "investor_mentions": 0,
-      "commentary_mentions": 0,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [],
-      "sufficient": false
-    },
-    {
-      "name": "BSE Ltd",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
@@ -1256,20 +1232,6 @@
     },
     {
       "name": "Persistent Systems",
-      "mentions": 0,
-      "investor_mentions": 0,
-      "commentary_mentions": 0,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [],
-      "sufficient": false
-    },
-    {
-      "name": "CG Power",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
