@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-19T20:36:51.662821+00:00",
+  "collected_at": "2026-12-19T23:27:36.246532+00:00",
   "method": "explicit_forward_looking_retail_opinion_v16_dedup",
   "sources": [
     "https://www.reddit.com/r/IndianStockMarket/new/.rss?limit=100",
@@ -20,15 +20,15 @@
     "HTTPError: HTTP Error 429: Too Many Requests"
   ],
   "coverage": "Expanded direct Reddit and Discourse RSS plus search-indexed titles, with a seven-day freshness filter. Indexed platform labels are inferred from publisher titles, not verified platform API access. Coverage varies sharply and is not a representative poll.",
-  "posts_collected": 488,
+  "posts_collected": 485,
   "source_counts": {
     "tradingqna": 35,
     "valuepickr": 1,
-    "indexed_reddit": 76,
-    "youtube": 188,
+    "indexed_reddit": 74,
+    "youtube": 187,
     "facebook": 95,
     "instagram": 93,
-    "total_unique": 488
+    "total_unique": 485
   },
   "direct_feed_health": {
     "tradingqna": {
@@ -225,65 +225,10 @@
       "sufficient": false
     },
     {
-      "name": "Tata Power",
-      "mentions": 5,
-      "investor_mentions": 0,
-      "commentary_mentions": 5,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "SBI BANK HACKED?\ud83d\ude22\ud83d\udd34 IRFC (MAHARATNA)\ud83d\udd34ADANI,WIPRO SEMICONDUCTOR?\ud83d\udd34TATA POWER LIC\ud83d\udd34RELIANCE\ud83d\udd34TATA SONS IPO - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fdmxSdFhqcXhsWTVGOW9YUjIycEg5aEVZTFlSYkw1UmRtbU5xLXBxTzVjRWxGS21KOEtCSUVyZndjZHZJNUszeFV5LU5WMTloajZFSjln?oc=5",
-          "published": "Sun, 13 Dec 2026 14:15:27 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Adani, Tata Motors, DLF, Cupid, Tata Power, GMDC, DR Reddys, Shriram Fin Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55ZHZqWXRWdWdSNnJiNV9fUE9sdkhYR1g3MkJPbVkzV1RZSFF0WUc5d293NUFzZHdaTHZmLUlLbVFuUnBNYno5cFBZaUhJRExRa0tta2ln?oc=5",
-          "published": "Fri, 18 Dec 2026 03:54:28 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "OLA, SJVN, Tata Power, Kamdhenu, Biocon, Chennai Petro, HUDCO Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Vipul Singh - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TUG44R3E3aGgwdjlFMElGa1Z3eUNBWnllRGhzNHZxRlBhSWVJbXJCX1ZJV1pkTDl2b040OXFTQjRqSmpIRjVrTVBZRXhBUGRDdEpaUlN3?oc=5",
-          "published": "Tue, 15 Dec 2026 06:00:30 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "BAD NEWS FOR INDIA\ud83d\ude22\ud83d\udd34 infosys Q3 Results\ud83d\udd34 Vodafone idea\ud83d\udd34 SBI FD Rate Hike\ud83d\udd34 Tata Power\ud83d\udd34 Tata Motors - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14Qm1wX2VtTjB2V2Zxd2pNdmV3R09FSHV1b0RMWmVXVWEzcmUzV1Z1QWdyYUhZVnk2cS12OGE5RXc3dTVrNXNaelZ5QUJJdmRyR3ZZVTd3?oc=5",
-          "published": "Tue, 15 Dec 2026 15:48:55 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "IRFC, BoB, VISL, Tata Power, PayTM, ASHOKLEY, BBOX, HubTown, Adani Power \u0915\u0947 Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKd3pneGVsWnRWdi1CaXM3Qk1ldGpQd1Z2ZmNva251OVh1aFpQZ3cwSkdFbVJrQ1puTFpBNUI5dXRWaHcxdGFTOXBFTjhSZlpzMEFkRlNn?oc=5",
-          "published": "Mon, 14 Dec 2026 04:00:16 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
       "name": "ICICI Bank",
-      "mentions": 3,
+      "mentions": 4,
       "investor_mentions": 0,
-      "commentary_mentions": 3,
+      "commentary_mentions": 4,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
@@ -295,6 +240,14 @@
           "title": "One stock. \u20b91.8 lakh crore in market cap gains! \n\nICICI Bank leads the Nifty 500 in 2026 so far, followed by Divi\u2019s Labs and SBI.\n\nWhich stock surprised you the most this year? \n\nShare this with someone who follows the stock market!\n\n#nifty #sbi #adani #kotak #bajaj\n Nifty 500, stock market 2026, ICICI Bank, Divi's Laboratories, SBI shares, Adani Power, Adani Ports, Eternal stock, Laurus Labs, Solar Industries, Kotak Mahindra Bank, Bajaj Finance, market cap gainers, Indian stock market, stock market news 2026 - Facebook",
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSGRLNGVYT2Zub05yb3pIeXo3NUg0ZkI2eW5BcFJid1BMeE92UkpEVnpxclBCWVZyaHRfb2VELTUxUF81czFPVHJXaVVZZTZFU0M1ZTh2bmhpYUE2QnV1UV8xSlJVWWJIRFJFRFhaS1l4YTNIM1dBZFhjZmRDUHJiRnZwMUlyczZnZ0tPVDM0Rm1xa1p2STFrR3V2U1hEc0N4Q3R1cTBoazVYblBJNkNmdEQ1Ukp6S2ZkSFhUTk9IRzl4UFh6MWVNa0tTeFVBU2RQVTFUX1FTTQ?oc=5",
           "published": "Tue, 15 Dec 2026 11:58:06 GMT",
+          "subreddit": "facebook",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Among Nifty 50 stocks, Trent, Max Healthcare, ITC, ICICI Bank and Dr Reddys Labs were the top gainers, while TCS, Infosys, BSE, Shriram Finance and HCL Technologies were among the biggest laggards. Sectorally, the IT index declined 2 percent, emerging as the worst performer, while the Auto index slipped 0.4 percent. On the other hand, Pharma advanced 1.4 percent and PSU Bank gained 0.5 percent. - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYmt0ZWdYRE9Za1FmVC1WWGhTUlk1SzUtUWhNZDdLaXN1RVlRS1F6UlVfR1hDNldrTFhrLTlWMTdQeGdnWVd4ZElWV1FBekFKREI2UHg1cVdZMnhlOU1aOE56UmxKc2JHQ3FieC02QVRpdEs1MTQxWVJhUG9lVldlODN0QThhNk44RTZMTjk2dXhvWXZWeTdGaHU5azhFekYyR295Mmxqa1RVOWJlclNjeTZwTWJBbEhPM2FRcmpZUWxCeGh2eGJYRjF4LTN5Wk9pSmRXcGgyQzAtUXEx?oc=5",
+          "published": "Thu, 17 Dec 2026 15:01:30 GMT",
           "subreddit": "facebook",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -320,9 +273,9 @@
     },
     {
       "name": "Infosys",
-      "mentions": 3,
+      "mentions": 4,
       "investor_mentions": 0,
-      "commentary_mentions": 3,
+      "commentary_mentions": 4,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
@@ -347,9 +300,64 @@
           "evidence_type": "market_commentary"
         },
         {
+          "title": "Among Nifty 50 stocks, Trent, Max Healthcare, ITC, ICICI Bank and Dr Reddys Labs were the top gainers, while TCS, Infosys, BSE, Shriram Finance and HCL Technologies were among the biggest laggards. Sectorally, the IT index declined 2 percent, emerging as the worst performer, while the Auto index slipped 0.4 percent. On the other hand, Pharma advanced 1.4 percent and PSU Bank gained 0.5 percent. - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYmt0ZWdYRE9Za1FmVC1WWGhTUlk1SzUtUWhNZDdLaXN1RVlRS1F6UlVfR1hDNldrTFhrLTlWMTdQeGdnWVd4ZElWV1FBekFKREI2UHg1cVdZMnhlOU1aOE56UmxKc2JHQ3FieC02QVRpdEs1MTQxWVJhUG9lVldlODN0QThhNk44RTZMTjk2dXhvWXZWeTdGaHU5azhFekYyR295Mmxqa1RVOWJlclNjeTZwTWJBbEhPM2FRcmpZUWxCeGh2eGJYRjF4LTN5Wk9pSmRXcGgyQzAtUXEx?oc=5",
+          "published": "Thu, 17 Dec 2026 15:01:30 GMT",
+          "subreddit": "facebook",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
           "title": "BAD NEWS FOR INDIA\ud83d\ude22\ud83d\udd34 infosys Q3 Results\ud83d\udd34 Vodafone idea\ud83d\udd34 SBI FD Rate Hike\ud83d\udd34 Tata Power\ud83d\udd34 Tata Motors - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14Qm1wX2VtTjB2V2Zxd2pNdmV3R09FSHV1b0RMWmVXVWEzcmUzV1Z1QWdyYUhZVnk2cS12OGE5RXc3dTVrNXNaelZ5QUJJdmRyR3ZZVTd3?oc=5",
           "published": "Tue, 15 Dec 2026 15:48:55 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
+      "name": "Tata Power",
+      "mentions": 4,
+      "investor_mentions": 0,
+      "commentary_mentions": 4,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "SBI BANK HACKED?\ud83d\ude22\ud83d\udd34 IRFC (MAHARATNA)\ud83d\udd34ADANI,WIPRO SEMICONDUCTOR?\ud83d\udd34TATA POWER LIC\ud83d\udd34RELIANCE\ud83d\udd34TATA SONS IPO - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fdmxSdFhqcXhsWTVGOW9YUjIycEg5aEVZTFlSYkw1UmRtbU5xLXBxTzVjRWxGS21KOEtCSUVyZndjZHZJNUszeFV5LU5WMTloajZFSjln?oc=5",
+          "published": "Sun, 13 Dec 2026 14:15:27 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Adani, Tata Motors, DLF, Cupid, Tata Power, GMDC, DR Reddys, Shriram Fin Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55ZHZqWXRWdWdSNnJiNV9fUE9sdkhYR1g3MkJPbVkzV1RZSFF0WUc5d293NUFzZHdaTHZmLUlLbVFuUnBNYno5cFBZaUhJRExRa0tta2ln?oc=5",
+          "published": "Fri, 18 Dec 2026 03:54:28 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "BAD NEWS FOR INDIA\ud83d\ude22\ud83d\udd34 infosys Q3 Results\ud83d\udd34 Vodafone idea\ud83d\udd34 SBI FD Rate Hike\ud83d\udd34 Tata Power\ud83d\udd34 Tata Motors - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14Qm1wX2VtTjB2V2Zxd2pNdmV3R09FSHV1b0RMWmVXVWEzcmUzV1Z1QWdyYUhZVnk2cS12OGE5RXc3dTVrNXNaelZ5QUJJdmRyR3ZZVTd3?oc=5",
+          "published": "Tue, 15 Dec 2026 15:48:55 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "IRFC, BoB, VISL, Tata Power, PayTM, ASHOKLEY, BBOX, HubTown, Adani Power \u0915\u0947 Stocks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKd3pneGVsWnRWdi1CaXM3Qk1ldGpQd1Z2ZmNva251OVh1aFpQZ3cwSkdFbVJrQ1puTFpBNUI5dXRWaHcxdGFTOXBFTjhSZlpzMEFkRlNn?oc=5",
+          "published": "Mon, 14 Dec 2026 04:00:16 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
