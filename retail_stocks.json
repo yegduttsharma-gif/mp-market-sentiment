@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-19T17:51:09.500104+00:00",
+  "collected_at": "2026-12-19T20:36:51.662821+00:00",
   "method": "explicit_forward_looking_retail_opinion_v16_dedup",
   "sources": [
     "https://www.reddit.com/r/IndianStockMarket/new/.rss?limit=100",
@@ -17,20 +17,18 @@
     "HTTPError: HTTP Error 429: Too Many Requests",
     "HTTPError: HTTP Error 429: Too Many Requests",
     "HTTPError: HTTP Error 429: Too Many Requests",
-    "HTTPError: HTTP Error 429: Too Many Requests",
-    "Indexed search HTTPError",
-    "Indexed search HTTPError"
+    "HTTPError: HTTP Error 429: Too Many Requests"
   ],
   "coverage": "Expanded direct Reddit and Discourse RSS plus search-indexed titles, with a seven-day freshness filter. Indexed platform labels are inferred from publisher titles, not verified platform API access. Coverage varies sharply and is not a representative poll.",
-  "posts_collected": 490,
+  "posts_collected": 488,
   "source_counts": {
     "tradingqna": 35,
     "valuepickr": 1,
-    "indexed_reddit": 77,
-    "youtube": 189,
+    "indexed_reddit": 76,
+    "youtube": 188,
     "facebook": 95,
     "instagram": 93,
-    "total_unique": 490
+    "total_unique": 488
   },
   "direct_feed_health": {
     "tradingqna": {
@@ -105,14 +103,6 @@
           "evidence_type": "market_commentary"
         },
         {
-          "title": "Groww, HAL, SJVN, Tata Motors, Lupin, tcc concept, Sudeep Pharma, GMDC, Jio Fin Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tX2NfdTItaGdHVmxhbXpWV2lCZGFjQ2N5WWxIMWwtanI3eEZNdlpGMzBVbFJMYmNsczdKVkI2a2hrUnAzUlhLNU5neXgxMGJCQndGZ2tn?oc=5",
-          "published": "Thu, 17 Dec 2026 03:42:49 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
           "title": "Tata Motors Share Price | Tata Motors \u0915\u0947 \u0936\u0947\u092f\u0930\u094b\u0902 \u092e\u0947\u0902 \u092c\u093f\u0915\u0935\u093e\u0932\u0940, \u0915\u094d\u092f\u093e \u0928\u093f\u0935\u0947\u0936\u0915\u094b\u0902 \u0915\u094b \u0915\u0930\u0928\u093e \u091a\u093e\u0939\u093f\u090f \u0907\u0902\u0924\u091c\u093e\u0930? - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zTVV5MnF5UXFhS19PSTlvMVRlZk9ZVUd5TEF4UktJQnQxLXNaOXd2eWNPeXVGVENGVDh0Y3czSFdQb1VCckVmOTd4NWI3WTZucXUxVVhn?oc=5",
           "published": "Fri, 18 Dec 2026 06:56:39 GMT",
@@ -140,6 +130,14 @@
           "title": "LIVE : Adani Group, Paytm, VI, Tata Motors , BSE, TMC Transformers, E2E Networks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zNUtIWUFmQk1LNlM4NnVfemFWSGRrY3pXQXdNUjUxeUs5WTA3YUl0aG55SlJtdHlnbzdFajNiWm5aeFN2TzR5dzg3dnhCRG82Z1p4c2Zn?oc=5",
           "published": "Fri, 18 Dec 2026 02:30:04 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Groww, HAL, SJVN, Tata Motors, Lupin, tcc concept, Sudeep Pharma, GMDC, Jio Fin Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tX2NfdTItaGdHVmxhbXpWV2lCZGFjQ2N5WWxIMWwtanI3eEZNdlpGMzBVbFJMYmNsczdKVkI2a2hrUnAzUlhLNU5neXgxMGJCQndGZ2tn?oc=5",
+          "published": "Thu, 17 Dec 2026 03:42:49 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -515,6 +513,29 @@
       "sufficient": false
     },
     {
+      "name": "Adani Enterprises",
+      "mentions": 1,
+      "investor_mentions": 0,
+      "commentary_mentions": 1,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "Adani Enterprises Share Price: Adani Ent \u092e\u0947\u0902 \u0939\u094b \u0930\u0939\u093e \u092c\u0921\u093c\u093e Loss, \u0905\u092c Sell \u0915\u0930 \u0926\u0947\u0902 \u092f\u093e \u0905\u092d\u0940 \u0915\u0930\u0947\u0902 \u0907\u0902\u0924\u091c\u093e\u0930? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsUFY4SWhjWE1Sc0VJQlV2Tkw4eVdkZXFTYl9wLUtFVWVuM3JLN3ExLW5CRFdxYVRjTGlORjJ2bERXYlFBRmdiUmdjTEltV3ltN3FjTlFn?oc=5",
+          "published": "Sun, 13 Dec 2026 13:30:25 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
       "name": "BHEL",
       "mentions": 1,
       "investor_mentions": 0,
@@ -880,20 +901,6 @@
     },
     {
       "name": "Bharti Airtel",
-      "mentions": 0,
-      "investor_mentions": 0,
-      "commentary_mentions": 0,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [],
-      "sufficient": false
-    },
-    {
-      "name": "Adani Enterprises",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
