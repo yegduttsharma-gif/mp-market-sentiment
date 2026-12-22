@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-22T17:41:06.301620+00:00",
+  "collected_at": "2026-12-22T22:27:03.686149+00:00",
   "method": "explicit_forward_looking_retail_opinion_v16_dedup",
   "sources": [
     "https://www.reddit.com/r/IndianStockMarket/new/.rss?limit=100",
@@ -17,20 +17,18 @@
     "HTTPError: HTTP Error 429: Too Many Requests",
     "HTTPError: HTTP Error 429: Too Many Requests",
     "HTTPError: HTTP Error 429: Too Many Requests",
-    "HTTPError: HTTP Error 429: Too Many Requests",
-    "Indexed search HTTPError",
-    "Indexed search HTTPError"
+    "HTTPError: HTTP Error 429: Too Many Requests"
   ],
   "coverage": "Expanded direct Reddit and Discourse RSS plus search-indexed titles, with a seven-day freshness filter. Indexed platform labels are inferred from publisher titles, not verified platform API access. Coverage varies sharply and is not a representative poll.",
-  "posts_collected": 515,
+  "posts_collected": 598,
   "source_counts": {
-    "tradingqna": 37,
+    "tradingqna": 38,
     "valuepickr": 3,
-    "indexed_reddit": 92,
-    "youtube": 193,
-    "facebook": 97,
-    "instagram": 93,
-    "total_unique": 515
+    "indexed_reddit": 173,
+    "youtube": 194,
+    "facebook": 98,
+    "instagram": 92,
+    "total_unique": 598
   },
   "direct_feed_health": {
     "tradingqna": {
@@ -113,14 +111,6 @@
           "evidence_type": "market_commentary"
         },
         {
-          "title": "Groww, HAL, SJVN, Tata Motors, Lupin, tcc concept, Sudeep Pharma, GMDC, Jio Fin Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tX2NfdTItaGdHVmxhbXpWV2lCZGFjQ2N5WWxIMWwtanI3eEZNdlpGMzBVbFJMYmNsczdKVkI2a2hrUnAzUlhLNU5neXgxMGJCQndGZ2tn?oc=5",
-          "published": "Thu, 17 Dec 2026 03:42:49 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
           "title": "Tata Motors Share Price | Tata Motors \u0915\u0947 \u0936\u0947\u092f\u0930\u094b\u0902 \u092e\u0947\u0902 \u092c\u093f\u0915\u0935\u093e\u0932\u0940, \u0915\u094d\u092f\u093e \u0928\u093f\u0935\u0947\u0936\u0915\u094b\u0902 \u0915\u094b \u0915\u0930\u0928\u093e \u091a\u093e\u0939\u093f\u090f \u0907\u0902\u0924\u091c\u093e\u0930? - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zTVV5MnF5UXFhS19PSTlvMVRlZk9ZVUd5TEF4UktJQnQxLXNaOXd2eWNPeXVGVENGVDh0Y3czSFdQb1VCckVmOTd4NWI3WTZucXUxVVhn?oc=5",
           "published": "Fri, 18 Dec 2026 06:56:39 GMT",
@@ -156,6 +146,14 @@
           "title": "Adani, Ril, ONGC, L&T, Tata Motors, Hindalco , BSE,GAIL, IOC, Indigo, UltraTech \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSVEtPUmJ0UHE3Unk2QURENzQyYXJ4TkZ1blpwOHU3QVZIM2NRR2tyMFRQS3J5Z2FRUERiZnU1X182Ukl1dy1FR1BsTU9jcXFjZFl2WklB?oc=5",
           "published": "Sat, 19 Dec 2026 04:30:18 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Groww, HAL, SJVN, Tata Motors, Lupin, tcc concept, Sudeep Pharma, GMDC, Jio Fin Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tX2NfdTItaGdHVmxhbXpWV2lCZGFjQ2N5WWxIMWwtanI3eEZNdlpGMzBVbFJMYmNsczdKVkI2a2hrUnAzUlhLNU5neXgxMGJCQndGZ2tn?oc=5",
+          "published": "Thu, 17 Dec 2026 03:42:49 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -506,6 +504,29 @@
       "sufficient": false
     },
     {
+      "name": "RVNL",
+      "mentions": 1,
+      "investor_mentions": 1,
+      "commentary_mentions": 0,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 1,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "RVNL stock advice - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVlVSRXdyUjczWURTSlFDSjEzQ1RNOW9RRm5pNW9sLW1HQVh6Z3BNNG1CVmpMem1JRTlyMldhLWFOMmwtdHpHRTdGckxkNVZweS13d1JtbXI2XzFIbVRZcFNZYW1ZUkNaQ3FFVFR1YmdxN1NaSDEwS3JqM0hWaG5NWVRVSUI?oc=5",
+          "published": "Tue, 22 Dec 2026 17:19:41 GMT",
+          "subreddit": "indexed_reddit",
+          "sentiment": "neutral",
+          "evidence_type": "investor_discussion"
+        }
+      ],
+      "sufficient": false
+    },
+    {
       "name": "Paytm",
       "mentions": 1,
       "investor_mentions": 0,
@@ -782,6 +803,29 @@
       "sufficient": false
     },
     {
+      "name": "CDSL",
+      "mentions": 1,
+      "investor_mentions": 1,
+      "commentary_mentions": 0,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 1,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "CDSL nsdl and bse and nse, what are the future prospects - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUXNnOWhMTlQ0TS1wWXNTOTJzTGwtdVVYcVhTYzBUeDNGZXlZQldfRWFtaFUzeWdDNk0taHhwRlQxOFBWbEExd3VaazVqOXpXbEU0Vmd0aWNnMzlTY28wb1M3NFhEdnpGcmRWS2VWa3VoQnFhRHJZU2tyeXc1RGFEMGxpTmVEek8zenAzbHMzTTlIMWg0SUhycnFQYXRVN0VyMkUzUmcwODFZZw?oc=5",
+          "published": "Sat, 19 Dec 2026 05:06:34 GMT",
+          "subreddit": "indexed_reddit",
+          "sentiment": "neutral",
+          "evidence_type": "investor_discussion"
+        }
+      ],
+      "sufficient": false
+    },
+    {
       "name": "BSE Ltd",
       "mentions": 1,
       "investor_mentions": 0,
@@ -913,20 +957,6 @@
     },
     {
       "name": "IREDA",
-      "mentions": 0,
-      "investor_mentions": 0,
-      "commentary_mentions": 0,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [],
-      "sufficient": false
-    },
-    {
-      "name": "RVNL",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
@@ -1165,20 +1195,6 @@
     },
     {
       "name": "Titagarh Rail",
-      "mentions": 0,
-      "investor_mentions": 0,
-      "commentary_mentions": 0,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [],
-      "sufficient": false
-    },
-    {
-      "name": "CDSL",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
