@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-22T22:27:03.686149+00:00",
+  "collected_at": "2026-12-23T02:41:17.901625+00:00",
   "method": "explicit_forward_looking_retail_opinion_v16_dedup",
   "sources": [
     "https://www.reddit.com/r/IndianStockMarket/new/.rss?limit=100",
@@ -20,15 +20,15 @@
     "HTTPError: HTTP Error 429: Too Many Requests"
   ],
   "coverage": "Expanded direct Reddit and Discourse RSS plus search-indexed titles, with a seven-day freshness filter. Indexed platform labels are inferred from publisher titles, not verified platform API access. Coverage varies sharply and is not a representative poll.",
-  "posts_collected": 598,
+  "posts_collected": 516,
   "source_counts": {
-    "tradingqna": 38,
+    "tradingqna": 37,
     "valuepickr": 3,
-    "indexed_reddit": 173,
-    "youtube": 194,
+    "indexed_reddit": 93,
+    "youtube": 192,
     "facebook": 98,
-    "instagram": 92,
-    "total_unique": 598
+    "instagram": 93,
+    "total_unique": 516
   },
   "direct_feed_health": {
     "tradingqna": {
@@ -264,6 +264,45 @@
       "sufficient": false
     },
     {
+      "name": "Jio Financial",
+      "mentions": 3,
+      "investor_mentions": 0,
+      "commentary_mentions": 3,
+      "commentary_bullish": 1,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "Vedanta ka \u20b93,400 Cr Buyback, BEL ko \u20b9440 Cr Defence Order | Stocks in News\n\n1. Vedanta Aluminium: Approves \u20b93,400 crore buyback of 8 crore shares at \u20b9425 each. Record date is 29 December.\n2. Grasim Industries: Aditya Birla Group completes \u20b917,200 crore acquisition of Sprng Energy from Shell, taking its renewable portfolio to 9.3 GWp.\n3. BEL: Bags \u20b9440 crore order to supply 2 Shakti Electronic Warfare Systems to the Indian Navy.\n4. L&T: To buy the remaining 49% in L&T-MHI Power Boilers and L&T-MHI Power Turbine Generators for \u20b9661.50 crore, making both wholly owned subsidiaries.\n5. NBCC: Wins \u20b9206.70 crore of work orders from HAL, Navodaya Vidyalaya Samiti and HUDCO. HAL\u2019s \u20b9114.92 crore order is the largest.\n6. Indo-Tech Transformers: Receives \u20b9296.54 crore Letter of Intent from AP TRANSCO for 21 auto-transformers.\n7. BLS International: To raise up to \u20b9975 crore via preferential issue. Promoter Diwakar Aggarwal will subscribe to warrants worth up to \u20b9160 crore.\n8. Jio Financial Service - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQzhvQ192dm5YVDlPZjEyRHF4OGdtUlFsSU5nVVVVWm9RZ0pmUVB3bUdTVkFFXzFHdXd4R2lZRm83NnFoc2ZLM3JHRkxLbWtxUGpNeHphTWhsOWxmX3pwMzNTT2o2OHhRM2s4TlUzR2liQVp4T0QzNERfQlBDOWlOQUQyZm04OExtRnduMWpVc1lrR2FnVnFzazlUdndpd1JXUkhtS043ZGh0dVFrZmc4N1kzX0h0cV9XTGItN3ZDNmJMTlpyMUk1dzc1dy14bUp4VE9tWFoxN1NRTHJX?oc=5",
+          "published": "Tue, 22 Dec 2026 15:07:47 GMT",
+          "subreddit": "facebook",
+          "sentiment": "bullish",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Shares of NSE, BSE, Larsen & Toubro (L&T), Vedanta Aluminium, Can Fin Homes, Jio Financial Services, Maruti Suzuki India, BLS International Services and Syrma SGS Technology are likely to remain in focus on Wednesday, December 23, following key corporate announcements and business developments. - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT0FJRkdzYkwzcjVMMmNJTjR2VFR0UUN5SkpYN0V5Qk5tc1dnNmRwZUFfUkgtb292RXJVNTJVSkI3bnJPRG5zV1I2VWdQSk9yaHJQRjZOWEhGblI1QjQydEhhRE51ZXZ6QVlIY19ta2xYOExSWFpiNlR3VHl2Y09ISGgtUjdIMWpDSGlBWWV0SzROcGxUcW5KWHNSNzgyZ253V3ZzdUY0bjI3QkxxckpBOVlPU1FPWTBrQ0s5WXY0NF82TzUyS1FLazgtOG5rR3FjTVFrcnNn?oc=5",
+          "published": "Wed, 23 Dec 2026 02:17:38 GMT",
+          "subreddit": "facebook",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Reliance Industries, Jio Financial Services, Tata Elxsi Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? | Stock Market Live - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12eUVlUkJ0S2JkenllVDRYdl9FeUdoY21yc1pWaU9hTjlVLWluaDgyLTNZNnNUMWFfSGMwb2E0WUtoMGRTY1hZMVE2cWxXT3pmcWstQVZR?oc=5",
+          "published": "Fri, 18 Dec 2026 22:05:54 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
       "name": "Suzlon Energy",
       "mentions": 3,
       "investor_mentions": 1,
@@ -365,7 +404,7 @@
       "sufficient": false
     },
     {
-      "name": "Jio Financial",
+      "name": "Paytm",
       "mentions": 2,
       "investor_mentions": 0,
       "commentary_mentions": 2,
@@ -377,17 +416,17 @@
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "Vedanta ka \u20b93,400 Cr Buyback, BEL ko \u20b9440 Cr Defence Order | Stocks in News\n\n1. Vedanta Aluminium: Approves \u20b93,400 crore buyback of 8 crore shares at \u20b9425 each. Record date is 29 December.\n2. Grasim Industries: Aditya Birla Group completes \u20b917,200 crore acquisition of Sprng Energy from Shell, taking its renewable portfolio to 9.3 GWp.\n3. BEL: Bags \u20b9440 crore order to supply 2 Shakti Electronic Warfare Systems to the Indian Navy.\n4. L&T: To buy the remaining 49% in L&T-MHI Power Boilers and L&T-MHI Power Turbine Generators for \u20b9661.50 crore, making both wholly owned subsidiaries.\n5. NBCC: Wins \u20b9206.70 crore of work orders from HAL, Navodaya Vidyalaya Samiti and HUDCO. HAL\u2019s \u20b9114.92 crore order is the largest.\n6. Indo-Tech Transformers: Receives \u20b9296.54 crore Letter of Intent from AP TRANSCO for 21 auto-transformers.\n7. BLS International: To raise up to \u20b9975 crore via preferential issue. Promoter Diwakar Aggarwal will subscribe to warrants worth up to \u20b9160 crore.\n8. Jio Financial Service - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQzhvQ192dm5YVDlPZjEyRHF4OGdtUlFsSU5nVVVVWm9RZ0pmUVB3bUdTVkFFXzFHdXd4R2lZRm83NnFoc2ZLM3JHRkxLbWtxUGpNeHphTWhsOWxmX3pwMzNTT2o2OHhRM2s4TlUzR2liQVp4T0QzNERfQlBDOWlOQUQyZm04OExtRnduMWpVc1lrR2FnVnFzazlUdndpd1JXUkhtS043ZGh0dVFrZmc4N1kzX0h0cV9XTGItN3ZDNmJMTlpyMUk1dzc1dy14bUp4VE9tWFoxN1NRTHJX?oc=5",
-          "published": "Tue, 22 Dec 2026 15:07:47 GMT",
+          "title": "Emkay Global Financial Services expects the Nifty 50 to rise 15% to 29,500 by December 2027, betting that an earnings recovery, improving economic conditions and relatively reasonable valuations will support Indian equities after a year of consolidation.\n\nhttps://www.ndtvprofit.com/markets/hdfc-bank-sbi-eicher-motors-eternal-paytm-emkays-top-stock-picks-for-2027-as-it-sees-15-percent-nifty-upside-check-full-list-nse-bse-sensex-today-indi-12501722 - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObWdkeDN2UWxWZU02ZTlhb1k5THF4X0ZPY0pYR1dheHR0bERQRGk0MDNmZFVxMFFlTk1PN1VuLUJSb2xkSk9kYTRqYk8ydm82YWdoMlpVb0tadU5UUll2cVFETlRBUVRBTlktUGd5YWZHOXprdmNsSi1weUNvOThWdnUyTXVGOUo5bnotZTQtdDdQSXFBcnVMOWRZUzVHZHJyWTNBRDQ0YUtlQVlvOEdyYlI5VG02ZUxaRVBtSXgxck5Wd1h4UXk3d0RBeHZXQ0toc2JaZlFmMA?oc=5",
+          "published": "Wed, 23 Dec 2026 01:43:17 GMT",
           "subreddit": "facebook",
           "sentiment": "bullish",
           "evidence_type": "market_commentary"
         },
         {
-          "title": "Reliance Industries, Jio Financial Services, Tata Elxsi Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? | Stock Market Live - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12eUVlUkJ0S2JkenllVDRYdl9FeUdoY21yc1pWaU9hTjlVLWluaDgyLTNZNnNUMWFfSGMwb2E0WUtoMGRTY1hZMVE2cWxXT3pmcWstQVZR?oc=5",
-          "published": "Fri, 18 Dec 2026 22:05:54 GMT",
+          "title": "LIVE : Adani Group, Paytm, VI, Tata Motors , BSE, TMC Transformers, E2E Networks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zNUtIWUFmQk1LNlM4NnVfemFWSGRrY3pXQXdNUjUxeUs5WTA3YUl0aG55SlJtdHlnbzdFajNiWm5aeFN2TzR5dzg3dnhCRG82Z1p4c2Zn?oc=5",
+          "published": "Fri, 18 Dec 2026 03:29:26 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -522,29 +561,6 @@
           "subreddit": "indexed_reddit",
           "sentiment": "neutral",
           "evidence_type": "investor_discussion"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "Paytm",
-      "mentions": 1,
-      "investor_mentions": 0,
-      "commentary_mentions": 1,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "LIVE : Adani Group, Paytm, VI, Tata Motors , BSE, TMC Transformers, E2E Networks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zNUtIWUFmQk1LNlM4NnVfemFWSGRrY3pXQXdNUjUxeUs5WTA3YUl0aG55SlJtdHlnbzdFajNiWm5aeFN2TzR5dzg3dnhCRG82Z1p4c2Zn?oc=5",
-          "published": "Fri, 18 Dec 2026 03:29:26 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
         }
       ],
       "sufficient": false
@@ -757,7 +773,7 @@
       "sufficient": false
     },
     {
-      "name": "Kotak Bank",
+      "name": "Maruti Suzuki",
       "mentions": 1,
       "investor_mentions": 0,
       "commentary_mentions": 1,
@@ -769,9 +785,9 @@
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "Stocks to watch, Dec 21: Bank of Maharashtra, Kotak Bank, IndusInd Bank, Aurobindo Phama, Dr Reddy\u2019s Lab, Tech Mahindra, Bondada, Zen Tech, Zetwerk, Refex Ind, Diamond Power, Lupin\n\n@marketbadri - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPd2p1TEFFRm1UdEpqblFkRGZLbmd4V2stOGY4ZnM5WmFKQ1NvQXdTeVd6Wl9yYlJFTGpmbDVseU1lU3kycEd1UWpSSDYxWmJLMndWWkFhSW85eTdzQUpHZEx5Z25WcVE1eF83MTBHaW5HWmFwZERpSU1xQzczamtseWRlbTZHc1REdXpoNjZ4cEJMTTBDaEpkbFJXTk9LRVd3V0F0a051WnNRYkY2QVhqYTFobHk0WHBWdUYzbF8zLXQ4MVVHaHBUS2ZIVnJ4SWNqV3RLX05nT0hoOHpqTGloOWZBQTA?oc=5",
-          "published": "Mon, 21 Dec 2026 03:33:03 GMT",
+          "title": "Shares of NSE, BSE, Larsen & Toubro (L&T), Vedanta Aluminium, Can Fin Homes, Jio Financial Services, Maruti Suzuki India, BLS International Services and Syrma SGS Technology are likely to remain in focus on Wednesday, December 23, following key corporate announcements and business developments. - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT0FJRkdzYkwzcjVMMmNJTjR2VFR0UUN5SkpYN0V5Qk5tc1dnNmRwZUFfUkgtb292RXJVNTJVSkI3bnJPRG5zV1I2VWdQSk9yaHJQRjZOWEhGblI1QjQydEhhRE51ZXZ6QVlIY19ta2xYOExSWFpiNlR3VHl2Y09ISGgtUjdIMWpDSGlBWWV0SzROcGxUcW5KWHNSNzgyZ253V3ZzdUY0bjI3QkxxckpBOVlPU1FPWTBrQ0s5WXY0NF82TzUyS1FLazgtOG5rR3FjTVFrcnNn?oc=5",
+          "published": "Wed, 23 Dec 2026 02:17:38 GMT",
           "subreddit": "facebook",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -795,29 +811,6 @@
           "title": "Bought HFCL at 173.98. Down from 282, am I early or trapped? - Reddit",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNDgxSS1QZUlmRTh4TnBGSmtfa2tUTnRORzNyV1RsSXZIRXFUTExULTc5aHVQYzJUdUItaDUxVjd1aWJHdWM0aUtQQmNwaVhzQkFCSjF0NEVvSUVSb0ZxNmJFdll6WkhIUi1Vd2FsbTdxT0l0UFJfVHd4dXVZaldHTjBRS2JhQmxELUtoaTluaHdwNTRBZnpoTXg3bVdieTJBRnFScGxzQm1wWWc3VkE?oc=5",
           "published": "Tue, 22 Dec 2026 13:11:51 GMT",
-          "subreddit": "indexed_reddit",
-          "sentiment": "neutral",
-          "evidence_type": "investor_discussion"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "CDSL",
-      "mentions": 1,
-      "investor_mentions": 1,
-      "commentary_mentions": 0,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 1,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "CDSL nsdl and bse and nse, what are the future prospects - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUXNnOWhMTlQ0TS1wWXNTOTJzTGwtdVVYcVhTYzBUeDNGZXlZQldfRWFtaFUzeWdDNk0taHhwRlQxOFBWbEExd3VaazVqOXpXbEU0Vmd0aWNnMzlTY28wb1M3NFhEdnpGcmRWS2VWa3VoQnFhRHJZU2tyeXc1RGFEMGxpTmVEek8zenAzbHMzTTlIMWg0SUhycnFQYXRVN0VyMkUzUmcwODFZZw?oc=5",
-          "published": "Sat, 19 Dec 2026 05:06:34 GMT",
           "subreddit": "indexed_reddit",
           "sentiment": "neutral",
           "evidence_type": "investor_discussion"
@@ -1110,7 +1103,7 @@
       "sufficient": false
     },
     {
-      "name": "Maruti Suzuki",
+      "name": "Kotak Bank",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
@@ -1195,6 +1188,20 @@
     },
     {
       "name": "Titagarh Rail",
+      "mentions": 0,
+      "investor_mentions": 0,
+      "commentary_mentions": 0,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [],
+      "sufficient": false
+    },
+    {
+      "name": "CDSL",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
