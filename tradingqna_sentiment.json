@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-23T21:28:30.212060+00:00",
+  "collected_at": "2026-12-24T01:45:19.748987+00:00",
   "platform": "TradingQnA",
   "method": "public_forum_expanded_stock_search_unique_author_v3",
   "source_health": {
@@ -41,12 +41,12 @@
         "topics": 50
       },
       "infosys": {
-        "status": "ok",
-        "topics": 50
+        "status": "unavailable",
+        "error": "HTTPError"
       },
       "sbi": {
-        "status": "ok",
-        "topics": 50
+        "status": "unavailable",
+        "error": "HTTPError"
       }
     },
     "topics": {
@@ -58,7 +58,7 @@
     "NIFTY 50": {
       "bullish": 1,
       "bearish": 0,
-      "neutral": 53,
+      "neutral": 52,
       "directional": 1,
       "independent_authors": 1,
       "conflicting_authors_excluded": 0,
@@ -102,6 +102,6 @@
       "evidence": []
     }
   },
-  "posts_checked": 228,
+  "posts_checked": 224,
   "status": "collected"
 }

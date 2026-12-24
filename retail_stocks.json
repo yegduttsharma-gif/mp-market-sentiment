@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-23T21:28:14.077750+00:00",
+  "collected_at": "2026-12-24T01:44:59.245962+00:00",
   "method": "explicit_forward_looking_retail_opinion_v16_dedup",
   "sources": [
     "https://www.reddit.com/r/IndianStockMarket/new/.rss?limit=100",
@@ -17,18 +17,19 @@
     "HTTPError: HTTP Error 429: Too Many Requests",
     "HTTPError: HTTP Error 429: Too Many Requests",
     "HTTPError: HTTP Error 429: Too Many Requests",
-    "HTTPError: HTTP Error 429: Too Many Requests"
+    "HTTPError: HTTP Error 429: Too Many Requests",
+    "Indexed search HTTPError"
   ],
   "coverage": "Expanded direct Reddit and Discourse RSS plus search-indexed titles, with a seven-day freshness filter. Indexed platform labels are inferred from publisher titles, not verified platform API access. Coverage varies sharply and is not a representative poll.",
-  "posts_collected": 509,
+  "posts_collected": 501,
   "source_counts": {
-    "tradingqna": 37,
+    "tradingqna": 36,
     "valuepickr": 4,
-    "indexed_reddit": 83,
-    "youtube": 193,
-    "instagram": 99,
-    "facebook": 93,
-    "total_unique": 509
+    "indexed_reddit": 75,
+    "youtube": 195,
+    "facebook": 97,
+    "instagram": 94,
+    "total_unique": 501
   },
   "direct_feed_health": {
     "tradingqna": {
@@ -218,9 +219,9 @@
     },
     {
       "name": "Waaree Energies",
-      "mentions": 5,
+      "mentions": 4,
       "investor_mentions": 2,
-      "commentary_mentions": 3,
+      "commentary_mentions": 2,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
@@ -257,100 +258,6 @@
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMXQwcV9WNWNVOXhmeThnU19peG1GOTFmOEZIUHhrVjJSNHN2NGM0Z2t5MnZKLW1XQjUzZnpEdG9UQzM3TW9LRFVEN3IxVjQ2YVhtYXNUNVhzcjdLdG02SVVsSEI1N3ZOSi15RU9OczhadFdOOEpzUlV6SHB2MENtcm9qbUdMa2pTbjRMcGhULWs4dUdrZjZlNUZZQy1LaGlTekNVdW9OYmpHTGEwRlVza2ZteDJ0ODZDbVp5WXpwZUdPZ29CT0tPVDgzRUpEQTMzNERUdXM3QkRncTg?oc=5",
           "published": "Mon, 21 Dec 2026 02:48:05 GMT",
           "subreddit": "facebook",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Jio Financial, Vodafone Idea, Vedanta Aluminium, BEL, HAL, Waaree Energies Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4RXYzRmRXZWIyeFR1N0tHUTB3MTZfUWV3a2RSdFVQRVY2alZ3X3IyQm1HX1p5N0xnbE9uSVotY0J2dFNPV043Y0dOc0plXzBTNEpXUFR3?oc=5",
-          "published": "Wed, 23 Dec 2026 06:00:33 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "Jio Financial",
-      "mentions": 4,
-      "investor_mentions": 0,
-      "commentary_mentions": 4,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "Shares of NSE, BSE, Larsen & Toubro (L&T), Vedanta Aluminium, Can Fin Homes, Jio Financial Services, Maruti Suzuki India, BLS International Services and Syrma SGS Technology are likely to remain in focus on Wednesday, December 23, following key corporate announcements and business developments. - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT0FJRkdzYkwzcjVMMmNJTjR2VFR0UUN5SkpYN0V5Qk5tc1dnNmRwZUFfUkgtb292RXJVNTJVSkI3bnJPRG5zV1I2VWdQSk9yaHJQRjZOWEhGblI1QjQydEhhRE51ZXZ6QVlIY19ta2xYOExSWFpiNlR3VHl2Y09ISGgtUjdIMWpDSGlBWWV0SzROcGxUcW5KWHNSNzgyZ253V3ZzdUY0bjI3QkxxckpBOVlPU1FPWTBrQ0s5WXY0NF82TzUyS1FLazgtOG5rR3FjTVFrcnNn?oc=5",
-          "published": "Wed, 23 Dec 2026 02:17:38 GMT",
-          "subreddit": "facebook",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Stock Market Live | Jio Financial Services, Tata Motors, Ola Electric, IRFC Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GcmNUSGVRSUx6dUNlRGpLYkZFd2RkQktXa3BmTHVDY3BXQ3R0UnJsRURwNFlKeThMUU9VUzhFLVZNeHpfVkxWSER6X2o1QkJObU9JOG9R?oc=5",
-          "published": "Wed, 23 Dec 2026 07:51:09 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Reliance Industries, Jio Financial Services, Tata Elxsi Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? | Stock Market Live - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12eUVlUkJ0S2JkenllVDRYdl9FeUdoY21yc1pWaU9hTjlVLWluaDgyLTNZNnNUMWFfSGMwb2E0WUtoMGRTY1hZMVE2cWxXT3pmcWstQVZR?oc=5",
-          "published": "Fri, 18 Dec 2026 22:05:54 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Jio Financial, Vodafone Idea, Vedanta Aluminium, BEL, HAL, Waaree Energies Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4RXYzRmRXZWIyeFR1N0tHUTB3MTZfUWV3a2RSdFVQRVY2alZ3X3IyQm1HX1p5N0xnbE9uSVotY0J2dFNPV043Y0dOc0plXzBTNEpXUFR3?oc=5",
-          "published": "Wed, 23 Dec 2026 06:00:33 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "Vodafone Idea",
-      "mentions": 3,
-      "investor_mentions": 0,
-      "commentary_mentions": 3,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "HDFC Bank, Tata Steel, Jio Platforms, Vodafone Idea, Hero Motors, NSE, HAL, MCX Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mRlZlTVNlWWlnZXhpWDZsbUJvb1JCb09OeUhveWJkSGRtY2xoZWI5WXFtX2o0dUE2bHJWX1ZFeFNxQlg1aHpzb3YwdmJQd0VFMkdwdjl3?oc=5",
-          "published": "Mon, 21 Dec 2026 16:00:08 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Stock Market Live | Vodafone Idea, Tata Steel, Tata Motors, Ashok Leyland Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCTzlRbXdWTXREVzY1Y0RINXVkcGd4VG5SN2NqWWFBa3kwVjdSdVVHVzFLelJXcmdnOXBmV3V6NFpsLUtrMGZBQXZ2dEtMMEV0N2ttQXdn?oc=5",
-          "published": "Wed, 23 Dec 2026 09:02:26 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Jio Financial, Vodafone Idea, Vedanta Aluminium, BEL, HAL, Waaree Energies Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4RXYzRmRXZWIyeFR1N0tHUTB3MTZfUWV3a2RSdFVQRVY2alZ3X3IyQm1HX1p5N0xnbE9uSVotY0J2dFNPV043Y0dOc0plXzBTNEpXUFR3?oc=5",
-          "published": "Wed, 23 Dec 2026 06:00:33 GMT",
-          "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         }
@@ -397,37 +304,6 @@
       "sufficient": false
     },
     {
-      "name": "Reliance Industries",
-      "mentions": 2,
-      "investor_mentions": 1,
-      "commentary_mentions": 1,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 1,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "Reliance Industries, Jio Financial Services, Tata Elxsi Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? | Stock Market Live - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12eUVlUkJ0S2JkenllVDRYdl9FeUdoY21yc1pWaU9hTjlVLWluaDgyLTNZNnNUMWFfSGMwb2E0WUtoMGRTY1hZMVE2cWxXT3pmcWstQVZR?oc=5",
-          "published": "Fri, 18 Dec 2026 22:05:54 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Reliance Industries falling despite strong financial results \u2013 Is it a buying opportunity? - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUUN5aWRnam9xaVdsRzhmNGtueGkwRFNLcERXcUQwNVZ4UGJoeEY5amtpb0YzYWU0LUJxWHJfQ2RpMExteXlWMEpLMENVdGRlSElQQ2dMemtwVEItb0RDNkQ0YnlLUC1EMXZUTW1SaVhJcmpfdGpKdXAyLUdzOTc0N05OU3h3V0VxSHRxUEZMX3U3UktkU0MxblVNVVB2YkFFczR5allB?oc=5",
-          "published": "Sun, 20 Dec 2026 19:50:43 GMT",
-          "subreddit": "indexed_reddit",
-          "sentiment": "neutral",
-          "evidence_type": "investor_discussion"
-        }
-      ],
-      "sufficient": false
-    },
-    {
       "name": "Infosys",
       "mentions": 2,
       "investor_mentions": 0,
@@ -459,6 +335,37 @@
       "sufficient": false
     },
     {
+      "name": "Jio Financial",
+      "mentions": 2,
+      "investor_mentions": 0,
+      "commentary_mentions": 2,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "Stock Market Live | Jio Financial Services, Tata Motors, Ola Electric, IRFC Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GcmNUSGVRSUx6dUNlRGpLYkZFd2RkQktXa3BmTHVDY3BXQ3R0UnJsRURwNFlKeThMUU9VUzhFLVZNeHpfVkxWSER6X2o1QkJObU9JOG9R?oc=5",
+          "published": "Wed, 23 Dec 2026 07:51:09 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Reliance Industries, Jio Financial Services, Tata Elxsi Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? | Stock Market Live - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12eUVlUkJ0S2JkenllVDRYdl9FeUdoY21yc1pWaU9hTjlVLWluaDgyLTNZNnNUMWFfSGMwb2E0WUtoMGRTY1hZMVE2cWxXT3pmcWstQVZR?oc=5",
+          "published": "Fri, 18 Dec 2026 22:05:54 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
       "name": "Paytm",
       "mentions": 2,
       "investor_mentions": 0,
@@ -482,6 +389,37 @@
           "title": "LIVE : Adani Group, Paytm, VI, Tata Motors , BSE, TMC Transformers, E2E Networks \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zNUtIWUFmQk1LNlM4NnVfemFWSGRrY3pXQXdNUjUxeUs5WTA3YUl0aG55SlJtdHlnbzdFajNiWm5aeFN2TzR5dzg3dnhCRG82Z1p4c2Zn?oc=5",
           "published": "Fri, 18 Dec 2026 03:29:26 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
+      "name": "Vodafone Idea",
+      "mentions": 2,
+      "investor_mentions": 0,
+      "commentary_mentions": 2,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "HDFC Bank, Tata Steel, Jio Platforms, Vodafone Idea, Hero Motors, NSE, HAL, MCX Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mRlZlTVNlWWlnZXhpWDZsbUJvb1JCb09OeUhveWJkSGRtY2xoZWI5WXFtX2o0dUE2bHJWX1ZFeFNxQlg1aHpzb3YwdmJQd0VFMkdwdjl3?oc=5",
+          "published": "Mon, 21 Dec 2026 16:00:08 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Stock Market Live | Vodafone Idea, Tata Steel, Tata Motors, Ashok Leyland Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCTzlRbXdWTXREVzY1Y0RINXVkcGd4VG5SN2NqWWFBa3kwVjdSdVVHVzFLelJXcmdnOXBmV3V6NFpsLUtrMGZBQXZ2dEtMMEV0N2ttQXdn?oc=5",
+          "published": "Wed, 23 Dec 2026 09:02:26 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -575,6 +513,29 @@
           "title": "Adani, Ril, ONGC, L&T, Tata Motors, Hindalco , BSE,GAIL, IOC, Indigo, UltraTech \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSVEtPUmJ0UHE3Unk2QURENzQyYXJ4TkZ1blpwOHU3QVZIM2NRR2tyMFRQS3J5Z2FRUERiZnU1X182Ukl1dy1FR1BsTU9jcXFjZFl2WklB?oc=5",
           "published": "Sat, 19 Dec 2026 04:30:18 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
+      "name": "Reliance Industries",
+      "mentions": 1,
+      "investor_mentions": 0,
+      "commentary_mentions": 1,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "Reliance Industries, Jio Financial Services, Tata Elxsi Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? | Stock Market Live - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12eUVlUkJ0S2JkenllVDRYdl9FeUdoY21yc1pWaU9hTjlVLWluaDgyLTNZNnNUMWFfSGMwb2E0WUtoMGRTY1hZMVE2cWxXT3pmcWstQVZR?oc=5",
+          "published": "Fri, 18 Dec 2026 22:05:54 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -805,29 +766,6 @@
           "title": "Stocks to watch, Dec 21: Bank of Maharashtra, Kotak Bank, IndusInd Bank, Aurobindo Phama, Dr Reddy\u2019s Lab, Tech Mahindra, Bondada, Zen Tech, Zetwerk, Refex Ind, Diamond Power, Lupin\n\n@marketbadri - Facebook",
           "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPd2p1TEFFRm1UdEpqblFkRGZLbmd4V2stOGY4ZnM5WmFKQ1NvQXdTeVd6Wl9yYlJFTGpmbDVseU1lU3kycEd1UWpSSDYxWmJLMndWWkFhSW85eTdzQUpHZEx5Z25WcVE1eF83MTBHaW5HWmFwZERpSU1xQzczamtseWRlbTZHc1REdXpoNjZ4cEJMTTBDaEpkbFJXTk9LRVd3V0F0a051WnNRYkY2QVhqYTFobHk0WHBWdUYzbF8zLXQ4MVVHaHBUS2ZIVnJ4SWNqV3RLX05nT0hoOHpqTGloOWZBQTA?oc=5",
           "published": "Mon, 21 Dec 2026 03:33:03 GMT",
-          "subreddit": "facebook",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "Maruti Suzuki",
-      "mentions": 1,
-      "investor_mentions": 0,
-      "commentary_mentions": 1,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "Shares of NSE, BSE, Larsen & Toubro (L&T), Vedanta Aluminium, Can Fin Homes, Jio Financial Services, Maruti Suzuki India, BLS International Services and Syrma SGS Technology are likely to remain in focus on Wednesday, December 23, following key corporate announcements and business developments. - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT0FJRkdzYkwzcjVMMmNJTjR2VFR0UUN5SkpYN0V5Qk5tc1dnNmRwZUFfUkgtb292RXJVNTJVSkI3bnJPRG5zV1I2VWdQSk9yaHJQRjZOWEhGblI1QjQydEhhRE51ZXZ6QVlIY19ta2xYOExSWFpiNlR3VHl2Y09ISGgtUjdIMWpDSGlBWWV0SzROcGxUcW5KWHNSNzgyZ253V3ZzdUY0bjI3QkxxckpBOVlPU1FPWTBrQ0s5WXY0NF82TzUyS1FLazgtOG5rR3FjTVFrcnNn?oc=5",
-          "published": "Wed, 23 Dec 2026 02:17:38 GMT",
           "subreddit": "facebook",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -1144,6 +1082,20 @@
     },
     {
       "name": "Bank of Baroda",
+      "mentions": 0,
+      "investor_mentions": 0,
+      "commentary_mentions": 0,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [],
+      "sufficient": false
+    },
+    {
+      "name": "Maruti Suzuki",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
