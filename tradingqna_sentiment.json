@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-25T00:45:54.570883+00:00",
+  "collected_at": "2026-12-25T07:01:16.759510+00:00",
   "platform": "TradingQnA",
   "method": "public_forum_expanded_stock_search_unique_author_v3",
   "source_health": {
@@ -9,78 +9,88 @@
     },
     "targeted_search": {
       "nifty": {
-        "status": "unavailable",
-        "error": "HTTPError"
+        "status": "ok",
+        "topics": 50
       },
       "bank nifty": {
-        "status": "unavailable",
-        "error": "HTTPError"
+        "status": "ok",
+        "topics": 50
       },
       "sensex": {
-        "status": "unavailable",
-        "error": "HTTPError"
+        "status": "ok",
+        "topics": 50
       },
       "kpit": {
-        "status": "unavailable",
-        "error": "HTTPError"
+        "status": "ok",
+        "topics": 33
       },
       "reliance": {
         "status": "unavailable",
         "error": "HTTPError"
       },
       "hdfc bank": {
-        "status": "unavailable",
-        "error": "HTTPError"
+        "status": "ok",
+        "topics": 50
       },
       "icici bank": {
-        "status": "unavailable",
-        "error": "HTTPError"
+        "status": "ok",
+        "topics": 50
       },
       "tcs": {
-        "status": "unavailable",
-        "error": "HTTPError"
+        "status": "ok",
+        "topics": 50
       },
       "infosys": {
-        "status": "unavailable",
-        "error": "HTTPError"
+        "status": "ok",
+        "topics": 50
       },
       "sbi": {
-        "status": "unavailable",
-        "error": "HTTPError"
+        "status": "ok",
+        "topics": 50
       }
     },
     "topics": {
-      "attempted": 10,
+      "attempted": 75,
       "errors": 0
     }
   },
   "assets": {
     "NIFTY 50": {
-      "bullish": 0,
+      "bullish": 1,
       "bearish": 0,
-      "neutral": 6,
-      "directional": 0,
-      "independent_authors": 0,
+      "neutral": 53,
+      "directional": 1,
+      "independent_authors": 1,
       "conflicting_authors_excluded": 0,
-      "evidence": []
+      "evidence": [
+        {
+          "url": "https://www.tradingqna.com/t/200335/1",
+          "sentiment": "bullish"
+        }
+      ]
     },
     "BANK NIFTY": {
       "bullish": 0,
       "bearish": 0,
-      "neutral": 1,
+      "neutral": 12,
       "directional": 0,
       "independent_authors": 0,
       "conflicting_authors_excluded": 0,
       "evidence": []
     },
     "SENSEX": {
-      "bullish": 0,
+      "bullish": 1,
       "bearish": 0,
-      "neutral": 1,
-      "directional": 0,
-      "independent_authors": 0,
+      "neutral": 13,
+      "directional": 1,
+      "independent_authors": 1,
       "conflicting_authors_excluded": 0,
-      "evidence": []
+      "evidence": [
+        {
+          "url": "https://www.tradingqna.com/t/200335/1",
+          "sentiment": "bullish"
+        }
+      ]
     },
     "KPIT": {
       "bullish": 0,
@@ -92,6 +102,6 @@
       "evidence": []
     }
   },
-  "posts_checked": 47,
+  "posts_checked": 216,
   "status": "collected"
 }
