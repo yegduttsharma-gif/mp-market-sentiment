@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-26T10:53:35.451580+00:00",
+  "collected_at": "2026-12-26T16:41:50.603735+00:00",
   "method": "explicit_forward_looking_retail_opinion_v16_dedup",
   "sources": [
     "https://www.reddit.com/r/IndianStockMarket/new/.rss?limit=100",
@@ -20,15 +20,15 @@
     "HTTPError: HTTP Error 429: Too Many Requests"
   ],
   "coverage": "Expanded direct Reddit and Discourse RSS plus search-indexed titles, with a seven-day freshness filter. Indexed platform labels are inferred from publisher titles, not verified platform API access. Coverage varies sharply and is not a representative poll.",
-  "posts_collected": 565,
+  "posts_collected": 484,
   "source_counts": {
-    "tradingqna": 32,
-    "valuepickr": 4,
-    "indexed_reddit": 150,
-    "instagram": 100,
-    "facebook": 82,
+    "tradingqna": 33,
+    "valuepickr": 5,
+    "indexed_reddit": 68,
     "youtube": 197,
-    "total_unique": 565
+    "instagram": 100,
+    "facebook": 81,
+    "total_unique": 484
   },
   "direct_feed_health": {
     "tradingqna": {
@@ -52,9 +52,9 @@
   "stocks": [
     {
       "name": "HDFC Bank",
-      "mentions": 8,
+      "mentions": 9,
       "investor_mentions": 0,
-      "commentary_mentions": 8,
+      "commentary_mentions": 9,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
@@ -62,22 +62,6 @@
       "neutral": 0,
       "bullish_pct": null,
       "evidence": [
-        {
-          "title": "Stock, Share aur Equity: 90% Log Galat Bolte Hain \"Mere paas HDFC Bank ke 10 stocks hain\" \ud83d\udde3\ufe0f \u2013 You've heard this line many times, and maybe even said it yourself! \ud83d\ude05 But did you know this sentence is actually WRONG? \u274c In Episode 1 of our Stock Market - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42UG1tZlVLb25TMmM5V2tFbTh1YU9XYnMzQmQyRnhUTVA0eXlqdktad2ZDR0hTVGIwYnUwaG56bTA2QVNaWXU4OUVVRWlHSFdyVTdUVGNR?oc=5",
-          "published": "Thu, 24 Dec 2026 10:18:11 GMT",
-          "subreddit": "instagram",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Kotak Neo. . Stock, Share aur Equity: 90% Log Galat Bolte Hain\n\n\"Mere paas HDFC Bank ke 10 stocks hain\" \ud83d\udde3\ufe0f \u2013 You've heard this line many times, and maybe even said it yourself! \ud83d\ude05 But did you know this sentence is actually WRONG? \u274c\n\nIn Episode 1 of our Stock Market Basics series, we break down these three commonly used terms in just 5 minutes!\n\n\ud83c\udfaf Here's what you'll learn:\n\ud83d\udd39 What does owning a stock actually mean?\n\ud83d\udd39 How is a share different from a stock?\n\ud83d\udd39 What exactly does equity represent?\n\ud83d\udd39 How do stock and share prices relate?\n\n(Stock Market Basics, Stock Market For Beginners, Learn To Invest, Stock Market Education, Investing Basics) - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMnFQOUNqUldGV0VZcXFLTTNSbDBWeVgxaFVjNjk1b0o2cG9pTWpFUGJjRnM5X0REcUlnNHdWaWtVOFpDLVJfaXFISllEMGU2Z2NBc05qSmo3cXY1SVpxbU93OVlkOHhPTkN1STJmREFGUS1ZMDkybWFibDVwWnl4MUkzRjlQbkNEUG41N0NXeC04YUZRVVZNMFBHYTJ3MTEzUEtMZFNiU3g5Z0dyOHBWS2ZhSjNTR1NuYjRuT1JMWmUwN09Rd3Fsb3lRQ2RWY09mZG13LQ?oc=5",
-          "published": "Thu, 24 Dec 2026 10:15:09 GMT",
-          "subreddit": "facebook",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
         {
           "title": "Stock Insights: IIFL Finance, RIL, HDFC Bank, ICICI Bank \u0914\u0930 Biocon \u0915\u093e Outlook - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12c1VHMDJUaGlCSFJtQzNkOWZSdHFLY01YME14OHFLUDVCbGtiOW1lSFBJRmtqbUhQVXRmRTYtODJjMWpkWm1CNTdhRVNreEJYM3VoMGh3?oc=5",
@@ -91,6 +75,30 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53eWx3aWpHSlpOQWl1eFVMVkJ6NnVwTTUwVVBRTUtkMWhGeXd1cTR1RDNFSEkyOWkzTGZYdGtlU0t0dGxOakxKLTBpVnZGV1FGeFpuQnBn?oc=5",
           "published": "Thu, 24 Dec 2026 04:32:15 GMT",
           "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Stock, Share aur Equity: 90% Log Galat Bolte Hain \"Mere paas HDFC Bank ke 10 stocks hain\" \ud83d\udde3\ufe0f \u2013 You've heard this line many times, and maybe even said it yourself! \ud83d\ude05 But did you know this sentence is actually WRONG? \u274c In Episode 1 of our Stock Market - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42UG1tZlVLb25TMmM5V2tFbTh1YU9XYnMzQmQyRnhUTVA0eXlqdktad2ZDR0hTVGIwYnUwaG56bTA2QVNaWXU4OUVVRWlHSFdyVTdUVGNR?oc=5",
+          "published": "Thu, 24 Dec 2026 10:18:11 GMT",
+          "subreddit": "instagram",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "The Nifty 50 may have struggled in 2026, but not all stocks moved in the same direction! \ud83d\udcc9 From Infosys and Tata Motors to HDFC Bank, several heavyweight stocks faced significant declines, while others delivered strong gains. Swipe through to see the bigge - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1TnZpTzV6S2VqS2g3UFB1ZjdIZnQ4YUpubDJFY0J0Tmo5bVNiXzBnQmVyNDlGTkE1ZXdVMlM0emJQcWlRWXMybU5pZlZUcUEyckE?oc=5",
+          "published": "Sat, 26 Dec 2026 15:01:10 GMT",
+          "subreddit": "instagram",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Kotak Neo. . Stock, Share aur Equity: 90% Log Galat Bolte Hain\n\n\"Mere paas HDFC Bank ke 10 stocks hain\" \ud83d\udde3\ufe0f \u2013 You've heard this line many times, and maybe even said it yourself! \ud83d\ude05 But did you know this sentence is actually WRONG? \u274c\n\nIn Episode 1 of our Stock Market Basics series, we break down these three commonly used terms in just 5 minutes!\n\n\ud83c\udfaf Here's what you'll learn:\n\ud83d\udd39 What does owning a stock actually mean?\n\ud83d\udd39 How is a share different from a stock?\n\ud83d\udd39 What exactly does equity represent?\n\ud83d\udd39 How do stock and share prices relate?\n\n(Stock Market Basics, Stock Market For Beginners, Learn To Invest, Stock Market Education, Investing Basics) - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMnFQOUNqUldGV0VZcXFLTTNSbDBWeVgxaFVjNjk1b0o2cG9pTWpFUGJjRnM5X0REcUlnNHdWaWtVOFpDLVJfaXFISllEMGU2Z2NBc05qSmo3cXY1SVpxbU93OVlkOHhPTkN1STJmREFGUS1ZMDkybWFibDVwWnl4MUkzRjlQbkNEUG41N0NXeC04YUZRVVZNMFBHYTJ3MTEzUEtMZFNiU3g5Z0dyOHBWS2ZhSjNTR1NuYjRuT1JMWmUwN09Rd3Fsb3lRQ2RWY09mZG13LQ?oc=5",
+          "published": "Thu, 24 Dec 2026 10:15:09 GMT",
+          "subreddit": "facebook",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         },
@@ -132,15 +140,23 @@
     {
       "name": "Tata Motors",
       "mentions": 8,
-      "investor_mentions": 1,
-      "commentary_mentions": 7,
+      "investor_mentions": 0,
+      "commentary_mentions": 8,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
       "bearish": 0,
-      "neutral": 1,
+      "neutral": 0,
       "bullish_pct": null,
       "evidence": [
+        {
+          "title": "The Nifty 50 may have struggled in 2026, but not all stocks moved in the same direction! \ud83d\udcc9 From Infosys and Tata Motors to HDFC Bank, several heavyweight stocks faced significant declines, while others delivered strong gains. Swipe through to see the bigge - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1TnZpTzV6S2VqS2g3UFB1ZjdIZnQ4YUpubDJFY0J0Tmo5bVNiXzBnQmVyNDlGTkE1ZXdVMlM0emJQcWlRWXMybU5pZlZUcUEyckE?oc=5",
+          "published": "Sat, 26 Dec 2026 15:01:10 GMT",
+          "subreddit": "instagram",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
         {
           "title": "How Tata Motors Is Transforming India\u2019s Electric Bus & Commercial Mobility Market | Anand S - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16Nk9KYkpUNzZtU05pRG1WT181XzdWQXlRVlY0ckdZM3d0LVh4UXJQNXlROGRQMzQ4dVkxT0NkbEx6N1ltN3hYSlhXSk8xYnltV3o4ajV3?oc=5",
@@ -196,14 +212,6 @@
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Tata Motors PV..What\u2019s wrong with this stock. - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYmQ1MUxYVzRWdXA1WUdOSmplZVdqRi1GMW1CQ0pnYk5neHZkN0czZ180WVVpMHE0eDQxNEN6TEtsMFhiU1p4LXlPanVGX0xjZzlOenpRaWVJZTVrbHFXMW1uLTV2U2lIdUhuRk1fUU8zZFBiWENzQnNaZC1GMXlXOUljSU9xY05Cekttb3BDSnZCdlpHeER1cE04YTJLaEVobXExQg?oc=5",
-          "published": "Mon, 21 Dec 2026 05:39:54 GMT",
-          "subreddit": "indexed_reddit",
-          "sentiment": "neutral",
-          "evidence_type": "investor_discussion"
         }
       ],
       "sufficient": false
@@ -268,10 +276,10 @@
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "From market pressure to a remarkable comeback! \ud83d\udcc8\n\nAdani Group has added nearly \u20b91.4 lakh crore to its market capitalisation in 2026, rising 9.74% to \u20b915.71 lakh crore and outperforming major business groups like Tata and Reliance.\n\nA year that reshaped India\u2019s corporate market rankings. \ud83c\uddee\ud83c\uddf3\ud83d\ude80\n\n#AdaniGroup #StockMarket #IndianEconomy #BusinessNews #IconsOfIndia\n\n[ Adani Group, Gautam Adani, Adani Stock Market, Adani vs Tata, Adani vs Reliance, Indian Stock Market 2026, Adani Wealth Surge, \u20b91.4 Lakh Crore, Market Capitalisation, Tata Group, Reliance Industries, Indian Business News ] - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTVJEN1U2T1Nucm5JelY0c2h5R2lrdG4tZ3VOeW1hRVJicmJ2V2Q2LTljSnhqa3Bzemw3VGVESkl5UXRicThiWmhvVENlOUE3OEc4dUlRdElwVGhGN0ZBZF9HZ2Z0c0wxUll4SEY1WEFiTkZSVjFuRk9uYk9ZLVp2bE53YXM5LWV0VFMwWXpfcWJLVE4zTU5GUGJ3clFfT2lWN1k3emUxXzlWdFI3OHA2RVFONmVtaFZtR0ZGaFlXVW0yMXhqVUpURks5VkhIYWVVeUxuc3h1bkJSeV9zYzA0?oc=5",
-          "published": "Fri, 25 Dec 2026 06:29:31 GMT",
-          "subreddit": "facebook",
+          "title": "Reliance Industries, Tata Steel, BSE, SBI, OYO, Lalbaba Engineering Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hR3R1X0hzZFlKWXh2dGRKTUE3YVNmOTF5T1hjZDQxYXhlT0JGc1psTWd0ZHF3SXQ4bGFqRXpXZXpIQ1RWOW5JeTYzUU9fU0VPMWsxbmJ3?oc=5",
+          "published": "Sat, 26 Dec 2026 09:28:00 GMT",
+          "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         },
@@ -295,37 +303,6 @@
       "sufficient": false
     },
     {
-      "name": "ICICI Bank",
-      "mentions": 2,
-      "investor_mentions": 0,
-      "commentary_mentions": 2,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "#OpeningBell: Sensex off to choppy start, Nifty below 25,500;  ICICI Bank, M&M among top drags\n\nhttps://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-24-december-2026/liveblog/137000374.cms - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLU9aQVJrZUpJNFp5SjJxOEh1SEpBOHVyMFBHSmJDOXBkcU45bDEzckZXNVhuSjNaZWwxeThFRUpFWXBrOVZmZ0VITE5jNmhkSnZCRWd2T3VxTWxZSWVLQTVyV1hCMmRfVXZfNDRkSTBYTmNkS1U1cjJmMTdxUmxtOHMtWkxGZ0N2RG9Md09rM3JVQ3BGZmhoeThoZVZoNDM5RzQxYWdCbzFpN05EOHI5cDc4Y0FtMjlFREhGYUliMWtSU2ZPM2tWdF9sY2tNZzJ2by05Sjhn?oc=5",
-          "published": "Thu, 24 Dec 2026 03:46:43 GMT",
-          "subreddit": "facebook",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Stock Insights: IIFL Finance, RIL, HDFC Bank, ICICI Bank \u0914\u0930 Biocon \u0915\u093e Outlook - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12c1VHMDJUaGlCSFJtQzNkOWZSdHFLY01YME14OHFLUDVCbGtiOW1lSFBJRmtqbUhQVXRmRTYtODJjMWpkWm1CNTdhRVNreEJYM3VoMGh3?oc=5",
-          "published": "Tue, 22 Dec 2026 03:13:33 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
       "name": "IREDA",
       "mentions": 2,
       "investor_mentions": 0,
@@ -338,18 +315,18 @@
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "#MarketToday |  IREDA, Bank of Maharashtra, SJVN: Top stocks to trade \u2014 Check key levels, supports & resistance http://ow.ly/F6JU106LScG - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaGhtQmVTVVhPM3BpRGt3YXB2aDlUUDlCT3ktVzBCekJEQU1SSHYwWVJwWWoxR1VnSktXRV9lcG0zdWZoV09aZHdGMy11VVdabzB5dFZnQUpvMnVqd08yN05BNU5waHNZUWV4REZxalZyaGNrSGN0MUlfdTA2WExxTU42UDFET0ZjS1dtQXlBeHlvU21sV2QxVnBnVTM5eVB5dUNIaXlISm1jSXg4R25JM29PSEVQNmVxQ3pwVHpxWmtRYkZQR2RZQmFLRmpMemFmckpVUGRkU09JUQ?oc=5",
-          "published": "Thu, 24 Dec 2026 01:50:07 GMT",
-          "subreddit": "facebook",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
           "title": "Share Market LIVE : IREDA, Paytm, Inox Wind, Pine Labs, SAIL, HDFC Bank Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53eWx3aWpHSlpOQWl1eFVMVkJ6NnVwTTUwVVBRTUtkMWhGeXd1cTR1RDNFSEkyOWkzTGZYdGtlU0t0dGxOakxKLTBpVnZGV1FGeFpuQnBn?oc=5",
           "published": "Thu, 24 Dec 2026 04:32:15 GMT",
           "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "#MarketToday |  IREDA, Bank of Maharashtra, SJVN: Top stocks to trade \u2014 Check key levels, supports & resistance http://ow.ly/F6JU106LScG - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaGhtQmVTVVhPM3BpRGt3YXB2aDlUUDlCT3ktVzBCekJEQU1SSHYwWVJwWWoxR1VnSktXRV9lcG0zdWZoV09aZHdGMy11VVdabzB5dFZnQUpvMnVqd08yN05BNU5waHNZUWV4REZxalZyaGNrSGN0MUlfdTA2WExxTU42UDFET0ZjS1dtQXlBeHlvU21sV2QxVnBnVTM5eVB5dUNIaXlISm1jSXg4R25JM29PSEVQNmVxQ3pwVHpxWmtRYkZQR2RZQmFLRmpMemFmckpVUGRkU09JUQ?oc=5",
+          "published": "Thu, 24 Dec 2026 01:50:07 GMT",
+          "subreddit": "facebook",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         }
@@ -380,37 +357,6 @@
           "title": "STOCK OF THE DAY : HAL \u092c\u0928\u0947\u0917\u093e 'Hero Of The Day'? Waaree Energies, \u0938\u092e\u0947\u0924 5 Stocks \u092a\u0930 \u0928\u091c\u0930 - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMbGV0bEpyWTQ5cUpIUU8xWkVKQ2hWRnM1cGphb2VsWTh3aHNmaW9oOV9WcXh6aUZhcUVfRmdZNi1WcmhHZjRFUmpSbWdHNE1Wc0YxNl9R?oc=5",
           "published": "Mon, 21 Dec 2026 03:13:35 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "Jio Financial",
-      "mentions": 2,
-      "investor_mentions": 0,
-      "commentary_mentions": 2,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "Jio Financial Services, Tata Motors, Ola Electric, IRFC Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? |Stock Market Live - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GcmNUSGVRSUx6dUNlRGpLYkZFd2RkQktXa3BmTHVDY3BXQ3R0UnJsRURwNFlKeThMUU9VUzhFLVZNeHpfVkxWSER6X2o1QkJObU9JOG9R?oc=5",
-          "published": "Wed, 23 Dec 2026 07:51:09 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Kalyan Jewellers, Reliance, Jio Financial, BSE, IIFL Finance, Netweb, Uno Minda Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qdHMwYXBvaXFYRThraTlXN2tMcW1jN2VoLWd3WE1JbWI5dGlpQW9LVXdYXzg3UjVSSjV5a2J3Z0JHUkhSSFA2SmprT3ByZVFqanR0SW5R?oc=5",
-          "published": "Sat, 19 Dec 2026 15:00:07 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -481,32 +427,47 @@
       "sufficient": false
     },
     {
-      "name": "Axis Bank",
-      "mentions": 2,
-      "investor_mentions": 2,
-      "commentary_mentions": 0,
+      "name": "ICICI Bank",
+      "mentions": 1,
+      "investor_mentions": 0,
+      "commentary_mentions": 1,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
       "bearish": 0,
-      "neutral": 2,
+      "neutral": 0,
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "Axis Bank \u2013 Exiting as a Customer and Shareholder - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMml3dFFRZGItUlFkQmpPVk9BUzA0WlBkQ3k4Qi1VVVhFZTF3THdUMENqbjlsRW9lcDJYd3lLQUFkdk9ucmxBTE14WjhCdnhfSEwtczR4NGNjbHctbm05b3RCN2NKU2tnTlpxSVpuaUlDcDJJMGV3elVfYWtRRG5DaHpIVkhzbTJ0TjJCa3I2VUdTMlp6X0J5LWV5TlFBN01TQjI3cXljY0l3Y3Fz?oc=5",
-          "published": "Thu, 24 Dec 2026 07:49:34 GMT",
-          "subreddit": "indexed_reddit",
+          "title": "Stock Insights: IIFL Finance, RIL, HDFC Bank, ICICI Bank \u0914\u0930 Biocon \u0915\u093e Outlook - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12c1VHMDJUaGlCSFJtQzNkOWZSdHFLY01YME14OHFLUDVCbGtiOW1lSFBJRmtqbUhQVXRmRTYtODJjMWpkWm1CNTdhRVNreEJYM3VoMGh3?oc=5",
+          "published": "Tue, 22 Dec 2026 03:13:33 GMT",
+          "subreddit": "youtube",
           "sentiment": "neutral",
-          "evidence_type": "investor_discussion"
-        },
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
+      "name": "Infosys",
+      "mentions": 1,
+      "investor_mentions": 0,
+      "commentary_mentions": 1,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
         {
-          "title": "Bought Axis Bank at 1396.4 after fall from 1481. Dip or trap? - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcXoweUJKb3cxMmMxdVR0MnlXM0U4b0o2bEY3S2JwX0ViUGtkdnV4Y3hucWFyckRxZnJxWHdsbjNIN3lVM1hiV190Q1p6ZmMxdEpqVXFCZjFSU3RVVXhUUUw2cmhvcDgwYlNuNk9sN1F2NnM3dVVyRTFMUGhrT0VGZUh4dXhmQ2w5OV9qMXIydnRWZ1BmcUhvZFFpbnA2NDBWWHJEVkVMNFpXb1E?oc=5",
-          "published": "Mon, 21 Dec 2026 06:47:53 GMT",
-          "subreddit": "indexed_reddit",
+          "title": "The Nifty 50 may have struggled in 2026, but not all stocks moved in the same direction! \ud83d\udcc9 From Infosys and Tata Motors to HDFC Bank, several heavyweight stocks faced significant declines, while others delivered strong gains. Swipe through to see the bigge - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1TnZpTzV6S2VqS2g3UFB1ZjdIZnQ4YUpubDJFY0J0Tmo5bVNiXzBnQmVyNDlGTkE1ZXdVMlM0emJQcWlRWXMybU5pZlZUcUEyckE?oc=5",
+          "published": "Sat, 26 Dec 2026 15:01:10 GMT",
+          "subreddit": "instagram",
           "sentiment": "neutral",
-          "evidence_type": "investor_discussion"
+          "evidence_type": "market_commentary"
         }
       ],
       "sufficient": false
@@ -553,6 +514,29 @@
           "subreddit": "indexed_reddit",
           "sentiment": "neutral",
           "evidence_type": "investor_discussion"
+        }
+      ],
+      "sufficient": false
+    },
+    {
+      "name": "Jio Financial",
+      "mentions": 1,
+      "investor_mentions": 0,
+      "commentary_mentions": 1,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "Jio Financial Services, Tata Motors, Ola Electric, IRFC Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? |Stock Market Live - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GcmNUSGVRSUx6dUNlRGpLYkZFd2RkQktXa3BmTHVDY3BXQ3R0UnJsRURwNFlKeThMUU9VUzhFLVZNeHpfVkxWSER6X2o1QkJObU9JOG9R?oc=5",
+          "published": "Wed, 23 Dec 2026 07:51:09 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
         }
       ],
       "sufficient": false
@@ -627,47 +611,24 @@
       "sufficient": false
     },
     {
-      "name": "Hyundai Motor India",
+      "name": "Axis Bank",
       "mentions": 1,
-      "investor_mentions": 0,
-      "commentary_mentions": 1,
-      "commentary_bullish": 1,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "Hyundai faces a turning point on Indian roads | Hyundai Motor India's stock is yet to participate in the current market rally following concerns over falling profitability, declining domestic market share amid intense competition and a weaker-than-expected response to the recently launched Bayon SUV. The stock is likely to rebound in the coming quarters given the slated launch of Bayon CNG variant, a mass-market electric SUV and next-generation Creta, supporting a recovery in volumes and market share. Full Report Here \ud83d\udc47\nhttps://ow.ly/tKJ5510iRQ0\n\n#Hyundai #Automobile #India #AutoIndustry #Business - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOUJlMUpaeHhZTF9ieDdhZWE0bUdfSE11UHdsS2RoT2wxUFVWSDRYS2xfTC04VUQ4LXNCb0haT1ktRDBpNHhWR2NkX2ZNOUNqRVF1X2Z2Rjl4d2pwblZBTjc1QWdFZFN4ek42UHA1d0U1SGtWSVFhMk1FaDdXRWFEX2R1QWFaWDZOU0dkejNfQ1VKZWZSaklyZ1RPZUZmZVk3QlFOTldUd1kzRGRvRnlZdGdKeWpJNHVwY1dfcHh4S3ZqU2lpWE5KeVZlemxMVzJiZUNHVk1mbUxZUQ?oc=5",
-          "published": "Wed, 23 Dec 2026 04:27:47 GMT",
-          "subreddit": "facebook",
-          "sentiment": "bullish",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "Indian Hotels",
-      "mentions": 1,
-      "investor_mentions": 0,
-      "commentary_mentions": 1,
+      "investor_mentions": 1,
+      "commentary_mentions": 0,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
       "bearish": 0,
-      "neutral": 0,
+      "neutral": 1,
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "\u0928\u090f \u0938\u093e\u0932 \u0938\u0947 \u092a\u0939\u0932\u0947 \u0915\u0939\u093e\u0902 \u0939\u0948 \u092e\u094c\u0915\u093e? | Share Market News\n\n#reels #reel #reelsviral #hotelsector #hospitalsector \n\nhotel stocks india, hospital stocks india, best hotel stocks, best hospital stocks, best stocks for 2027, indian hotels share latest news, itc hotels share latest news, lemon tree hotels share, apollo hospitals share latest news, max healthcare share, global health share, healthcare stocks india, hotel sector stocks, stock market outlook 2027, share market latest news, vidushi rautela, finance gyani - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxPSDUzTVV3UTBpdGdrX0I3VDJ0alZ6NWZRMFRabmZPTzVOWVZxS0JVUzRqWkROUEZ2MzFtRjRYTGZSdGZqM1dGbjRWNk9GTTFuMFg1WnNfWXg5RzAzdjV5T3ZQSmFOS2JPRVJYRGx4S3pRaWVZTUEzdDJxX25RaDNidTNSN2lvSHR6clJ5OVlYOFUybjE0cUh3dlR3T2tTUi1DalRPMG1jT3ExVlVjcXhBbGFHRUg4enYtWElKSHBWMHYyU21YZVUwcTk4b0VWYmZmclk2YUdZbFVTUlhIdGhHbERkTnpzdHJlUFdEVTI2NVh5amZ1cnNTYWl0dUlhNUFNZDZZbmdRaDdHWjFSWlBVRF9FOHpldVNPWFlFSVk5OF9BRFJrSUEtT0J6T0ZsUzdVRF9OUnhDcUlYa0NfbUtLMG81M3BJR0N6Yk1vcWlmUC0zUjc5dHVtdkpGTEVxajl0T01wb1dxWURTamthS3pVNVgzT0YzMzhFWkw0RVZGOG9sbUVXSEQ2LWlDLUx2S2VJN2ZRQU96SV9fUnNMeHF1dTJ5bVNod1Z5NWZTMzRBVkllZXNLX3JJRkdvb2t1Yjg?oc=5",
-          "published": "Thu, 24 Dec 2026 07:33:20 GMT",
-          "subreddit": "facebook",
+          "title": "Axis Bank \u2013 Exiting as a Customer and Shareholder - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMml3dFFRZGItUlFkQmpPVk9BUzA0WlBkQ3k4Qi1VVVhFZTF3THdUMENqbjlsRW9lcDJYd3lLQUFkdk9ucmxBTE14WjhCdnhfSEwtczR4NGNjbHctbm05b3RCN2NKU2tnTlpxSVpuaUlDcDJJMGV3elVfYWtRRG5DaHpIVkhzbTJ0TjJCa3I2VUdTMlp6X0J5LWV5TlFBN01TQjI3cXljY0l3Y3Fz?oc=5",
+          "published": "Thu, 24 Dec 2026 07:49:34 GMT",
+          "subreddit": "indexed_reddit",
           "sentiment": "neutral",
-          "evidence_type": "market_commentary"
+          "evidence_type": "investor_discussion"
         }
       ],
       "sufficient": false
@@ -688,20 +649,6 @@
     },
     {
       "name": "Tata Consultancy Services",
-      "mentions": 0,
-      "investor_mentions": 0,
-      "commentary_mentions": 0,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [],
-      "sufficient": false
-    },
-    {
-      "name": "Infosys",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
@@ -1023,6 +970,20 @@
       "sufficient": false
     },
     {
+      "name": "Hyundai Motor India",
+      "mentions": 0,
+      "investor_mentions": 0,
+      "commentary_mentions": 0,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [],
+      "sufficient": false
+    },
+    {
       "name": "ONGC",
       "mentions": 0,
       "investor_mentions": 0,
@@ -1220,6 +1181,20 @@
     },
     {
       "name": "CG Power",
+      "mentions": 0,
+      "investor_mentions": 0,
+      "commentary_mentions": 0,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [],
+      "sufficient": false
+    },
+    {
+      "name": "Indian Hotels",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
