@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-25T20:07:56.250985+00:00",
+  "collected_at": "2026-12-25T23:57:01.346552+00:00",
   "method": "explicit_forward_looking_retail_opinion_v16_dedup",
   "sources": [
     "https://www.reddit.com/r/IndianStockMarket/new/.rss?limit=100",
@@ -17,19 +17,18 @@
     "HTTPError: HTTP Error 429: Too Many Requests",
     "HTTPError: HTTP Error 429: Too Many Requests",
     "HTTPError: HTTP Error 429: Too Many Requests",
-    "HTTPError: HTTP Error 429: Too Many Requests",
-    "Indexed search HTTPError"
+    "HTTPError: HTTP Error 429: Too Many Requests"
   ],
   "coverage": "Expanded direct Reddit and Discourse RSS plus search-indexed titles, with a seven-day freshness filter. Indexed platform labels are inferred from publisher titles, not verified platform API access. Coverage varies sharply and is not a representative poll.",
-  "posts_collected": 488,
+  "posts_collected": 485,
   "source_counts": {
-    "tradingqna": 31,
+    "tradingqna": 32,
     "valuepickr": 5,
-    "indexed_reddit": 68,
+    "indexed_reddit": 65,
     "youtube": 197,
-    "instagram": 100,
+    "instagram": 99,
     "facebook": 87,
-    "total_unique": 488
+    "total_unique": 485
   },
   "direct_feed_health": {
     "tradingqna": {
@@ -195,9 +194,9 @@
     },
     {
       "name": "Reliance Industries",
-      "mentions": 4,
+      "mentions": 3,
       "investor_mentions": 1,
-      "commentary_mentions": 3,
+      "commentary_mentions": 2,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
@@ -210,14 +209,6 @@
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTVJEN1U2T1Nucm5JelY0c2h5R2lrdG4tZ3VOeW1hRVJicmJ2V2Q2LTljSnhqa3Bzemw3VGVESkl5UXRicThiWmhvVENlOUE3OEc4dUlRdElwVGhGN0ZBZF9HZ2Z0c0wxUll4SEY1WEFiTkZSVjFuRk9uYk9ZLVp2bE53YXM5LWV0VFMwWXpfcWJLVE4zTU5GUGJ3clFfT2lWN1k3emUxXzlWdFI3OHA2RVFONmVtaFZtR0ZGaFlXVW0yMXhqVUpURks5VkhIYWVVeUxuc3h1bkJSeV9zYzA0?oc=5",
           "published": "Fri, 25 Dec 2026 06:29:31 GMT",
           "subreddit": "facebook",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Reliance Industries, Jio Financial Services, Tata Elxsi Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? | Stock Market Live - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12eUVlUkJ0S2JkenllVDRYdl9FeUdoY21yc1pWaU9hTjlVLWluaDgyLTNZNnNUMWFfSGMwb2E0WUtoMGRTY1hZMVE2cWxXT3pmcWstQVZR?oc=5",
-          "published": "Fri, 18 Dec 2026 22:05:54 GMT",
-          "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         },
@@ -242,9 +233,9 @@
     },
     {
       "name": "Jio Financial",
-      "mentions": 4,
+      "mentions": 3,
       "investor_mentions": 0,
-      "commentary_mentions": 4,
+      "commentary_mentions": 3,
       "commentary_bullish": 1,
       "commentary_bearish": 0,
       "bullish": 0,
@@ -269,14 +260,6 @@
           "evidence_type": "market_commentary"
         },
         {
-          "title": "Reliance Industries, Jio Financial Services, Tata Elxsi Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? | Stock Market Live - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12eUVlUkJ0S2JkenllVDRYdl9FeUdoY21yc1pWaU9hTjlVLWluaDgyLTNZNnNUMWFfSGMwb2E0WUtoMGRTY1hZMVE2cWxXT3pmcWstQVZR?oc=5",
-          "published": "Fri, 18 Dec 2026 22:05:54 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
           "title": "Kalyan Jewellers, Reliance, Jio Financial, BSE, IIFL Finance, Netweb, Uno Minda Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qdHMwYXBvaXFYRThraTlXN2tMcW1jN2VoLWd3WE1JbWI5dGlpQW9LVXdYXzg3UjVSSjV5a2J3Z0JHUkhSSFA2SmprT3ByZVFqanR0SW5R?oc=5",
           "published": "Sat, 19 Dec 2026 15:00:07 GMT",
@@ -288,38 +271,77 @@
       "sufficient": false
     },
     {
-      "name": "Waaree Energies",
+      "name": "Paytm",
       "mentions": 3,
-      "investor_mentions": 1,
-      "commentary_mentions": 2,
+      "investor_mentions": 0,
+      "commentary_mentions": 3,
       "commentary_bullish": 0,
-      "commentary_bearish": 0,
+      "commentary_bearish": 1,
       "bullish": 0,
       "bearish": 0,
-      "neutral": 1,
+      "neutral": 0,
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "Whats going on with Waaree Energies? I never expected this to go down to \u20b91900 levels - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOTNFRzJySFFwQjl4SjRTU2hGZExyVy10WlpXWU5qQ0c1VWxnNlRwalQ1MXZVeUlQQXl6SmY2TC1yU3JyRkV4aF9QTUZzc1NRMUptYUEwVzBPRnZhZFliYXBlTWlVVEIwb3F1TFdmNEFTeFAyT2hRN2hvTVRvcnliMFpXNlE1Y0VXaVRzNnlCb1FFRXBGUXh0b3RpUWxzajNlOU5DcVR3?oc=5",
-          "published": "Tue, 22 Dec 2026 07:28:17 GMT",
-          "subreddit": "indexed_reddit",
-          "sentiment": "neutral",
-          "evidence_type": "investor_discussion"
-        },
-        {
-          "title": "STOCK OF THE DAY : HAL \u092c\u0928\u0947\u0917\u093e 'Hero Of The Day'? Waaree Energies, \u0938\u092e\u0947\u0924 5 Stocks \u092a\u0930 \u0928\u091c\u0930 - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMbGV0bEpyWTQ5cUpIUU8xWkVKQ2hWRnM1cGphb2VsWTh3aHNmaW9oOV9WcXh6aUZhcUVfRmdZNi1WcmhHZjRFUmpSbWdHNE1Wc0YxNl9R?oc=5",
-          "published": "Mon, 21 Dec 2026 03:13:35 GMT",
+          "title": "STOCK OF THE DAY : Paytm \u092e\u0947\u0902 \u0917\u093f\u0930\u093e\u0935\u091f \u0915\u093e \u0916\u0924\u0930\u093e, PVR \u092e\u0947\u0902 Blockbuster \u0924\u0947\u091c\u0940 \u0915\u0940 \u0909\u092e\u094d\u092e\u0940\u0926! - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzUlRzZXZoN3k5a1YtWC1wYlUtZVNPSy1vT0V0MkRnRlhLa2VOR3NkVlE0MEduaWNQbVNNY3htRVdCaTJuRHRhNm82Q3htdjN4UklFeWJR?oc=5",
+          "published": "Thu, 24 Dec 2026 03:24:15 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         },
         {
-          "title": "#MarketToday |  YES Bank, Waaree Energies, BSE: Top stocks to trade \u2014 Check key levels, targets & stop loss http://ow.ly/Pvap106LM1Y - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMXQwcV9WNWNVOXhmeThnU19peG1GOTFmOEZIUHhrVjJSNHN2NGM0Z2t5MnZKLW1XQjUzZnpEdG9UQzM3TW9LRFVEN3IxVjQ2YVhtYXNUNVhzcjdLdG02SVVsSEI1N3ZOSi15RU9OczhadFdOOEpzUlV6SHB2MENtcm9qbUdMa2pTbjRMcGhULWs4dUdrZjZlNUZZQy1LaGlTekNVdW9OYmpHTGEwRlVza2ZteDJ0ODZDbVp5WXpwZUdPZ29CT0tPVDgzRUpEQTMzNERUdXM3QkRncTg?oc=5",
-          "published": "Mon, 21 Dec 2026 02:48:05 GMT",
+          "title": "Share Market LIVE : IREDA, Paytm, Inox Wind, Pine Labs, SAIL, HDFC Bank Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53eWx3aWpHSlpOQWl1eFVMVkJ6NnVwTTUwVVBRTUtkMWhGeXd1cTR1RDNFSEkyOWkzTGZYdGtlU0t0dGxOakxKLTBpVnZGV1FGeFpuQnBn?oc=5",
+          "published": "Thu, 24 Dec 2026 04:32:15 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Stocks to watch : BEL, Eicher Motors, Coforge, Paytm \u0914\u0930 TCS \u092a\u0930 \u092c\u0921\u093c\u0940 \u0916\u092c\u0930\u0947\u0902!\n\nBEL: Bags additional orders worth \u20b91,035 crore since 10 December, covering electronic warfare systems, communication equipment, EVMs, software, upgrades and spares.\n2. Eicher Motors: To invest up to \u20b943 crore in EV maker Bounce for up to a 4.8% stake, with a tie-up on manufacturing and supply chain.\n3. Keystone Realtors: Rustomjee brand operator signs MoU with Japan\u2019s Marubeni to explore residential, commercial real estate and REIT opportunities in India.\n4. Coforge: Partners with Vobis ARC to launch enterprise identity security solutions for AI agents.\n5. GE Shipping: To acquire two new MR tankers, one Suezmax and one second-hand MR tanker, and sell Jag Pushpa.\n6. RPEL: Promoter entities sell 14.83 lakh shares (3.23% stake) for about \u20b9255 crore in a block deal.\n7. Digital Payment Stocks: Finance Ministry defers MDR framework on select UPI transactions. Paytm, Pine Labs and MobiKwik in focus.\n8. Banks: RBI tigh - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQNUthYi1zUnJTUnRMVWpLYkpjUnhxZnlteFNpQUwyNjVFY0RnSGZJbVRMZ3FuUmFKb1dRYjFZWlBiYW5kdVNVc2N2RzJiNzZrc0IxVHZKVDR0Z2xnVEpmT3pwMGpORkliNzBsZjBsdEk1TWlxbEUyVFFvS3FxLXE1T0l0RFlNNTVaZWZWaGczZkkzWXR5cktWUnlUYnFueTNmeV91NGc5Uk55bjVOTkh0UW8wNW9RV1g1UWEzWUdYT3FZUE9ZX1h2dHB0dnp6QWlhNzJxNWg2bDczREJxbnV4U3h2dXVMb3BvZnV3RE9XSkZFZkFaNWllM1RoMzFQZVNxdktVWWdPSHQtRFBabkdJekotekNFcXZXbTRqTVF5VzNlLXRMcHpabkNXRnBCWUNEa2VBSVk3ME9FS0VPbmxkaG9fZU02Qm45SjRmMDVWOHFvcnNuWFRDWGNJOWlESG9FekRIa0JRc2Y?oc=5",
+          "published": "Wed, 23 Dec 2026 15:08:34 GMT",
           "subreddit": "facebook",
+          "sentiment": "bearish",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
+      "name": "Suzlon Energy",
+      "mentions": 3,
+      "investor_mentions": 0,
+      "commentary_mentions": 3,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "Suzlon Share 50% \u0917\u093f\u0930\u093e! Growth \u092c\u0926\u0932 \u0917\u092f\u093e? | Long Term Analysis - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10MkhZZEdzMnctRFg3d005SVVadUhES3RPS2Z4dGdjVEVxRVREZ0xSMFpPVW1YTUFrX2pPMlFjcjU1M3NFeE1jdVA4aGNCV2FtcW45SFlR?oc=5",
+          "published": "Thu, 24 Dec 2026 12:30:32 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Force Motors \u0914\u0930 Suzlon Energy Share Portfolio \u092e\u0947\u0902 \u0939\u0948\u0902? \u0905\u092c \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902 \u0928\u093f\u0935\u0947\u0936\u0915? |ETNS - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aTVhFdjJZcjljVk1ldjgyOFZmUlI1YTkzck5xYWVQaVVXQnFyNkpTMEVlZnBWQl93OHFFOHpnOFBlWDZObHNUTWdrU1VOSHU2czQ3VG1B?oc=5",
+          "published": "Tue, 22 Dec 2026 10:02:35 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Reliance Industries, HDFC Bank, Tata Steel, Suzlon Energy, NSE, Hero Motors Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VUGk4RDBPZ2tpdWp5bnJlNjdPQWNBeDJobGZ0aDNiS2xBeUFrLUFyZEktd2I5Y2p2MWxaSDVGWklWV1B0NF91amJwaVBTeDBSeHZMMmZB?oc=5",
+          "published": "Fri, 25 Dec 2026 15:00:08 GMT",
+          "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         }
@@ -420,29 +442,29 @@
       "sufficient": false
     },
     {
-      "name": "Paytm",
+      "name": "Waaree Energies",
       "mentions": 2,
-      "investor_mentions": 0,
-      "commentary_mentions": 2,
+      "investor_mentions": 1,
+      "commentary_mentions": 1,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
       "bearish": 0,
-      "neutral": 0,
+      "neutral": 1,
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "STOCK OF THE DAY : Paytm \u092e\u0947\u0902 \u0917\u093f\u0930\u093e\u0935\u091f \u0915\u093e \u0916\u0924\u0930\u093e, PVR \u092e\u0947\u0902 Blockbuster \u0924\u0947\u091c\u0940 \u0915\u0940 \u0909\u092e\u094d\u092e\u0940\u0926! - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzUlRzZXZoN3k5a1YtWC1wYlUtZVNPSy1vT0V0MkRnRlhLa2VOR3NkVlE0MEduaWNQbVNNY3htRVdCaTJuRHRhNm82Q3htdjN4UklFeWJR?oc=5",
-          "published": "Thu, 24 Dec 2026 03:24:15 GMT",
-          "subreddit": "youtube",
+          "title": "Whats going on with Waaree Energies? I never expected this to go down to \u20b91900 levels - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOTNFRzJySFFwQjl4SjRTU2hGZExyVy10WlpXWU5qQ0c1VWxnNlRwalQ1MXZVeUlQQXl6SmY2TC1yU3JyRkV4aF9QTUZzc1NRMUptYUEwVzBPRnZhZFliYXBlTWlVVEIwb3F1TFdmNEFTeFAyT2hRN2hvTVRvcnliMFpXNlE1Y0VXaVRzNnlCb1FFRXBGUXh0b3RpUWxzajNlOU5DcVR3?oc=5",
+          "published": "Tue, 22 Dec 2026 07:28:17 GMT",
+          "subreddit": "indexed_reddit",
           "sentiment": "neutral",
-          "evidence_type": "market_commentary"
+          "evidence_type": "investor_discussion"
         },
         {
-          "title": "Share Market LIVE : IREDA, Paytm, Inox Wind, Pine Labs, SAIL, HDFC Bank Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53eWx3aWpHSlpOQWl1eFVMVkJ6NnVwTTUwVVBRTUtkMWhGeXd1cTR1RDNFSEkyOWkzTGZYdGtlU0t0dGxOakxKLTBpVnZGV1FGeFpuQnBn?oc=5",
-          "published": "Thu, 24 Dec 2026 04:32:15 GMT",
+          "title": "STOCK OF THE DAY : HAL \u092c\u0928\u0947\u0917\u093e 'Hero Of The Day'? Waaree Energies, \u0938\u092e\u0947\u0924 5 Stocks \u092a\u0930 \u0928\u091c\u0930 - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMbGV0bEpyWTQ5cUpIUU8xWkVKQ2hWRnM1cGphb2VsWTh3aHNmaW9oOV9WcXh6aUZhcUVfRmdZNi1WcmhHZjRFUmpSbWdHNE1Wc0YxNl9R?oc=5",
+          "published": "Mon, 21 Dec 2026 03:13:35 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -474,68 +496,6 @@
           "title": "Stock Market Live | Vodafone Idea, Tata Steel, Tata Motors, Ashok Leyland Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCTzlRbXdWTXREVzY1Y0RINXVkcGd4VG5SN2NqWWFBa3kwVjdSdVVHVzFLelJXcmdnOXBmV3V6NFpsLUtrMGZBQXZ2dEtMMEV0N2ttQXdn?oc=5",
           "published": "Wed, 23 Dec 2026 22:09:22 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "Yes Bank",
-      "mentions": 2,
-      "investor_mentions": 0,
-      "commentary_mentions": 2,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "Stock Insights: Sun Pharma \u092e\u0947\u0902 Buy On Dips \u0915\u093e \u092e\u094c\u0915\u093e? Yes Bank \u0914\u0930 Biocon \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902 \u0928\u093f\u0935\u0947\u0936\u0915? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KcE9mOXVIal9OdnR1T3dORDkwX2VpeFZicDJJbS1uUnFVcENxNEQ0WHVNYURXTUtoeF9QcU9iQkhPZjJkdHZJMWlxLVloRkd0SXk0S1VR?oc=5",
-          "published": "Mon, 21 Dec 2026 03:40:33 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "#MarketToday |  YES Bank, Waaree Energies, BSE: Top stocks to trade \u2014 Check key levels, targets & stop loss http://ow.ly/Pvap106LM1Y - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMXQwcV9WNWNVOXhmeThnU19peG1GOTFmOEZIUHhrVjJSNHN2NGM0Z2t5MnZKLW1XQjUzZnpEdG9UQzM3TW9LRFVEN3IxVjQ2YVhtYXNUNVhzcjdLdG02SVVsSEI1N3ZOSi15RU9OczhadFdOOEpzUlV6SHB2MENtcm9qbUdMa2pTbjRMcGhULWs4dUdrZjZlNUZZQy1LaGlTekNVdW9OYmpHTGEwRlVza2ZteDJ0ODZDbVp5WXpwZUdPZ29CT0tPVDgzRUpEQTMzNERUdXM3QkRncTg?oc=5",
-          "published": "Mon, 21 Dec 2026 02:48:05 GMT",
-          "subreddit": "facebook",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "Suzlon Energy",
-      "mentions": 2,
-      "investor_mentions": 0,
-      "commentary_mentions": 2,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "Force Motors \u0914\u0930 Suzlon Energy Share Portfolio \u092e\u0947\u0902 \u0939\u0948\u0902? \u0905\u092c \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902 \u0928\u093f\u0935\u0947\u0936\u0915? |ETNS - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aTVhFdjJZcjljVk1ldjgyOFZmUlI1YTkzck5xYWVQaVVXQnFyNkpTMEVlZnBWQl93OHFFOHpnOFBlWDZObHNUTWdrU1VOSHU2czQ3VG1B?oc=5",
-          "published": "Tue, 22 Dec 2026 10:02:35 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Reliance Industries, HDFC Bank, Tata Steel, Suzlon Energy, NSE, Hero Motors Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VUGk4RDBPZ2tpdWp5bnJlNjdPQWNBeDJobGZ0aDNiS2xBeUFrLUFyZEktd2I5Y2p2MWxaSDVGWklWV1B0NF91amJwaVBTeDBSeHZMMmZB?oc=5",
-          "published": "Fri, 25 Dec 2026 15:00:08 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -629,6 +589,29 @@
       "sufficient": false
     },
     {
+      "name": "Yes Bank",
+      "mentions": 1,
+      "investor_mentions": 0,
+      "commentary_mentions": 1,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "Stock Insights: Sun Pharma \u092e\u0947\u0902 Buy On Dips \u0915\u093e \u092e\u094c\u0915\u093e? Yes Bank \u0914\u0930 Biocon \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902 \u0928\u093f\u0935\u0947\u0936\u0915? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KcE9mOXVIal9OdnR1T3dORDkwX2VpeFZicDJJbS1uUnFVcENxNEQ0WHVNYURXTUtoeF9QcU9iQkhPZjJkdHZJMWlxLVloRkd0SXk0S1VR?oc=5",
+          "published": "Mon, 21 Dec 2026 03:40:33 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
       "name": "IRFC",
       "mentions": 1,
       "investor_mentions": 0,
@@ -645,29 +628,6 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GcmNUSGVRSUx6dUNlRGpLYkZFd2RkQktXa3BmTHVDY3BXQ3R0UnJsRURwNFlKeThMUU9VUzhFLVZNeHpfVkxWSER6X2o1QkJObU9JOG9R?oc=5",
           "published": "Wed, 23 Dec 2026 07:51:09 GMT",
           "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "Adani Ports",
-      "mentions": 1,
-      "investor_mentions": 0,
-      "commentary_mentions": 1,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "#OpeningBell: Sensex off to choppy start, Nifty above 25,550; Adani Ports, HCL Tech rise 1% each\n\nhttps://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hcl-tech-adani-enterprises-share-price-22-december-2026/liveblog/136936331.cms - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcGYxRFUzeDFzaUk4NGpPaWRURWlWZmNnRk9VS3pLN0MzQXB3UUNrc0NrdDllOHFNeXdpY3h6Uzlmck9OTXlWSXhCYmV0RzJqT21iWWFTTW9DMHJGdk5lSWJxSi1MdXhIaEZGd2c4MFpENGV0cEE1cHpNSVEtVUl4U213LVNXLS1zMXV5S2dsb2JoMVJ3ZlhKLW9adF9jSks3M2pNNGpVOUpYSVlKV2pGYUh4WWVlSEhiT2VjYWdWTkRyY3Q0V3pwcFgtcTFDN05obWxuNGVB?oc=5",
-          "published": "Tue, 22 Dec 2026 03:49:20 GMT",
-          "subreddit": "facebook",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         }
@@ -992,6 +952,20 @@
     },
     {
       "name": "Adani Green",
+      "mentions": 0,
+      "investor_mentions": 0,
+      "commentary_mentions": 0,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [],
+      "sufficient": false
+    },
+    {
+      "name": "Adani Ports",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
