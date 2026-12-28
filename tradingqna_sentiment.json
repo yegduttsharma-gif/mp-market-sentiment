@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-27T21:22:34.399920+00:00",
+  "collected_at": "2026-12-28T01:23:18.844085+00:00",
   "platform": "TradingQnA",
   "method": "public_forum_expanded_stock_search_unique_author_v3",
   "source_health": {
@@ -25,16 +25,16 @@
         "topics": 33
       },
       "reliance": {
-        "status": "ok",
-        "topics": 50
+        "status": "unavailable",
+        "error": "HTTPError"
       },
       "hdfc bank": {
         "status": "ok",
         "topics": 50
       },
       "icici bank": {
-        "status": "unavailable",
-        "error": "HTTPError"
+        "status": "ok",
+        "topics": 50
       },
       "tcs": {
         "status": "ok",
@@ -58,7 +58,7 @@
     "NIFTY 50": {
       "bullish": 1,
       "bearish": 0,
-      "neutral": 58,
+      "neutral": 57,
       "directional": 1,
       "independent_authors": 1,
       "conflicting_authors_excluded": 0,
@@ -102,6 +102,6 @@
       "evidence": []
     }
   },
-  "posts_checked": 280,
+  "posts_checked": 260,
   "status": "collected"
 }
