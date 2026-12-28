@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-28T08:22:26.287058+00:00",
+  "collected_at": "2026-12-28T19:15:17.112720+00:00",
   "platform": "TradingQnA",
   "method": "public_forum_expanded_stock_search_unique_author_v3",
   "source_health": {
@@ -25,8 +25,8 @@
         "topics": 33
       },
       "reliance": {
-        "status": "ok",
-        "topics": 50
+        "status": "unavailable",
+        "error": "HTTPError"
       },
       "hdfc bank": {
         "status": "ok",
@@ -58,7 +58,7 @@
     "NIFTY 50": {
       "bullish": 1,
       "bearish": 0,
-      "neutral": 54,
+      "neutral": 52,
       "directional": 1,
       "independent_authors": 1,
       "conflicting_authors_excluded": 0,
@@ -102,6 +102,6 @@
       "evidence": []
     }
   },
-  "posts_checked": 256,
+  "posts_checked": 239,
   "status": "collected"
 }
