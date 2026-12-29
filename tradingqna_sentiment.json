@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-29T09:47:05.441813+00:00",
+  "collected_at": "2026-12-29T17:34:53.962430+00:00",
   "platform": "TradingQnA",
   "method": "public_forum_expanded_stock_search_unique_author_v3",
   "source_health": {
@@ -56,13 +56,17 @@
   },
   "assets": {
     "NIFTY 50": {
-      "bullish": 1,
+      "bullish": 2,
       "bearish": 0,
-      "neutral": 50,
-      "directional": 1,
-      "independent_authors": 1,
+      "neutral": 52,
+      "directional": 2,
+      "independent_authors": 2,
       "conflicting_authors_excluded": 0,
       "evidence": [
+        {
+          "url": "https://www.tradingqna.com/t/200477/3",
+          "sentiment": "bullish"
+        },
         {
           "url": "https://www.tradingqna.com/t/200335/1",
           "sentiment": "bullish"
@@ -72,7 +76,7 @@
     "BANK NIFTY": {
       "bullish": 0,
       "bearish": 0,
-      "neutral": 9,
+      "neutral": 10,
       "directional": 0,
       "independent_authors": 0,
       "conflicting_authors_excluded": 0,
@@ -102,6 +106,6 @@
       "evidence": []
     }
   },
-  "posts_checked": 229,
+  "posts_checked": 236,
   "status": "collected"
 }
