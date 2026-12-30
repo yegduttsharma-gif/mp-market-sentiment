@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-30T10:32:30.365528+00:00",
+  "collected_at": "2026-12-30T17:55:11.352443+00:00",
   "method": "explicit_forward_looking_retail_opinion_v16_dedup",
   "sources": [
     "https://www.reddit.com/r/IndianStockMarket/new/.rss?limit=100",
@@ -20,41 +20,41 @@
     "HTTPError: HTTP Error 429: Too Many Requests"
   ],
   "coverage": "Expanded direct Reddit and Discourse RSS plus search-indexed titles, with a seven-day freshness filter. Indexed platform labels are inferred from publisher titles, not verified platform API access. Coverage varies sharply and is not a representative poll.",
-  "posts_collected": 483,
+  "posts_collected": 475,
   "source_counts": {
-    "tradingqna": 31,
-    "valuepickr": 2,
-    "indexed_reddit": 66,
-    "instagram": 100,
-    "facebook": 87,
-    "youtube": 197,
-    "total_unique": 483
+    "tradingqna": 28,
+    "valuepickr": 1,
+    "indexed_reddit": 65,
+    "facebook": 96,
+    "youtube": 198,
+    "instagram": 87,
+    "total_unique": 475
   },
   "direct_feed_health": {
     "tradingqna": {
       "status": "ok",
-      "recent_items": 27
+      "recent_items": 24
     },
     "valuepickr": {
       "status": "ok",
-      "recent_items": 2
+      "recent_items": 1
     },
     "valuepickr_top": {
       "status": "ok",
-      "recent_items": 1
+      "recent_items": 0
     },
     "tradingqna_active": {
       "status": "ok",
-      "recent_items": 27
+      "recent_items": 24
     }
   },
   "status": "available",
   "stocks": [
     {
       "name": "Tata Motors",
-      "mentions": 9,
+      "mentions": 11,
       "investor_mentions": 1,
-      "commentary_mentions": 8,
+      "commentary_mentions": 10,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
@@ -95,6 +95,14 @@
           "evidence_type": "market_commentary"
         },
         {
+          "title": "Tata Motors CV Share Price: TMCV \u0915\u0947 \u0936\u0947\u092f\u0930 \u092e\u0947\u0902 \u0906\u091c \u091c\u094b\u0930\u0926\u093e\u0930 \u0917\u093f\u0930\u093e\u0935\u091f, \u0928\u093f\u0935\u0947\u0936\u0915 \u0915\u093e \u0938\u093e\u0935\u093e\u0932 \u0906\u0917\u0947 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? | ETNS - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RNzlKZ0hNZFFua2tHa2JNNXphbDNRTndaenJndmYwSE9UbWl2dktVLU9zb2g3d281LU04Z2czMVBFalNNLVh1RVpJaGI0ZDJCeWlsTy1B?oc=5",
+          "published": "Wed, 30 Dec 2026 12:45:23 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
           "title": "Tata Motors CV Share Price | Tata Motors CV Share \u092e\u0947\u0902 Hold \u0915\u0930\u0947\u0902 \u092f\u093e Sell? \u091c\u093e\u0928\u093f\u090f Expert \u0915\u0940 \u0930\u093e\u092f! - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rSEdWYUpLVDlYeHFsNlNxNGxaVk5lZzhXZEY2T2dOcXhGbmZoQ2o3SmlSMHBndkJSVEJWY2FWcnpLU2tnQjBLWUVwbTFINmxMWVAtSnZR?oc=5",
           "published": "Wed, 30 Dec 2026 07:45:09 GMT",
@@ -103,17 +111,17 @@
           "evidence_type": "market_commentary"
         },
         {
-          "title": "Tata Motors: 42% Revenue Growth, Yet Stock Is Going Nowhere! What's Wrong? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yOGZFbTRZVV9TQWwxejEyeFJPY1lNdzBjMnNvTGJHMXVsUmpzQWFESzlDd204WDZ5c0l1cFlZSHdqMGZHM2VFbFNWNllUY1c5eUEwdGJB?oc=5",
-          "published": "Tue, 29 Dec 2026 14:13:20 GMT",
+          "title": "Tata Motors Stock Down 25% Despite Sales Growth | What's Going Wrong? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16Q2dwX1VPNk0ycFVNN1d2cUl6TXA1Vy0tT0JsOUtBaXZUajR3TkxtYUNsek9BMDhRUHgzRFRNUk4zVERZSkRLcDZmTDA2eDdJbDRZVUJn?oc=5",
+          "published": "Wed, 30 Dec 2026 11:56:16 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         },
         {
-          "title": "OLA, Tata Motors, GE Shipping, HCC, Shriram Finance, RVNL | IPOs | Pre Market Updates - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kTHByZ2otVGQ4SHNPQU85blhBc2VXdzY3b0hWUEtJbWhfRHNvQ1A4aFNOczJmSGs3MjI3WlZuQ1lzY3B2UERtSjRtUHpPbk9OM29PSDFR?oc=5",
-          "published": "Tue, 29 Dec 2026 02:15:13 GMT",
+          "title": "Tata Motors: 42% Revenue Growth, Yet Stock Is Going Nowhere! What's Wrong? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yOGZFbTRZVV9TQWwxejEyeFJPY1lNdzBjMnNvTGJHMXVsUmpzQWFESzlDd204WDZ5c0l1cFlZSHdqMGZHM2VFbFNWNllUY1c5eUEwdGJB?oc=5",
+          "published": "Tue, 29 Dec 2026 14:13:20 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -133,15 +141,23 @@
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
+        },
+        {
+          "title": "OLA, Tata Motors, GE Shipping, HCC, Shriram Finance, RVNL | IPOs | Pre Market Updates - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kTHByZ2otVGQ4SHNPQU85blhBc2VXdzY3b0hWUEtJbWhfRHNvQ1A4aFNOczJmSGs3MjI3WlZuQ1lzY3B2UERtSjRtUHpPbk9OM29PSDFR?oc=5",
+          "published": "Tue, 29 Dec 2026 02:15:13 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
         }
       ],
       "sufficient": false
     },
     {
       "name": "HDFC Bank",
-      "mentions": 7,
+      "mentions": 8,
       "investor_mentions": 0,
-      "commentary_mentions": 7,
+      "commentary_mentions": 8,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
@@ -149,6 +165,14 @@
       "neutral": 0,
       "bullish_pct": null,
       "evidence": [
+        {
+          "title": "\u092a\u094d\u0930\u093e\u0907\u0935\u0947\u091f \u092c\u0948\u0902\u0915 \u0915\u0939\u093e\u0902 \u0939\u0948 \u092e\u094c\u0915\u093e?\n\n#reels #reel #reelsviral #banksector #financegyani \n\nprivate bank stocks, best banking stocks in india, bank nifty latest news, banking stocks latest news, hdfc bank share latest news, icici bank share latest news, axis bank share, kotak mahindra bank share, idfc first bank share, indusind bank share, federal bank share, best bank stocks for 2027, banking sector outlook 2027, bank nifty analysis, share market latest news, vidushi rautela, finance gyani - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxQcFozNmRvR3RVMThWbDJlUU9CS1paSWluNHZCWndEdWtFLTVVSzVrRGlvSWp1NmhITTlKdUpuVnJYUzdiRWxMMVFfWHhndThhdkY3dmJ5RGNsQkpfRlFIUksxRkdUSl90ajlOalVrdXJ4YnRqZWlncko3eTFnM3Y4RUhZVl9pNFBidTF0Vk4tcnJpOWtQUkZUV1BZdnBRckRuZkxvTXp5SnQwX1A5RkNYclVMZEpLOXRuS3RrOWZ0Y0V4OG9QV0wwcnJ4WFBkTFAwWkJwaWdHT3RCbzFFRERSSjRqMjFaNnVfbFpUNWdxZ2ZsT2tzVl9KT0Z0clZ4YTM2UWJraFVqZ2RqeVFNeTFsWjBEYWJ1d2h6T1VIX0hfV09KR3NfWkhHUVpIQjZfUlFsdWxQcEpFbUFXbkJDeVFsNnhTekw2YTVIejFaUTFHWkRBWWhhV3VKcXM3QTJOaWdTMlYyS2VKc2dvRUhFSnNNbXRjc3BXeXN1Q0VUX0NyeVNCdUEwVzdCNVRSRlBUUjFDb19hSUM1czJLSV9WNlVuRm8tanh1Y3FKcUd3R1FnbHRyZU1oWjNkT2tCVXl0U0xNTFdPM0tJX0JrVXM?oc=5",
+          "published": "Mon, 28 Dec 2026 11:00:25 GMT",
+          "subreddit": "facebook",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
         {
           "title": "HDFC Bank Faces U.S. Lawsuit: Will The Stock Recover And Can It Still Hit The \u20b91,100 Target #HDFCBank #HDFCBankShares #HDFCBankNews #HDFCBankLawsuit #Achmea #StockMarket #ShareMarket #BankingStocks #BankingSector #NiftyBank #Ban - Instagram",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ENl9Od0xDXzdKbmJwcDhUczNXYWhjVGVRTzh2S2xXNGlmX2dWcHpjb19xOF9SODdDYXR1VTFYMHFtVDdKT2dFMTk0QXpUWGNtN1o3X21B?oc=5",
@@ -166,6 +190,14 @@
           "evidence_type": "market_commentary"
         },
         {
+          "title": "\u25c6 The Sensex declined 635.56 points (0.77%) to close at 81,546.42, while the Nifty 50 dropped 196.20 points (0.78%) to settle at 25,078.65. \u25c6 Banking and financial stocks, including HDFC Bank, ICICI Bank, NTPC and Shriram Finance, dragged the market d - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oUkluLUkyWkU2QlNvVHVnd0FpUEFURnhyVHg1TnYwVHRiemRRSmtVNXJ0NkxydjJ6Vl9IdF9XYklqcl9TMWpvYU5qbmFBVHJFRWc?oc=5",
+          "published": "Wed, 30 Dec 2026 16:07:13 GMT",
+          "subreddit": "instagram",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
           "title": "The Nifty 50 may have struggled in 2026, but not all stocks moved in the same direction! \ud83d\udcc9 From Infosys and Tata Motors to HDFC Bank, several heavyweight stocks faced significant declines, while others delivered strong gains. Swipe through to see the bigge - Instagram",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1TnZpTzV6S2VqS2g3UFB1ZjdIZnQ4YUpubDJFY0J0Tmo5bVNiXzBnQmVyNDlGTkE1ZXdVMlM0emJQcWlRWXMybU5pZlZUcUEyckE?oc=5",
           "published": "Sat, 26 Dec 2026 13:43:33 GMT",
@@ -178,14 +210,6 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zVWkyRE1SNWxFX2Jzdk9CV3pNRnZBc2N6dF84X0pYaFcxRnVFOFRqSzZXVDJqRG4tblc5RlBYR2N4dVdUaXdBbEwwS3Rta0gwTFhYY0J3?oc=5",
           "published": "Tue, 29 Dec 2026 12:28:43 GMT",
           "subreddit": "instagram",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "\u092a\u094d\u0930\u093e\u0907\u0935\u0947\u091f \u092c\u0948\u0902\u0915 \u0915\u0939\u093e\u0902 \u0939\u0948 \u092e\u094c\u0915\u093e?\n\n#reels #reel #reelsviral #banksector #financegyani \n\nprivate bank stocks, best banking stocks in india, bank nifty latest news, banking stocks latest news, hdfc bank share latest news, icici bank share latest news, axis bank share, kotak mahindra bank share, idfc first bank share, indusind bank share, federal bank share, best bank stocks for 2027, banking sector outlook 2027, bank nifty analysis, share market latest news, vidushi rautela, finance gyani - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxQcFozNmRvR3RVMThWbDJlUU9CS1paSWluNHZCWndEdWtFLTVVSzVrRGlvSWp1NmhITTlKdUpuVnJYUzdiRWxMMVFfWHhndThhdkY3dmJ5RGNsQkpfRlFIUksxRkdUSl90ajlOalVrdXJ4YnRqZWlncko3eTFnM3Y4RUhZVl9pNFBidTF0Vk4tcnJpOWtQUkZUV1BZdnBRckRuZkxvTXp5SnQwX1A5RkNYclVMZEpLOXRuS3RrOWZ0Y0V4OG9QV0wwcnJ4WFBkTFAwWkJwaWdHT3RCbzFFRERSSjRqMjFaNnVfbFpUNWdxZ2ZsT2tzVl9KT0Z0clZ4YTM2UWJraFVqZ2RqeVFNeTFsWjBEYWJ1d2h6T1VIX0hfV09KR3NfWkhHUVpIQjZfUlFsdWxQcEpFbUFXbkJDeVFsNnhTekw2YTVIejFaUTFHWkRBWWhhV3VKcXM3QTJOaWdTMlYyS2VKc2dvRUhFSnNNbXRjc3BXeXN1Q0VUX0NyeVNCdUEwVzdCNVRSRlBUUjFDb19hSUM1czJLSV9WNlVuRm8tanh1Y3FKcUd3R1FnbHRyZU1oWjNkT2tCVXl0U0xNTFdPM0tJX0JrVXM?oc=5",
-          "published": "Mon, 28 Dec 2026 11:00:25 GMT",
-          "subreddit": "facebook",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         },
@@ -245,17 +269,17 @@
           "evidence_type": "market_commentary"
         },
         {
-          "title": "OLA, Tata Motors, GE Shipping, HCC, Shriram Finance, RVNL | IPOs | Pre Market Updates - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kTHByZ2otVGQ4SHNPQU85blhBc2VXdzY3b0hWUEtJbWhfRHNvQ1A4aFNOczJmSGs3MjI3WlZuQ1lzY3B2UERtSjRtUHpPbk9OM29PSDFR?oc=5",
-          "published": "Tue, 29 Dec 2026 02:15:13 GMT",
+          "title": "Stock Market Live | Tata Steel, ITC, Tata Motors, RVNL, YES Bank Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? | Stock Market - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGcHBCQWwyaHJVbS1OWGVydTlpWGNGUGpCWXM5ZmRoRnlfXzZnVDREbmxtZHZwLXc2VVFKa2U5a2hQNnRUNzZsdFJjSXoxMGVtdUctbEN3?oc=5",
+          "published": "Tue, 29 Dec 2026 09:02:53 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         },
         {
-          "title": "Stock Market Live | Tata Steel, ITC, Tata Motors, RVNL, YES Bank Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? | Stock Market - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGcHBCQWwyaHJVbS1OWGVydTlpWGNGUGpCWXM5ZmRoRnlfXzZnVDREbmxtZHZwLXc2VVFKa2U5a2hQNnRUNzZsdFJjSXoxMGVtdUctbEN3?oc=5",
-          "published": "Tue, 29 Dec 2026 09:02:53 GMT",
+          "title": "OLA, Tata Motors, GE Shipping, HCC, Shriram Finance, RVNL | IPOs | Pre Market Updates - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kTHByZ2otVGQ4SHNPQU85blhBc2VXdzY3b0hWUEtJbWhfRHNvQ1A4aFNOczJmSGs3MjI3WlZuQ1lzY3B2UERtSjRtUHpPbk9OM29PSDFR?oc=5",
+          "published": "Tue, 29 Dec 2026 02:15:13 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -358,10 +382,10 @@
       "sufficient": false
     },
     {
-      "name": "Infosys",
-      "mentions": 2,
+      "name": "ICICI Bank",
+      "mentions": 3,
       "investor_mentions": 0,
-      "commentary_mentions": 2,
+      "commentary_mentions": 3,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
@@ -370,49 +394,26 @@
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "The Nifty 50 may have struggled in 2026, but not all stocks moved in the same direction! \ud83d\udcc9 From Infosys and Tata Motors to HDFC Bank, several heavyweight stocks faced significant declines, while others delivered strong gains. Swipe through to see the bigge - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1TnZpTzV6S2VqS2g3UFB1ZjdIZnQ4YUpubDJFY0J0Tmo5bVNiXzBnQmVyNDlGTkE1ZXdVMlM0emJQcWlRWXMybU5pZlZUcUEyckE?oc=5",
-          "published": "Sat, 26 Dec 2026 13:43:33 GMT",
-          "subreddit": "instagram",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "#OpeningBell: Sensex gains over 450 pts, Nifty above 25,300; IndiGo, Infosys rise up to 2%\n\nhttps://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-indigo-rbl-bank-share-price-30-december-2026/liveblog/137155562.cms - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOThRTEVnbWRsM1FSdEVBck5YVWVEMDdCZVZmUkZqeC1WOEdwem5sU1RqN1V3cS1HUTlvMGNVUU1FQktOd09ZWXk4cV9zTEN1WnhjMXZDMGxfd3J2aDBRMXpUMm1Bcm9lOUd3al9DM0N0UXNUenJTeE1kbkstdmR3T1FfM2N3WU9WTWtQV2g4UW45SHg0OGNCRFdkOC1jdnNLZXVYVGdBNktoSE5VYkRGRS1wNVBNYl9kVF9iSGp1Vy10ck9PRS1xSGJpTG9saENQMEJFcHpB?oc=5",
-          "published": "Wed, 30 Dec 2026 03:50:18 GMT",
+          "title": "#ClosingBell; Sensex ends volatile trade 311 pts lower; Nifty below 25,150; HDFC, ICICI Bank top drags\n\nhttps://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-indigo-rbl-bank-share-price-30-december-2026/liveblog/137155562.cms - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMW54Rl84NGgzSWg4d2o2dWtrYWdXVlFLekROTHkxcDlDTk9ta19XVzZaNERvMU01SzJBRU96a1djcy1XbF9Pa1pEMzA1amM2dG4xX0ZqZUJaM0UxMFpuTXM4b19KQXlYSkVXMFR4djR2R29KWnJ0UEF5blJVdjdrdFlwdlpCZ2R0R2hGeFptbVJiT1NIZE9UUHR0Ulc0U2UwSzNtS3UtS1Y4eFhudzI3T1ByNzBTUXJ3MnlQNU9IcGVKQW5xYlppSHN0bWtYWV9Gbld1UTJn?oc=5",
+          "published": "Wed, 30 Dec 2026 10:55:02 GMT",
           "subreddit": "facebook",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "Paytm",
-      "mentions": 2,
-      "investor_mentions": 0,
-      "commentary_mentions": 2,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
+        },
         {
-          "title": "STOCK OF THE DAY : Paytm \u092e\u0947\u0902 \u0917\u093f\u0930\u093e\u0935\u091f \u0915\u093e \u0916\u0924\u0930\u093e, PVR \u092e\u0947\u0902 Blockbuster \u0924\u0947\u091c\u0940 \u0915\u0940 \u0909\u092e\u094d\u092e\u0940\u0926! - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzUlRzZXZoN3k5a1YtWC1wYlUtZVNPSy1vT0V0MkRnRlhLa2VOR3NkVlE0MEduaWNQbVNNY3htRVdCaTJuRHRhNm82Q3htdjN4UklFeWJR?oc=5",
-          "published": "Thu, 24 Dec 2026 03:24:15 GMT",
-          "subreddit": "youtube",
+          "title": "\u092a\u094d\u0930\u093e\u0907\u0935\u0947\u091f \u092c\u0948\u0902\u0915 \u0915\u0939\u093e\u0902 \u0939\u0948 \u092e\u094c\u0915\u093e?\n\n#reels #reel #reelsviral #banksector #financegyani \n\nprivate bank stocks, best banking stocks in india, bank nifty latest news, banking stocks latest news, hdfc bank share latest news, icici bank share latest news, axis bank share, kotak mahindra bank share, idfc first bank share, indusind bank share, federal bank share, best bank stocks for 2027, banking sector outlook 2027, bank nifty analysis, share market latest news, vidushi rautela, finance gyani - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxQcFozNmRvR3RVMThWbDJlUU9CS1paSWluNHZCWndEdWtFLTVVSzVrRGlvSWp1NmhITTlKdUpuVnJYUzdiRWxMMVFfWHhndThhdkY3dmJ5RGNsQkpfRlFIUksxRkdUSl90ajlOalVrdXJ4YnRqZWlncko3eTFnM3Y4RUhZVl9pNFBidTF0Vk4tcnJpOWtQUkZUV1BZdnBRckRuZkxvTXp5SnQwX1A5RkNYclVMZEpLOXRuS3RrOWZ0Y0V4OG9QV0wwcnJ4WFBkTFAwWkJwaWdHT3RCbzFFRERSSjRqMjFaNnVfbFpUNWdxZ2ZsT2tzVl9KT0Z0clZ4YTM2UWJraFVqZ2RqeVFNeTFsWjBEYWJ1d2h6T1VIX0hfV09KR3NfWkhHUVpIQjZfUlFsdWxQcEpFbUFXbkJDeVFsNnhTekw2YTVIejFaUTFHWkRBWWhhV3VKcXM3QTJOaWdTMlYyS2VKc2dvRUhFSnNNbXRjc3BXeXN1Q0VUX0NyeVNCdUEwVzdCNVRSRlBUUjFDb19hSUM1czJLSV9WNlVuRm8tanh1Y3FKcUd3R1FnbHRyZU1oWjNkT2tCVXl0U0xNTFdPM0tJX0JrVXM?oc=5",
+          "published": "Mon, 28 Dec 2026 11:00:25 GMT",
+          "subreddit": "facebook",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         },
         {
-          "title": "Paytm Share \u092e\u0947\u0902 \u091c\u092c\u0930\u0926\u0938\u094d\u0924 \u090f\u0915\u094d\u0936\u0928! \u0915\u093f\u0938 \u0905\u091a\u094d\u091b\u0940 \u0916\u092c\u0930 \u0938\u0947 \u0906\u0908 \u0924\u0947\u091c\u0940? | Stock Market - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZNzVSc05fRDZBTEV5U1drMGFpbThnQ2puX3gteHUzTWMtNVdWaGRUalBhQ2JpSGNMOThZMnNfMV9GNGtVZWRtc00yVHZSMXRsSDc3WFVR?oc=5",
-          "published": "Wed, 30 Dec 2026 10:10:27 GMT",
-          "subreddit": "youtube",
+          "title": "\u25c6 The Sensex declined 635.56 points (0.77%) to close at 81,546.42, while the Nifty 50 dropped 196.20 points (0.78%) to settle at 25,078.65. \u25c6 Banking and financial stocks, including HDFC Bank, ICICI Bank, NTPC and Shriram Finance, dragged the market d - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oUkluLUkyWkU2QlNvVHVnd0FpUEFURnhyVHg1TnYwVHRiemRRSmtVNXJ0NkxydjJ6Vl9IdF9XYklqcl9TMWpvYU5qbmFBVHJFRWc?oc=5",
+          "published": "Wed, 30 Dec 2026 16:07:13 GMT",
+          "subreddit": "instagram",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         }
@@ -421,10 +422,10 @@
     },
     {
       "name": "Yes Bank",
-      "mentions": 2,
+      "mentions": 3,
       "investor_mentions": 0,
-      "commentary_mentions": 2,
-      "commentary_bullish": 0,
+      "commentary_mentions": 3,
+      "commentary_bullish": 1,
       "commentary_bearish": 0,
       "bullish": 0,
       "bearish": 0,
@@ -440,6 +441,14 @@
           "evidence_type": "market_commentary"
         },
         {
+          "title": "YES Bank Jumps 7%! But Don\u2019t Rush to Buy Yet! YES Bank is back in the spotlight amid reports of SMBC potentially increasing its stake to 51%. Improving profitability, potential ownership changes and the upcoming board meeting could shape the bank\u2019s next - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zRk1tUjNueUZPcHUxczBjMDRrTFZ1cmt3eHV1dlYybkFOYjBmOHhjUEk0bTVGM0EwZXhnTDdIaHF1VHVTaHBVcHFDRzRDY3BZb2hEa3pB?oc=5",
+          "published": "Mon, 28 Dec 2026 14:58:45 GMT",
+          "subreddit": "instagram",
+          "sentiment": "bullish",
+          "evidence_type": "market_commentary"
+        },
+        {
           "title": "Stock Market Live | Tata Steel, ITC, Tata Motors, RVNL, YES Bank Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? | Stock Market - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGcHBCQWwyaHJVbS1OWGVydTlpWGNGUGpCWXM5ZmRoRnlfXzZnVDREbmxtZHZwLXc2VVFKa2U5a2hQNnRUNzZsdFJjSXoxMGVtdUctbEN3?oc=5",
           "published": "Tue, 29 Dec 2026 09:02:53 GMT",
@@ -452,14 +461,14 @@
     },
     {
       "name": "Axis Bank",
-      "mentions": 2,
-      "investor_mentions": 1,
+      "mentions": 3,
+      "investor_mentions": 2,
       "commentary_mentions": 1,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
       "bearish": 0,
-      "neutral": 1,
+      "neutral": 2,
       "bullish_pct": null,
       "evidence": [
         {
@@ -471,10 +480,49 @@
           "evidence_type": "investor_discussion"
         },
         {
+          "title": "These fucking Axis Bank employees are pissing me off!!! \ud83e\udd2c I'm gonna close my account today!! Shove your credit card offer up your ass!! - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT0J1ZVc4cUtKSnVDVWVELTdrMnhQeXRUc2NtM2tSak05YkRUTzNad25IdXN3SHB6WFZLd3VaN1JvSkE1OHM5OERDaFg1aUoxSUNmNFc2bzh1TGlVRmNWa1MwMHpyTFN4WXZndlhWbFdfS0dpb0ZEd1J1Nzg1NXRRQTVnWFVZdllfMHQ2WVZWTWxVNnE4cEduWk5rT1FGdWxYdWpwdWdUbGcxNzhlb3c?oc=5",
+          "published": "Sat, 26 Dec 2026 12:18:25 GMT",
+          "subreddit": "indexed_reddit",
+          "sentiment": "neutral",
+          "evidence_type": "investor_discussion"
+        },
+        {
           "title": "\u092a\u094d\u0930\u093e\u0907\u0935\u0947\u091f \u092c\u0948\u0902\u0915 \u0915\u0939\u093e\u0902 \u0939\u0948 \u092e\u094c\u0915\u093e?\n\n#reels #reel #reelsviral #banksector #financegyani \n\nprivate bank stocks, best banking stocks in india, bank nifty latest news, banking stocks latest news, hdfc bank share latest news, icici bank share latest news, axis bank share, kotak mahindra bank share, idfc first bank share, indusind bank share, federal bank share, best bank stocks for 2027, banking sector outlook 2027, bank nifty analysis, share market latest news, vidushi rautela, finance gyani - Facebook",
           "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxQcFozNmRvR3RVMThWbDJlUU9CS1paSWluNHZCWndEdWtFLTVVSzVrRGlvSWp1NmhITTlKdUpuVnJYUzdiRWxMMVFfWHhndThhdkY3dmJ5RGNsQkpfRlFIUksxRkdUSl90ajlOalVrdXJ4YnRqZWlncko3eTFnM3Y4RUhZVl9pNFBidTF0Vk4tcnJpOWtQUkZUV1BZdnBRckRuZkxvTXp5SnQwX1A5RkNYclVMZEpLOXRuS3RrOWZ0Y0V4OG9QV0wwcnJ4WFBkTFAwWkJwaWdHT3RCbzFFRERSSjRqMjFaNnVfbFpUNWdxZ2ZsT2tzVl9KT0Z0clZ4YTM2UWJraFVqZ2RqeVFNeTFsWjBEYWJ1d2h6T1VIX0hfV09KR3NfWkhHUVpIQjZfUlFsdWxQcEpFbUFXbkJDeVFsNnhTekw2YTVIejFaUTFHWkRBWWhhV3VKcXM3QTJOaWdTMlYyS2VKc2dvRUhFSnNNbXRjc3BXeXN1Q0VUX0NyeVNCdUEwVzdCNVRSRlBUUjFDb19hSUM1czJLSV9WNlVuRm8tanh1Y3FKcUd3R1FnbHRyZU1oWjNkT2tCVXl0U0xNTFdPM0tJX0JrVXM?oc=5",
           "published": "Mon, 28 Dec 2026 11:00:25 GMT",
           "subreddit": "facebook",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
+      "name": "Infosys",
+      "mentions": 2,
+      "investor_mentions": 0,
+      "commentary_mentions": 2,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "#OpeningBell: Sensex gains over 450 pts, Nifty above 25,300; IndiGo, Infosys rise up to 2%\n\nhttps://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-indigo-rbl-bank-share-price-30-december-2026/liveblog/137155562.cms - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOThRTEVnbWRsM1FSdEVBck5YVWVEMDdCZVZmUkZqeC1WOEdwem5sU1RqN1V3cS1HUTlvMGNVUU1FQktOd09ZWXk4cV9zTEN1WnhjMXZDMGxfd3J2aDBRMXpUMm1Bcm9lOUd3al9DM0N0UXNUenJTeE1kbkstdmR3T1FfM2N3WU9WTWtQV2g4UW45SHg0OGNCRFdkOC1jdnNLZXVYVGdBNktoSE5VYkRGRS1wNVBNYl9kVF9iSGp1Vy10ck9PRS1xSGJpTG9saENQMEJFcHpB?oc=5",
+          "published": "Wed, 30 Dec 2026 03:50:18 GMT",
+          "subreddit": "facebook",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "The Nifty 50 may have struggled in 2026, but not all stocks moved in the same direction! \ud83d\udcc9 From Infosys and Tata Motors to HDFC Bank, several heavyweight stocks faced significant declines, while others delivered strong gains. Swipe through to see the bigge - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1TnZpTzV6S2VqS2g3UFB1ZjdIZnQ4YUpubDJFY0J0Tmo5bVNiXzBnQmVyNDlGTkE1ZXdVMlM0emJQcWlRWXMybU5pZlZUcUEyckE?oc=5",
+          "published": "Sat, 26 Dec 2026 13:43:33 GMT",
+          "subreddit": "instagram",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         }
@@ -544,29 +592,6 @@
       "sufficient": false
     },
     {
-      "name": "ICICI Bank",
-      "mentions": 1,
-      "investor_mentions": 0,
-      "commentary_mentions": 1,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "\u092a\u094d\u0930\u093e\u0907\u0935\u0947\u091f \u092c\u0948\u0902\u0915 \u0915\u0939\u093e\u0902 \u0939\u0948 \u092e\u094c\u0915\u093e?\n\n#reels #reel #reelsviral #banksector #financegyani \n\nprivate bank stocks, best banking stocks in india, bank nifty latest news, banking stocks latest news, hdfc bank share latest news, icici bank share latest news, axis bank share, kotak mahindra bank share, idfc first bank share, indusind bank share, federal bank share, best bank stocks for 2027, banking sector outlook 2027, bank nifty analysis, share market latest news, vidushi rautela, finance gyani - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxQcFozNmRvR3RVMThWbDJlUU9CS1paSWluNHZCWndEdWtFLTVVSzVrRGlvSWp1NmhITTlKdUpuVnJYUzdiRWxMMVFfWHhndThhdkY3dmJ5RGNsQkpfRlFIUksxRkdUSl90ajlOalVrdXJ4YnRqZWlncko3eTFnM3Y4RUhZVl9pNFBidTF0Vk4tcnJpOWtQUkZUV1BZdnBRckRuZkxvTXp5SnQwX1A5RkNYclVMZEpLOXRuS3RrOWZ0Y0V4OG9QV0wwcnJ4WFBkTFAwWkJwaWdHT3RCbzFFRERSSjRqMjFaNnVfbFpUNWdxZ2ZsT2tzVl9KT0Z0clZ4YTM2UWJraFVqZ2RqeVFNeTFsWjBEYWJ1d2h6T1VIX0hfV09KR3NfWkhHUVpIQjZfUlFsdWxQcEpFbUFXbkJDeVFsNnhTekw2YTVIejFaUTFHWkRBWWhhV3VKcXM3QTJOaWdTMlYyS2VKc2dvRUhFSnNNbXRjc3BXeXN1Q0VUX0NyeVNCdUEwVzdCNVRSRlBUUjFDb19hSUM1czJLSV9WNlVuRm8tanh1Y3FKcUd3R1FnbHRyZU1oWjNkT2tCVXl0U0xNTFdPM0tJX0JrVXM?oc=5",
-          "published": "Mon, 28 Dec 2026 11:00:25 GMT",
-          "subreddit": "facebook",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
       "name": "Bharti Airtel",
       "mentions": 1,
       "investor_mentions": 0,
@@ -605,6 +630,29 @@
           "title": "Nifty 25000 \u0d28\u0d3f\u0d32\u0d28\u0d3f\u0d7c\u0d24\u0d4d\u0d24\u0d41\u0d2e\u0d4b? | Swiggy | Waaree Energies | Stock Market News Malayalam | MyFin TV - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pTkozVkRNcjBJS2ZkZHdzLVRkZjhUYkdjODdCZnlFdVNiaTNEUDhiRUdWeC01MjRpX2Zrb3BCanFfcnJMWXhiNlZKSG8tNkN3SzNQSEJR?oc=5",
           "published": "Mon, 28 Dec 2026 04:28:20 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
+      "name": "Paytm",
+      "mentions": 1,
+      "investor_mentions": 0,
+      "commentary_mentions": 1,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "Paytm Share \u092e\u0947\u0902 \u091c\u092c\u0930\u0926\u0938\u094d\u0924 \u090f\u0915\u094d\u0936\u0928! \u0915\u093f\u0938 \u0905\u091a\u094d\u091b\u0940 \u0916\u092c\u0930 \u0938\u0947 \u0906\u0908 \u0924\u0947\u091c\u0940? | Stock Market - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZNzVSc05fRDZBTEV5U1drMGFpbThnQ2puX3gteHUzTWMtNVdWaGRUalBhQ2JpSGNMOThZMnNfMV9GNGtVZWRtc00yVHZSMXRsSDc3WFVR?oc=5",
+          "published": "Wed, 30 Dec 2026 10:10:27 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -705,7 +753,7 @@
       "sufficient": false
     },
     {
-      "name": "Dixon Technologies",
+      "name": "HFCL",
       "mentions": 1,
       "investor_mentions": 0,
       "commentary_mentions": 1,
@@ -717,10 +765,10 @@
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "Shares of Dixon Technologies (India) plunged 10 percent to hit the lower circuit at Rs 10,908 on Wednesday, December 30, after the electronics manufacturer called off its proposed joint venture (JV) with HKC Overseas for display module manufacturing, raisin - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiaHBjU3llZm8zTzBCT1RUQVdlZGMxMFRKVWs2em1sMlRQQnhGLVFmb3RHVVM0OEFQVG0tLWVrek8tbE9ZeGJwU3NLYW5tdFl4Tmc?oc=5",
-          "published": "Wed, 30 Dec 2026 04:10:23 GMT",
-          "subreddit": "instagram",
+          "title": "ET NOW. . Could these 3 stocks more than double in 2027? Analysts see over 100% upside in Zensar Tech, Sterlite Tech and HFCL over the next 12 months. Yash with details\n\n#StocksToWatch #2027Outlook #StockMarket #ETNOW - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaTVZaUdROEh1X3ZUXzRWd3FiNXJ3WHhfWGJoZ1ZHRUJ2TXBGSG8xWWZlN0pJRkdtNXlDU0oyb1ZXUzJOZ21nUVYwYVdpaFFzVkxiTHNIWXV1SXNGRGpSaUcyWWUtVXVqSXVKRmpNX2JGU0M4ZTBPWF9FVlF1N1RCajBHMWg0Zm44WG9zSUstWm1GOVUtU3pCM1hNUjh5anR4SGxwWThEbU81V0VlTm5WNXVwV0FKZEJZbnJsakFDeDJtQndqaVo3azNQdGwxeThaMGc?oc=5",
+          "published": "Wed, 30 Dec 2026 05:30:13 GMT",
+          "subreddit": "facebook",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         }
@@ -1120,20 +1168,6 @@
       "sufficient": false
     },
     {
-      "name": "HFCL",
-      "mentions": 0,
-      "investor_mentions": 0,
-      "commentary_mentions": 0,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [],
-      "sufficient": false
-    },
-    {
       "name": "RailTel",
       "mentions": 0,
       "investor_mentions": 0,
@@ -1205,6 +1239,20 @@
     },
     {
       "name": "Jubilant Foodworks",
+      "mentions": 0,
+      "investor_mentions": 0,
+      "commentary_mentions": 0,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [],
+      "sufficient": false
+    },
+    {
+      "name": "Dixon Technologies",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,

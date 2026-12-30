@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-30T10:32:48.237635+00:00",
+  "collected_at": "2026-12-30T17:55:30.619482+00:00",
   "platform": "TradingQnA",
   "method": "public_forum_expanded_stock_search_unique_author_v3",
   "source_health": {
@@ -29,16 +29,16 @@
         "topics": 50
       },
       "hdfc bank": {
-        "status": "unavailable",
-        "error": "HTTPError"
+        "status": "ok",
+        "topics": 50
       },
       "icici bank": {
         "status": "ok",
         "topics": 50
       },
       "tcs": {
-        "status": "ok",
-        "topics": 50
+        "status": "unavailable",
+        "error": "HTTPError"
       },
       "infosys": {
         "status": "ok",
@@ -106,6 +106,6 @@
       "evidence": []
     }
   },
-  "posts_checked": 244,
+  "posts_checked": 254,
   "status": "collected"
 }
