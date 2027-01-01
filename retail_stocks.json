@@ -1,5 +1,5 @@
 {
-  "collected_at": "2027-01-01T15:10:45.287480+00:00",
+  "collected_at": "2027-01-01T21:41:19.679896+00:00",
   "method": "explicit_forward_looking_retail_opinion_v16_dedup",
   "sources": [
     "https://www.reddit.com/r/IndianStockMarket/new/.rss?limit=100",
@@ -17,23 +17,22 @@
     "HTTPError: HTTP Error 429: Too Many Requests",
     "HTTPError: HTTP Error 429: Too Many Requests",
     "HTTPError: HTTP Error 429: Too Many Requests",
-    "HTTPError: HTTP Error 429: Too Many Requests",
-    "Indexed search HTTPError"
+    "HTTPError: HTTP Error 429: Too Many Requests"
   ],
   "coverage": "Expanded direct Reddit and Discourse RSS plus search-indexed titles, with a seven-day freshness filter. Indexed platform labels are inferred from publisher titles, not verified platform API access. Coverage varies sharply and is not a representative poll.",
-  "posts_collected": 479,
+  "posts_collected": 473,
   "source_counts": {
-    "tradingqna": 32,
-    "indexed_reddit": 66,
-    "youtube": 195,
+    "tradingqna": 33,
+    "indexed_reddit": 61,
+    "youtube": 192,
     "instagram": 100,
-    "facebook": 86,
-    "total_unique": 479
+    "facebook": 87,
+    "total_unique": 473
   },
   "direct_feed_health": {
     "tradingqna": {
       "status": "ok",
-      "recent_items": 27
+      "recent_items": 28
     },
     "valuepickr": {
       "status": "ok",
@@ -45,7 +44,7 @@
     },
     "tradingqna_active": {
       "status": "ok",
-      "recent_items": 27
+      "recent_items": 28
     }
   },
   "status": "available",
@@ -53,23 +52,15 @@
     {
       "name": "Tata Motors",
       "mentions": 11,
-      "investor_mentions": 1,
-      "commentary_mentions": 10,
+      "investor_mentions": 0,
+      "commentary_mentions": 11,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
       "bearish": 0,
-      "neutral": 1,
+      "neutral": 0,
       "bullish_pct": null,
       "evidence": [
-        {
-          "title": "What's wrong with Tata Motors Passenger Vehicle - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcTBkNUMybTRoMDlRSzVveVNqSlVlSnFpd0JBbTVhY2FEbnFYMFBHaXJ3dUlwbGNtODBUMVJBX2FKVE82MFFlVVVuXzR3LUtGY1IwVFBIaFd4REVoTWNMTU8zdVJObi1uRlh5Umtaa0J5UGwwZ09obFljSGtXU3NxSmRvUlItenhGc2NGNjhQaHNpeERHdEpyMUxlclRMQzNNR043Y2hrWDc0S0U?oc=5",
-          "published": "Mon, 28 Dec 2026 20:33:16 GMT",
-          "subreddit": "indexed_reddit",
-          "sentiment": "neutral",
-          "evidence_type": "investor_discussion"
-        },
         {
           "title": "The Nifty 50 may have struggled in 2026, but not all stocks moved in the same direction! \ud83d\udcc9 From Infosys and Tata Motors to HDFC Bank, several heavyweight stocks faced significant declines, while others delivered strong gains. Swipe through to see the bigge - Instagram",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1TnZpTzV6S2VqS2g3UFB1ZjdIZnQ4YUpubDJFY0J0Tmo5bVNiXzBnQmVyNDlGTkE1ZXdVMlM0emJQcWlRWXMybU5pZlZUcUEyckE?oc=5",
@@ -82,6 +73,14 @@
           "title": "Tata Motors: 42% Revenue Growth, Yet Stock Is Going Nowhere! What's Wrong? - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yOGZFbTRZVV9TQWwxejEyeFJPY1lNdzBjMnNvTGJHMXVsUmpzQWFESzlDd204WDZ5c0l1cFlZSHdqMGZHM2VFbFNWNllUY1c5eUEwdGJB?oc=5",
           "published": "Tue, 29 Dec 2026 14:13:20 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "ATHER ENERGY \ud83d\udca5 NETWEB TECH | IDFC FIRST BANK SHARE | TATA MOTORS | STOCK MARKET INDIA - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xTWFFMkp5b1Z2Nnk0UmtTWk5WME42bFhYX0VoUk5pV0pJeENQUjFnX09IUmZMc1ZlX25abTZEaDh4akt2VEM3WFNDWkRBcklaOTBaRlFR?oc=5",
+          "published": "Fri, 01 Jan 2027 14:59:30 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -155,9 +154,9 @@
     },
     {
       "name": "HDFC Bank",
-      "mentions": 6,
+      "mentions": 5,
       "investor_mentions": 0,
-      "commentary_mentions": 6,
+      "commentary_mentions": 5,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
@@ -204,14 +203,6 @@
           "subreddit": "facebook",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Vedanta, Tata steel, Reliance, HDFC Bank, Suzlon, Ola electric share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Finance Gyani - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kS1k0Mm52QjQ3TTFxZWxkeGZBMVpXN1R5M0hoOUwwUFYwOFFGSFgtbDFSa0g0NlJ6R29JLXFTd0RVa0tqTWthSUxjWUhCY1JpVmQ4UXV3?oc=5",
-          "published": "Fri, 25 Dec 2026 21:24:46 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
         }
       ],
       "sufficient": false
@@ -228,14 +219,6 @@
       "neutral": 1,
       "bullish_pct": null,
       "evidence": [
-        {
-          "title": "So Rs. 200 is missing from my icici bank account... - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWER3dlZ1QUZVM2VIUUVZcEJaU21BNVV3Vk9SaWFwaUhHc2ItdmRER1Z3V2wxT2E0UWltV3psVUhqV0NnTWh1Y285SUFUVE03QURqWWh5akt3N1dnNmZWX2RwRVVDREVjWVhMeVZlMTlyazdNYXFQeHhlSVBYUFdFUlp2QkFBR0ozenphbDNld2gxdjFsVHlqUTFiTzlHQ3FtaGRpd205R1gzOXdB?oc=5",
-          "published": "Thu, 31 Dec 2026 15:25:26 GMT",
-          "subreddit": "indexed_reddit",
-          "sentiment": "neutral",
-          "evidence_type": "investor_discussion"
-        },
         {
           "title": "\u25c6 The Sensex declined 635.56 points (0.77%) to close at 81,546.42, while the Nifty 50 dropped 196.20 points (0.78%) to settle at 25,078.65. \u25c6 Banking and financial stocks, including HDFC Bank, ICICI Bank, NTPC and Shriram Finance, dragged the market d - Instagram",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oUkluLUkyWkU2QlNvVHVnd0FpUEFURnhyVHg1TnYwVHRiemRRSmtVNXJ0NkxydjJ6Vl9IdF9XYklqcl9TMWpvYU5qbmFBVHJFRWc?oc=5",
@@ -259,6 +242,14 @@
           "subreddit": "facebook",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
+        },
+        {
+          "title": "So Rs. 200 is missing from my icici bank account... - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWER3dlZ1QUZVM2VIUUVZcEJaU21BNVV3Vk9SaWFwaUhHc2ItdmRER1Z3V2wxT2E0UWltV3psVUhqV0NnTWh1Y285SUFUVE03QURqWWh5akt3N1dnNmZWX2RwRVVDREVjWVhMeVZlMTlyazdNYXFQeHhlSVBYUFdFUlp2QkFBR0ozenphbDNld2gxdjFsVHlqUTFiTzlHQ3FtaGRpd205R1gzOXdB?oc=5",
+          "published": "Thu, 31 Dec 2026 15:25:26 GMT",
+          "subreddit": "indexed_reddit",
+          "sentiment": "neutral",
+          "evidence_type": "investor_discussion"
         }
       ],
       "sufficient": false
@@ -331,14 +322,6 @@
           "evidence_type": "market_commentary"
         },
         {
-          "title": "Vedanta, Tata steel, Reliance, HDFC Bank, Suzlon, Ola electric share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Finance Gyani - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kS1k0Mm52QjQ3TTFxZWxkeGZBMVpXN1R5M0hoOUwwUFYwOFFGSFgtbDFSa0g0NlJ6R29JLXFTd0RVa0tqTWthSUxjWUhCY1JpVmQ4UXV3?oc=5",
-          "published": "Fri, 25 Dec 2026 21:24:46 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
           "title": "Suzlon Energy , Reliance Power, Ather Energy, GMDC, JBM Auto, PNC Infra Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hLVpGYmQtN3FrTGhmVk93bGJsbEtCcU5xM0FLcUJqbHJzeHhpcmc4UTdSMTRUR1h1R2lUd1ZwUmE5cE5OSTZYekJxRVpDcENsSHRQRktn?oc=5",
           "published": "Thu, 31 Dec 2026 12:00:03 GMT",
@@ -350,6 +333,14 @@
           "title": "Jio Financial, Suzlon Energy, Vedanta, Reliance Power, Ather Energy, GMDC Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QTzAxNHplaUdoN252T2xJbVBCRnc1U0E4QlEtOGZHbVI3OFdzM2RQMHFPblhnQ2VmTEUtMFdpeGptUkdxNS1XOHZFcThpdE5MZGVGaldB?oc=5",
           "published": "Thu, 31 Dec 2026 14:30:07 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Suzlon Energy Share Price | Suzlon Energy \u092e\u0947\u0902 \u092b\u0902\u0938\u093e \u0939\u0948 \u092a\u0948\u0938\u093e? \u0928\u093f\u0935\u0947\u0936\u0915 \u091c\u093e\u0928\u0947\u0902 Expert \u0915\u0940 \u0938\u0939\u0940 \u0930\u0923\u0928\u0940\u0924\u093f! - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4cEY4emdjd3FEN1ZKcG80X1ZXWXN3S2YxeE1kMG5qQmY0NDNGT0dBZUprTGFTS21FdHR4UXZZQUUxNG96bmhoSmdpaE1EZ3hHUU9nZ3Fn?oc=5",
+          "published": "Fri, 01 Jan 2027 07:23:19 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -459,6 +450,37 @@
       "sufficient": false
     },
     {
+      "name": "Jio Financial",
+      "mentions": 2,
+      "investor_mentions": 1,
+      "commentary_mentions": 1,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 1,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "India's Jio Financial Services reports cyber incident at payments bank unit - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOODFHYVJNWVFNVTdTblhKeDFaU2xXemp0NEtlWE5oZE42TTlVQWU0MkJfX1VGeFFLNU5SbWRwXzhYSXlrU0xkWk1KWDFLT3AwLWNCRklYR2ZXazFKbW1WNXJjcWQyNnA4MENBMWJCeDhBYlZRNTZSVW1UbmZjVVk2czR1aG8tU0l2eGt4Y29OUlN5VlhKSmNnTHNkNVFPVnhmTW1wNEt3?oc=5",
+          "published": "Wed, 30 Dec 2026 16:03:01 GMT",
+          "subreddit": "indexed_reddit",
+          "sentiment": "neutral",
+          "evidence_type": "investor_discussion"
+        },
+        {
+          "title": "Jio Financial, Suzlon Energy, Vedanta, Reliance Power, Ather Energy, GMDC Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QTzAxNHplaUdoN252T2xJbVBCRnc1U0E4QlEtOGZHbVI3OFdzM2RQMHFPblhnQ2VmTEUtMFdpeGptUkdxNS1XOHZFcThpdE5MZGVGaldB?oc=5",
+          "published": "Thu, 31 Dec 2026 14:30:07 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
       "name": "Tata Power",
       "mentions": 2,
       "investor_mentions": 0,
@@ -471,17 +493,17 @@
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "Tata Power Share\ud83d\udd25\u0938\u0930\u0915\u093e\u0930 \u0928\u0947 \u0926\u093f\u092f\u093e Relief \ud83e\uddd0 May 2027 \u0924\u0915 Full Capacity \u092a\u0947 \u091a\u0932\u0947\u0917\u093e \u2705Tata Power\ud83c\udf1fBreaking News - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ycnRrdHJiUWxYNV9GdXV3Z0FNTHNFaTd3QTV3VGttYVdxNTZ0YTBNSWE5cDJJUzlsS3pQNG9MUWJPUmZyZFJfTVIyWWhsbzFmTHZTR2pB?oc=5",
-          "published": "Fri, 25 Dec 2026 15:38:04 GMT",
+          "title": "Tata Steel, Titan, Tata Power, Indian Hotels, TCS, TMPV share \u0939\u0948\u0902 \u0924\u094b \u0906\u0917\u0947 \u0915\u094d\u092f\u093e \u0926\u0947\u0916\u0947\u0902? Finance Gyani - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5bmdjRnZEcGJLUW1MLTdUUjhDc2tLbUo0d3VoaW9UV0xLVEIwMmQtTnl0VmZSQWdtb0Y4ZzY5djB0OHVGNlFCcWpqekxjeHl3Q1dlWXFn?oc=5",
+          "published": "Wed, 30 Dec 2026 05:07:17 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         },
         {
-          "title": "Tata Steel, Titan, Tata Power, Indian Hotels, TCS, TMPV share \u0939\u0948\u0902 \u0924\u094b \u0906\u0917\u0947 \u0915\u094d\u092f\u093e \u0926\u0947\u0916\u0947\u0902? Finance Gyani - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5bmdjRnZEcGJLUW1MLTdUUjhDc2tLbUo0d3VoaW9UV0xLVEIwMmQtTnl0VmZSQWdtb0Y4ZzY5djB0OHVGNlFCcWpqekxjeHl3Q1dlWXFn?oc=5",
-          "published": "Wed, 30 Dec 2026 05:07:17 GMT",
+          "title": "Tata Power Share Price: Tata Power \u092e\u0947\u0902 \u0905\u092d\u0940 \u0915\u093f\u0924\u0928\u0940 \u0917\u093f\u0930\u093e\u0935\u091f \u092c\u093e\u0915\u0940? Expert \u0938\u0947 \u0938\u092e\u091d\u0947\u0902 | Business News | ETNS - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3Tl9kMzB0VzN6ai1GWmZWYll4OWVQWU0xSzdwZGNrc3N4ZW4wbnVGaEVYdWZPOW5VSEh6eWQxZGdFWloyaEZNanU1QW5iQTlwMmEzQU1B?oc=5",
+          "published": "Mon, 28 Dec 2026 11:15:28 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -514,6 +536,37 @@
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRHlxYkNnU21vYUttWjF6bDk4bEp5TE9yVXpMSWVkTTFNMmY3QmxmbUdSbThsT0pZM0Q1LVVweTc3ZnBUZzlEUFdsRkRtNTFxRFJ3NWdkeUdob1NaaVpKOG5EREZhN3l4YWhBRXRXR1VzblNjOTlXSllQenNCSlg2cXZEdFhwa2N3SWRHNXA2dEtiMmJUN0N4TkMxZFhqUEhvbWltS3l6QjdsY2JIR0VBbUkySGllN1hlRWNSSmNQQXAyQ1ZnNHFyenBkcm1JRDkyVTBuQVRR?oc=5",
           "published": "Mon, 28 Dec 2026 10:12:09 GMT",
           "subreddit": "facebook",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
+      "name": "IDFC First Bank",
+      "mentions": 2,
+      "investor_mentions": 0,
+      "commentary_mentions": 2,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "\u092a\u094d\u0930\u093e\u0907\u0935\u0947\u091f \u092c\u0948\u0902\u0915 \u0915\u0939\u093e\u0902 \u0939\u0948 \u092e\u094c\u0915\u093e?\n\n#reels #reel #reelsviral #banksector #financegyani \n\nprivate bank stocks, best banking stocks in india, bank nifty latest news, banking stocks latest news, hdfc bank share latest news, icici bank share latest news, axis bank share, kotak mahindra bank share, idfc first bank share, indusind bank share, federal bank share, best bank stocks for 2027, banking sector outlook 2027, bank nifty analysis, share market latest news, vidushi rautela, finance gyani - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxQcFozNmRvR3RVMThWbDJlUU9CS1paSWluNHZCWndEdWtFLTVVSzVrRGlvSWp1NmhITTlKdUpuVnJYUzdiRWxMMVFfWHhndThhdkY3dmJ5RGNsQkpfRlFIUksxRkdUSl90ajlOalVrdXJ4YnRqZWlncko3eTFnM3Y4RUhZVl9pNFBidTF0Vk4tcnJpOWtQUkZUV1BZdnBRckRuZkxvTXp5SnQwX1A5RkNYclVMZEpLOXRuS3RrOWZ0Y0V4OG9QV0wwcnJ4WFBkTFAwWkJwaWdHT3RCbzFFRERSSjRqMjFaNnVfbFpUNWdxZ2ZsT2tzVl9KT0Z0clZ4YTM2UWJraFVqZ2RqeVFNeTFsWjBEYWJ1d2h6T1VIX0hfV09KR3NfWkhHUVpIQjZfUlFsdWxQcEpFbUFXbkJDeVFsNnhTekw2YTVIejFaUTFHWkRBWWhhV3VKcXM3QTJOaWdTMlYyS2VKc2dvRUhFSnNNbXRjc3BXeXN1Q0VUX0NyeVNCdUEwVzdCNVRSRlBUUjFDb19hSUM1czJLSV9WNlVuRm8tanh1Y3FKcUd3R1FnbHRyZU1oWjNkT2tCVXl0U0xNTFdPM0tJX0JrVXM?oc=5",
+          "published": "Mon, 28 Dec 2026 11:00:25 GMT",
+          "subreddit": "facebook",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "ATHER ENERGY \ud83d\udca5 NETWEB TECH | IDFC FIRST BANK SHARE | TATA MOTORS | STOCK MARKET INDIA - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xTWFFMkp5b1Z2Nnk0UmtTWk5WME42bFhYX0VoUk5pV0pJeENQUjFnX09IUmZMc1ZlX25abTZEaDh4akt2VEM3WFNDWkRBcklaOTBaRlFR?oc=5",
+          "published": "Fri, 01 Jan 2027 14:59:30 GMT",
+          "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         }
@@ -652,6 +705,29 @@
       "sufficient": false
     },
     {
+      "name": "Zomato / Eternal",
+      "mentions": 1,
+      "investor_mentions": 0,
+      "commentary_mentions": 1,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "The Nifty 50 fell 2.6% in 2026. Its best stock rose 62%. Its worst fell 34% \ud83d\udcca\ud83d\udc3f\ufe0f Share price change, 29 Dec 2025 to 24 Dec 2026 (NSE closing prices): \ud83d\udfe2 BSE: +61.7%, the top gainer \ud83d\udfe2 Eternal (Zomato) +43.9%, Apollo Hospitals +33.5% \ud83d\udfe2 Sun Pharma +24.1%, - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtWW80Mk8tc00wSXlraWlVRXNzdjFLakFIcENNMXlHY2pZX0hFclFxX1V2VkdXZFR6SDVIVl9iQXptNHNKcFRBM2RCcUtLVjFtdGc?oc=5",
+          "published": "Mon, 28 Dec 2026 09:30:45 GMT",
+          "subreddit": "instagram",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
       "name": "Waaree Energies",
       "mentions": 1,
       "investor_mentions": 0,
@@ -667,29 +743,6 @@
           "title": "Nifty 25000 \u0d28\u0d3f\u0d32\u0d28\u0d3f\u0d7c\u0d24\u0d4d\u0d24\u0d41\u0d2e\u0d4b? | Swiggy | Waaree Energies | Stock Market News Malayalam | MyFin TV - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pTkozVkRNcjBJS2ZkZHdzLVRkZjhUYkdjODdCZnlFdVNiaTNEUDhiRUdWeC01MjRpX2Zrb3BCanFfcnJMWXhiNlZKSG8tNkN3SzNQSEJR?oc=5",
           "published": "Mon, 28 Dec 2026 04:28:20 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "Jio Financial",
-      "mentions": 1,
-      "investor_mentions": 0,
-      "commentary_mentions": 1,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "Jio Financial, Suzlon Energy, Vedanta, Reliance Power, Ather Energy, GMDC Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QTzAxNHplaUdoN252T2xJbVBCRnc1U0E4QlEtOGZHbVI3OFdzM2RQMHFPblhnQ2VmTEUtMFdpeGptUkdxNS1XOHZFcThpdE5MZGVGaldB?oc=5",
-          "published": "Thu, 31 Dec 2026 14:30:07 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -744,7 +797,7 @@
       "sufficient": false
     },
     {
-      "name": "IDFC First Bank",
+      "name": "Adani Power",
       "mentions": 1,
       "investor_mentions": 0,
       "commentary_mentions": 1,
@@ -756,9 +809,9 @@
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "\u092a\u094d\u0930\u093e\u0907\u0935\u0947\u091f \u092c\u0948\u0902\u0915 \u0915\u0939\u093e\u0902 \u0939\u0948 \u092e\u094c\u0915\u093e?\n\n#reels #reel #reelsviral #banksector #financegyani \n\nprivate bank stocks, best banking stocks in india, bank nifty latest news, banking stocks latest news, hdfc bank share latest news, icici bank share latest news, axis bank share, kotak mahindra bank share, idfc first bank share, indusind bank share, federal bank share, best bank stocks for 2027, banking sector outlook 2027, bank nifty analysis, share market latest news, vidushi rautela, finance gyani - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxQcFozNmRvR3RVMThWbDJlUU9CS1paSWluNHZCWndEdWtFLTVVSzVrRGlvSWp1NmhITTlKdUpuVnJYUzdiRWxMMVFfWHhndThhdkY3dmJ5RGNsQkpfRlFIUksxRkdUSl90ajlOalVrdXJ4YnRqZWlncko3eTFnM3Y4RUhZVl9pNFBidTF0Vk4tcnJpOWtQUkZUV1BZdnBRckRuZkxvTXp5SnQwX1A5RkNYclVMZEpLOXRuS3RrOWZ0Y0V4OG9QV0wwcnJ4WFBkTFAwWkJwaWdHT3RCbzFFRERSSjRqMjFaNnVfbFpUNWdxZ2ZsT2tzVl9KT0Z0clZ4YTM2UWJraFVqZ2RqeVFNeTFsWjBEYWJ1d2h6T1VIX0hfV09KR3NfWkhHUVpIQjZfUlFsdWxQcEpFbUFXbkJDeVFsNnhTekw2YTVIejFaUTFHWkRBWWhhV3VKcXM3QTJOaWdTMlYyS2VKc2dvRUhFSnNNbXRjc3BXeXN1Q0VUX0NyeVNCdUEwVzdCNVRSRlBUUjFDb19hSUM1czJLSV9WNlVuRm8tanh1Y3FKcUd3R1FnbHRyZU1oWjNkT2tCVXl0U0xNTFdPM0tJX0JrVXM?oc=5",
-          "published": "Mon, 28 Dec 2026 11:00:25 GMT",
+          "title": "Adani Power \u0915\u094d\u092f\u093e \u0905\u092d\u0940 \u0916\u0930\u0940\u0926\u0947\u0902? #reels #reel #adanipower #vira\u0142reel #financegyani\n\nshare market live lives, stock market live news, finance gyani - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQcHF5aWNfRC1VN2JXeUNMX1Jxd3Y5SHBneVF4bTJnX0Y1NTRQOS14cEw5amdNc1hTTGtVNDJ4ejZORWw4dDhESDdGSlBnWU1CSW5XQnFmaTJ1anlhRFRiY1hrZHRETlVXREkwRzhJX09tZzJ6OHZMTVROTFpmNVF2TTE2dmdqdmZpaHRKMEdVcjI0SVZzSEktZnRvSHMxUmZ4QUowejFrSndOWkFBeW1Sd2N0RGRKdTJUSVdPRS1yYXVSMUxIeWIzOWNsU2hrdXVQVjFvOF9NZkxKNDVBZ1Z1bGxqcGhlczlydWhXakE3bU9wMl9Mdzd5aTdMRXBYc2d6cW1JQjFtRGdEeUpEYXViSjhDQmx5RV92VVYxR0JmNW5zcDJOV1doYmR6QTRCZXZMMUp0TzA5YkR2RjlnckNLRFI4Rkt4cUc0S0RRczVZYWR3akVNZEFWNTZJcXVpNDNvNmxLTkpZU1ZXTE85azNubw?oc=5",
+          "published": "Fri, 01 Jan 2027 17:27:12 GMT",
           "subreddit": "facebook",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -883,20 +936,6 @@
       "sufficient": false
     },
     {
-      "name": "Zomato / Eternal",
-      "mentions": 0,
-      "investor_mentions": 0,
-      "commentary_mentions": 0,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [],
-      "sufficient": false
-    },
-    {
       "name": "Trent",
       "mentions": 0,
       "investor_mentions": 0,
@@ -996,20 +1035,6 @@
     },
     {
       "name": "JSW Energy",
-      "mentions": 0,
-      "investor_mentions": 0,
-      "commentary_mentions": 0,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [],
-      "sufficient": false
-    },
-    {
-      "name": "Adani Power",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
