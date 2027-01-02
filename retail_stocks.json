@@ -1,5 +1,5 @@
 {
-  "collected_at": "2027-01-02T02:12:40.581026+00:00",
+  "collected_at": "2027-01-02T09:04:58.363219+00:00",
   "method": "explicit_forward_looking_retail_opinion_v16_dedup",
   "sources": [
     "https://www.reddit.com/r/IndianStockMarket/new/.rss?limit=100",
@@ -17,22 +17,24 @@
     "HTTPError: HTTP Error 429: Too Many Requests",
     "HTTPError: HTTP Error 429: Too Many Requests",
     "HTTPError: HTTP Error 429: Too Many Requests",
-    "HTTPError: HTTP Error 429: Too Many Requests"
+    "HTTPError: HTTP Error 429: Too Many Requests",
+    "Indexed search HTTPError",
+    "Indexed search HTTPError"
   ],
   "coverage": "Expanded direct Reddit and Discourse RSS plus search-indexed titles, with a seven-day freshness filter. Indexed platform labels are inferred from publisher titles, not verified platform API access. Coverage varies sharply and is not a representative poll.",
-  "posts_collected": 467,
+  "posts_collected": 549,
   "source_counts": {
-    "tradingqna": 32,
-    "indexed_reddit": 56,
+    "tradingqna": 33,
+    "indexed_reddit": 139,
     "instagram": 100,
     "youtube": 192,
-    "facebook": 87,
-    "total_unique": 467
+    "facebook": 85,
+    "total_unique": 549
   },
   "direct_feed_health": {
     "tradingqna": {
       "status": "ok",
-      "recent_items": 27
+      "recent_items": 28
     },
     "valuepickr": {
       "status": "ok",
@@ -44,31 +46,23 @@
     },
     "tradingqna_active": {
       "status": "ok",
-      "recent_items": 27
+      "recent_items": 28
     }
   },
   "status": "available",
   "stocks": [
     {
       "name": "Tata Motors",
-      "mentions": 12,
-      "investor_mentions": 1,
+      "mentions": 11,
+      "investor_mentions": 0,
       "commentary_mentions": 11,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
       "bearish": 0,
-      "neutral": 1,
+      "neutral": 0,
       "bullish_pct": null,
       "evidence": [
-        {
-          "title": "What's wrong with Tata Motors Passenger Vehicle - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcTBkNUMybTRoMDlRSzVveVNqSlVlSnFpd0JBbTVhY2FEbnFYMFBHaXJ3dUlwbGNtODBUMVJBX2FKVE82MFFlVVVuXzR3LUtGY1IwVFBIaFd4REVoTWNMTU8zdVJObi1uRlh5Umtaa0J5UGwwZ09obFljSGtXU3NxSmRvUlItenhGc2NGNjhQaHNpeERHdEpyMUxlclRMQzNNR043Y2hrWDc0S0U?oc=5",
-          "published": "Mon, 28 Dec 2026 20:33:16 GMT",
-          "subreddit": "indexed_reddit",
-          "sentiment": "neutral",
-          "evidence_type": "investor_discussion"
-        },
         {
           "title": "The Nifty 50 may have struggled in 2026, but not all stocks moved in the same direction! \ud83d\udcc9 From Infosys and Tata Motors to HDFC Bank, several heavyweight stocks faced significant declines, while others delivered strong gains. Swipe through to see the bigge - Instagram",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1TnZpTzV6S2VqS2g3UFB1ZjdIZnQ4YUpubDJFY0J0Tmo5bVNiXzBnQmVyNDlGTkE1ZXdVMlM0emJQcWlRWXMybU5pZlZUcUEyckE?oc=5",
@@ -256,9 +250,9 @@
     },
     {
       "name": "RVNL",
-      "mentions": 4,
+      "mentions": 3,
       "investor_mentions": 0,
-      "commentary_mentions": 4,
+      "commentary_mentions": 3,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
@@ -266,14 +260,6 @@
       "neutral": 0,
       "bullish_pct": null,
       "evidence": [
-        {
-          "title": "Stock In News: Bandhan Bank, Info Edge \u0914\u0930 RVNL \u092e\u0947\u0902 \u0906\u091c \u0915\u094d\u092f\u094b\u0902 \u0930\u0939\u0947\u0917\u093e Action? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0YzdYMFpkM0pLdlBxcXphNDVXM3JvRHlFVVQ3NGo2ZjNxQ0pCS3p6TU1CWTdwVURzTFhqMGNUc3lkVzdmVW5ZRS1DWC1leWE0elM1YzJn?oc=5",
-          "published": "Tue, 29 Dec 2026 01:49:26 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
         {
           "title": "#MintMarkets | The Indian equity benchmarks, Sensex and Nifty 50, are likely to open lower on Friday, indicating a negative start to the first trading session of 2027. \n\nTop stocks to watch today \ud83d\udc47\nhttps://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-cupid-axis-bank-rvnl-adani-energy-shares-in-focus-on-friday-jan-1-full-list-here-11798767135754.html - Facebook",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQ0NrU2FSbmdBYkxvMEVZOFNENTdacVdBdkNERFlVX2toQWtmYzZ2alN0Qmt4S0RBbmljbGkwcU0wVWF2bFR1SUJtb3c2S2w1dWNBeWlMMXpMWGtIY0ZzS09WREVOaTJaLXdpZnJqdzU2Q3lNdmxnanlKbERwc041UjdEOWQwa0U3LWhkWUxKZUd6YWtZclUwSzhqX0VuSHdjZ1kzc2c1b3NVM01pM1pZbllNSkNSNVRYX2VfZzBOeTlLT3liaEdnbzdPbVA1S253WVN3VA?oc=5",
@@ -303,9 +289,9 @@
     },
     {
       "name": "Yes Bank",
-      "mentions": 4,
+      "mentions": 3,
       "investor_mentions": 0,
-      "commentary_mentions": 4,
+      "commentary_mentions": 3,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
@@ -336,23 +322,15 @@
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Stock Market Live | Reliance Industries, Vedanta, YES Bank, Cupid, Adani Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SVU1Mb2o0TkJ6Qzg1U0M0UWk3YnJuUnRXaDdaYlhLVzM1MWswaTJuRk5MeXIwX0pUSDBzanhHSTZtdGQxd1RVTUdaNlVJb0VJbkZmQ1NB?oc=5",
-          "published": "Fri, 01 Jan 2027 06:39:12 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
         }
       ],
       "sufficient": false
     },
     {
       "name": "Suzlon Energy",
-      "mentions": 4,
+      "mentions": 3,
       "investor_mentions": 0,
-      "commentary_mentions": 4,
+      "commentary_mentions": 3,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
@@ -380,45 +358,6 @@
           "title": "Jio Financial, Suzlon Energy, Vedanta, Reliance Power, Ather Energy, GMDC Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QTzAxNHplaUdoN252T2xJbVBCRnc1U0E4QlEtOGZHbVI3OFdzM2RQMHFPblhnQ2VmTEUtMFdpeGptUkdxNS1XOHZFcThpdE5MZGVGaldB?oc=5",
           "published": "Thu, 31 Dec 2026 14:30:07 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Suzlon Energy Share Price | Suzlon Energy \u092e\u0947\u0902 \u092b\u0902\u0938\u093e \u0939\u0948 \u092a\u0948\u0938\u093e? \u0928\u093f\u0935\u0947\u0936\u0915 \u091c\u093e\u0928\u0947\u0902 Expert \u0915\u0940 \u0938\u0939\u0940 \u0930\u0923\u0928\u0940\u0924\u093f! - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4cEY4emdjd3FEN1ZKcG80X1ZXWXN3S2YxeE1kMG5qQmY0NDNGT0dBZUprTGFTS21FdHR4UXZZQUUxNG96bmhoSmdpaE1EZ3hHUU9nZ3Fn?oc=5",
-          "published": "Fri, 01 Jan 2027 07:23:19 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "Reliance Industries",
-      "mentions": 2,
-      "investor_mentions": 0,
-      "commentary_mentions": 2,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "Stock Market Live | Reliance Industries, Vedanta, YES Bank, Cupid, Adani Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SVU1Mb2o0TkJ6Qzg1U0M0UWk3YnJuUnRXaDdaYlhLVzM1MWswaTJuRk5MeXIwX0pUSDBzanhHSTZtdGQxd1RVTUdaNlVJb0VJbkZmQ1NB?oc=5",
-          "published": "Fri, 01 Jan 2027 06:39:12 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Reliance Industries, Tata Steel, BSE, SBI, OYO, Lalbaba Engineering Share \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? | Stock Market - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hR3R1X0hzZFlKWXh2dGRKTUE3YVNmOTF5T1hjZDQxYXhlT0JGc1psTWd0ZHF3SXQ4bGFqRXpXZXpIQ1RWOW5JeTYzUU9fU0VPMWsxbmJ3?oc=5",
-          "published": "Sat, 26 Dec 2026 15:00:08 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -470,20 +409,20 @@
       "bullish_pct": null,
       "evidence": [
         {
-          "title": "India's Jio Financial Services reports cyber incident at payments bank unit - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOODFHYVJNWVFNVTdTblhKeDFaU2xXemp0NEtlWE5oZE42TTlVQWU0MkJfX1VGeFFLNU5SbWRwXzhYSXlrU0xkWk1KWDFLT3AwLWNCRklYR2ZXazFKbW1WNXJjcWQyNnA4MENBMWJCeDhBYlZRNTZSVW1UbmZjVVk2czR1aG8tU0l2eGt4Y29OUlN5VlhKSmNnTHNkNVFPVnhmTW1wNEt3?oc=5",
-          "published": "Wed, 30 Dec 2026 16:03:01 GMT",
-          "subreddit": "indexed_reddit",
-          "sentiment": "neutral",
-          "evidence_type": "investor_discussion"
-        },
-        {
           "title": "Jio Financial, Suzlon Energy, Vedanta, Reliance Power, Ather Energy, GMDC Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QTzAxNHplaUdoN252T2xJbVBCRnc1U0E4QlEtOGZHbVI3OFdzM2RQMHFPblhnQ2VmTEUtMFdpeGptUkdxNS1XOHZFcThpdE5MZGVGaldB?oc=5",
           "published": "Thu, 31 Dec 2026 14:30:07 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Bought Jio financial today at 203\u20b9 - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd0ttb2ZKazk2THFkSkMxeXdkRWdhYWN1SDBfeU1EWm40dWJvZ3o2aEU3NXNVU2hkaGQwWTBSVDlEWFFDN1NhRXFqSU9LTmJZRFhDa1lNNHBtNVhxRXc2UHU5dlhSeUZkZTc3emo5LWpXQzB3WFFCZENoRWpXN2pQRy1SZDVYcElpZlZQWnI4Rkl5ZnVESW1Tdjd3?oc=5",
+          "published": "Tue, 29 Dec 2026 22:51:39 GMT",
+          "subreddit": "indexed_reddit",
+          "sentiment": "neutral",
+          "evidence_type": "investor_discussion"
         }
       ],
       "sufficient": false
@@ -644,6 +583,29 @@
       "sufficient": false
     },
     {
+      "name": "Reliance Industries",
+      "mentions": 1,
+      "investor_mentions": 0,
+      "commentary_mentions": 1,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "Reliance Industries, Tata Steel, BSE, SBI, OYO, Lalbaba Engineering Share \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? | Stock Market - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hR3R1X0hzZFlKWXh2dGRKTUE3YVNmOTF5T1hjZDQxYXhlT0JGc1psTWd0ZHF3SXQ4bGFqRXpXZXpIQ1RWOW5JeTYzUU9fU0VPMWsxbmJ3?oc=5",
+          "published": "Sat, 26 Dec 2026 15:00:08 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
       "name": "Bharti Airtel",
       "mentions": 1,
       "investor_mentions": 0,
@@ -706,6 +668,29 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00X2w0UUJJY0hYbDhpZHdyRTRZQ3otblZDbXlaSk1oeXhsdVNlUWROVDJxX1VaWGlRb0xrWkFQY1Mtd0hBQUZJMmJMRTFpbkJYUmxtVG9R?oc=5",
           "published": "Thu, 31 Dec 2026 07:19:06 GMT",
           "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
+      "name": "Zomato / Eternal",
+      "mentions": 1,
+      "investor_mentions": 0,
+      "commentary_mentions": 1,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "The Nifty 50 fell 2.6% in 2026. Its best stock rose 62%. Its worst fell 34% \ud83d\udcca\ud83d\udc3f\ufe0f Share price change, 29 Dec 2025 to 24 Dec 2026 (NSE closing prices): \ud83d\udfe2 BSE: +61.7%, the top gainer \ud83d\udfe2 Eternal (Zomato) +43.9%, Apollo Hospitals +33.5% \ud83d\udfe2 Sun Pharma +24.1%, - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtWW80Mk8tc00wSXlraWlVRXNzdjFLakFIcENNMXlHY2pZX0hFclFxX1V2VkdXZFR6SDVIVl9iQXptNHNKcFRBM2RCcUtLVjFtdGc?oc=5",
+          "published": "Mon, 28 Dec 2026 09:30:45 GMT",
+          "subreddit": "instagram",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         }
@@ -828,6 +813,29 @@
       "sufficient": false
     },
     {
+      "name": "CDSL",
+      "mentions": 1,
+      "investor_mentions": 1,
+      "commentary_mentions": 0,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 1,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "Are our stock depositories CDSL NSDL ready to defend any potential AI cyber attacks? - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSFFmU1BVa1pTX1p5alZqaXM0OXNiMk4yUzJRN0xCOTBDV2dOMEs4NlJNY1VXX3N5NW56WHN5ZmdvcmVoWjF1Wkw2bWN6X25oOFhHVnVnOEM1RkVXTjNfYlNKNUNjSDF4RjhLa2hWMWM3T1hERkhBdXVncTRyTzc0b2FMLXI4c0M4ZG9wMV9MRllZODZRNFB6eWlyVGlaWGpfaGZoWGdUb1kwdw?oc=5",
+          "published": "Thu, 31 Dec 2026 07:29:38 GMT",
+          "subreddit": "indexed_reddit",
+          "sentiment": "neutral",
+          "evidence_type": "investor_discussion"
+        }
+      ],
+      "sufficient": false
+    },
+    {
       "name": "Indian Hotels",
       "mentions": 1,
       "investor_mentions": 0,
@@ -908,20 +916,6 @@
     },
     {
       "name": "HAL",
-      "mentions": 0,
-      "investor_mentions": 0,
-      "commentary_mentions": 0,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [],
-      "sufficient": false
-    },
-    {
-      "name": "Zomato / Eternal",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
@@ -1202,20 +1196,6 @@
     },
     {
       "name": "Titagarh Rail",
-      "mentions": 0,
-      "investor_mentions": 0,
-      "commentary_mentions": 0,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [],
-      "sufficient": false
-    },
-    {
-      "name": "CDSL",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,
