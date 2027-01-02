@@ -1,5 +1,5 @@
 {
-  "collected_at": "2027-01-01T21:41:19.679896+00:00",
+  "collected_at": "2027-01-02T02:12:40.581026+00:00",
   "method": "explicit_forward_looking_retail_opinion_v16_dedup",
   "sources": [
     "https://www.reddit.com/r/IndianStockMarket/new/.rss?limit=100",
@@ -20,19 +20,19 @@
     "HTTPError: HTTP Error 429: Too Many Requests"
   ],
   "coverage": "Expanded direct Reddit and Discourse RSS plus search-indexed titles, with a seven-day freshness filter. Indexed platform labels are inferred from publisher titles, not verified platform API access. Coverage varies sharply and is not a representative poll.",
-  "posts_collected": 473,
+  "posts_collected": 467,
   "source_counts": {
-    "tradingqna": 33,
-    "indexed_reddit": 61,
-    "youtube": 192,
+    "tradingqna": 32,
+    "indexed_reddit": 56,
     "instagram": 100,
+    "youtube": 192,
     "facebook": 87,
-    "total_unique": 473
+    "total_unique": 467
   },
   "direct_feed_health": {
     "tradingqna": {
       "status": "ok",
-      "recent_items": 28
+      "recent_items": 27
     },
     "valuepickr": {
       "status": "ok",
@@ -44,23 +44,31 @@
     },
     "tradingqna_active": {
       "status": "ok",
-      "recent_items": 28
+      "recent_items": 27
     }
   },
   "status": "available",
   "stocks": [
     {
       "name": "Tata Motors",
-      "mentions": 11,
-      "investor_mentions": 0,
+      "mentions": 12,
+      "investor_mentions": 1,
       "commentary_mentions": 11,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
       "bearish": 0,
-      "neutral": 0,
+      "neutral": 1,
       "bullish_pct": null,
       "evidence": [
+        {
+          "title": "What's wrong with Tata Motors Passenger Vehicle - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcTBkNUMybTRoMDlRSzVveVNqSlVlSnFpd0JBbTVhY2FEbnFYMFBHaXJ3dUlwbGNtODBUMVJBX2FKVE82MFFlVVVuXzR3LUtGY1IwVFBIaFd4REVoTWNMTU8zdVJObi1uRlh5Umtaa0J5UGwwZ09obFljSGtXU3NxSmRvUlItenhGc2NGNjhQaHNpeERHdEpyMUxlclRMQzNNR043Y2hrWDc0S0U?oc=5",
+          "published": "Mon, 28 Dec 2026 20:33:16 GMT",
+          "subreddit": "indexed_reddit",
+          "sentiment": "neutral",
+          "evidence_type": "investor_discussion"
+        },
         {
           "title": "The Nifty 50 may have struggled in 2026, but not all stocks moved in the same direction! \ud83d\udcc9 From Infosys and Tata Motors to HDFC Bank, several heavyweight stocks faced significant declines, while others delivered strong gains. Swipe through to see the bigge - Instagram",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1TnZpTzV6S2VqS2g3UFB1ZjdIZnQ4YUpubDJFY0J0Tmo5bVNiXzBnQmVyNDlGTkE1ZXdVMlM0emJQcWlRWXMybU5pZlZUcUEyckE?oc=5",
@@ -154,9 +162,9 @@
     },
     {
       "name": "HDFC Bank",
-      "mentions": 5,
+      "mentions": 4,
       "investor_mentions": 0,
-      "commentary_mentions": 5,
+      "commentary_mentions": 4,
       "commentary_bullish": 0,
       "commentary_bearish": 0,
       "bullish": 0,
@@ -184,14 +192,6 @@
           "title": "The Nifty 50 may have struggled in 2026, but not all stocks moved in the same direction! \ud83d\udcc9 From Infosys and Tata Motors to HDFC Bank, several heavyweight stocks faced significant declines, while others delivered strong gains. Swipe through to see the bigge - Instagram",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1TnZpTzV6S2VqS2g3UFB1ZjdIZnQ4YUpubDJFY0J0Tmo5bVNiXzBnQmVyNDlGTkE1ZXdVMlM0emJQcWlRWXMybU5pZlZUcUEyckE?oc=5",
           "published": "Sat, 26 Dec 2026 13:43:33 GMT",
-          "subreddit": "instagram",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "\ud83d\udcc8 HDFC Bank: From Governance Concerns to a Massive Stock Rally! \ud83d\udc40 A reported \u20b945 crore payment controversy raised questions about corporate governance and internal controls at HDFC Bank. But the stock later staged a strong comeback! Here's the big - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zVWkyRE1SNWxFX2Jzdk9CV3pNRnZBc2N6dF84X0pYaFcxRnVFOFRqSzZXVDJqRG4tblc5RlBYR2N4dVdUaXdBbEwwS3Rta0gwTFhYY0J3?oc=5",
-          "published": "Tue, 29 Dec 2026 12:28:43 GMT",
           "subreddit": "instagram",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -255,6 +255,53 @@
       "sufficient": false
     },
     {
+      "name": "RVNL",
+      "mentions": 4,
+      "investor_mentions": 0,
+      "commentary_mentions": 4,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [
+        {
+          "title": "Stock In News: Bandhan Bank, Info Edge \u0914\u0930 RVNL \u092e\u0947\u0902 \u0906\u091c \u0915\u094d\u092f\u094b\u0902 \u0930\u0939\u0947\u0917\u093e Action? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0YzdYMFpkM0pLdlBxcXphNDVXM3JvRHlFVVQ3NGo2ZjNxQ0pCS3p6TU1CWTdwVURzTFhqMGNUc3lkVzdmVW5ZRS1DWC1leWE0elM1YzJn?oc=5",
+          "published": "Tue, 29 Dec 2026 01:49:26 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "#MintMarkets | The Indian equity benchmarks, Sensex and Nifty 50, are likely to open lower on Friday, indicating a negative start to the first trading session of 2027. \n\nTop stocks to watch today \ud83d\udc47\nhttps://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-cupid-axis-bank-rvnl-adani-energy-shares-in-focus-on-friday-jan-1-full-list-here-11798767135754.html - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQ0NrU2FSbmdBYkxvMEVZOFNENTdacVdBdkNERFlVX2toQWtmYzZ2alN0Qmt4S0RBbmljbGkwcU0wVWF2bFR1SUJtb3c2S2w1dWNBeWlMMXpMWGtIY0ZzS09WREVOaTJaLXdpZnJqdzU2Q3lNdmxnanlKbERwc041UjdEOWQwa0U3LWhkWUxKZUd6YWtZclUwSzhqX0VuSHdjZ1kzc2c1b3NVM01pM1pZbllNSkNSNVRYX2VfZzBOeTlLT3liaEdnbzdPbVA1S253WVN3VA?oc=5",
+          "published": "Fri, 01 Jan 2027 02:57:54 GMT",
+          "subreddit": "facebook",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "Stock Market Live | Tata Steel, ITC, Tata Motors, RVNL, YES Bank Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Finance Gyani - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGcHBCQWwyaHJVbS1OWGVydTlpWGNGUGpCWXM5ZmRoRnlfXzZnVDREbmxtZHZwLXc2VVFKa2U5a2hQNnRUNzZsdFJjSXoxMGVtdUctbEN3?oc=5",
+          "published": "Tue, 29 Dec 2026 09:02:53 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        },
+        {
+          "title": "OLA, Tata Motors, GE Shipping, HCC, Shriram Finance, RVNL | IPOs | Pre Market Updates - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kTHByZ2otVGQ4SHNPQU85blhBc2VXdzY3b0hWUEtJbWhfRHNvQ1A4aFNOczJmSGs3MjI3WlZuQ1lzY3B2UERtSjRtUHpPbk9OM29PSDFR?oc=5",
+          "published": "Tue, 29 Dec 2026 02:15:13 GMT",
+          "subreddit": "youtube",
+          "sentiment": "neutral",
+          "evidence_type": "market_commentary"
+        }
+      ],
+      "sufficient": false
+    },
+    {
       "name": "Yes Bank",
       "mentions": 4,
       "investor_mentions": 0,
@@ -283,17 +330,17 @@
           "evidence_type": "market_commentary"
         },
         {
-          "title": "Stock Market Live | Reliance Industries, Vedanta, YES Bank, Cupid, Adani Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SVU1Mb2o0TkJ6Qzg1U0M0UWk3YnJuUnRXaDdaYlhLVzM1MWswaTJuRk5MeXIwX0pUSDBzanhHSTZtdGQxd1RVTUdaNlVJb0VJbkZmQ1NB?oc=5",
-          "published": "Fri, 01 Jan 2027 06:39:12 GMT",
+          "title": "Stock Market Live | Tata Steel, ITC, Tata Motors, RVNL, YES Bank Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Finance Gyani - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGcHBCQWwyaHJVbS1OWGVydTlpWGNGUGpCWXM5ZmRoRnlfXzZnVDREbmxtZHZwLXc2VVFKa2U5a2hQNnRUNzZsdFJjSXoxMGVtdUctbEN3?oc=5",
+          "published": "Tue, 29 Dec 2026 09:02:53 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
         },
         {
-          "title": "Stock Market Live | Tata Steel, ITC, Tata Motors, RVNL, YES Bank Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Finance Gyani - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGcHBCQWwyaHJVbS1OWGVydTlpWGNGUGpCWXM5ZmRoRnlfXzZnVDREbmxtZHZwLXc2VVFKa2U5a2hQNnRUNzZsdFJjSXoxMGVtdUctbEN3?oc=5",
-          "published": "Tue, 29 Dec 2026 09:02:53 GMT",
+          "title": "Stock Market Live | Reliance Industries, Vedanta, YES Bank, Cupid, Adani Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SVU1Mb2o0TkJ6Qzg1U0M0UWk3YnJuUnRXaDdaYlhLVzM1MWswaTJuRk5MeXIwX0pUSDBzanhHSTZtdGQxd1RVTUdaNlVJb0VJbkZmQ1NB?oc=5",
+          "published": "Fri, 01 Jan 2027 06:39:12 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -341,45 +388,6 @@
           "title": "Suzlon Energy Share Price | Suzlon Energy \u092e\u0947\u0902 \u092b\u0902\u0938\u093e \u0939\u0948 \u092a\u0948\u0938\u093e? \u0928\u093f\u0935\u0947\u0936\u0915 \u091c\u093e\u0928\u0947\u0902 Expert \u0915\u0940 \u0938\u0939\u0940 \u0930\u0923\u0928\u0940\u0924\u093f! - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4cEY4emdjd3FEN1ZKcG80X1ZXWXN3S2YxeE1kMG5qQmY0NDNGT0dBZUprTGFTS21FdHR4UXZZQUUxNG96bmhoSmdpaE1EZ3hHUU9nZ3Fn?oc=5",
           "published": "Fri, 01 Jan 2027 07:23:19 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
-      "name": "RVNL",
-      "mentions": 3,
-      "investor_mentions": 0,
-      "commentary_mentions": 3,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "#MintMarkets | The Indian equity benchmarks, Sensex and Nifty 50, are likely to open lower on Friday, indicating a negative start to the first trading session of 2027. \n\nTop stocks to watch today \ud83d\udc47\nhttps://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-cupid-axis-bank-rvnl-adani-energy-shares-in-focus-on-friday-jan-1-full-list-here-11798767135754.html - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQ0NrU2FSbmdBYkxvMEVZOFNENTdacVdBdkNERFlVX2toQWtmYzZ2alN0Qmt4S0RBbmljbGkwcU0wVWF2bFR1SUJtb3c2S2w1dWNBeWlMMXpMWGtIY0ZzS09WREVOaTJaLXdpZnJqdzU2Q3lNdmxnanlKbERwc041UjdEOWQwa0U3LWhkWUxKZUd6YWtZclUwSzhqX0VuSHdjZ1kzc2c1b3NVM01pM1pZbllNSkNSNVRYX2VfZzBOeTlLT3liaEdnbzdPbVA1S253WVN3VA?oc=5",
-          "published": "Fri, 01 Jan 2027 02:57:54 GMT",
-          "subreddit": "facebook",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "Stock Market Live | Tata Steel, ITC, Tata Motors, RVNL, YES Bank Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902? Finance Gyani - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGcHBCQWwyaHJVbS1OWGVydTlpWGNGUGpCWXM5ZmRoRnlfXzZnVDREbmxtZHZwLXc2VVFKa2U5a2hQNnRUNzZsdFJjSXoxMGVtdUctbEN3?oc=5",
-          "published": "Tue, 29 Dec 2026 09:02:53 GMT",
-          "subreddit": "youtube",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        },
-        {
-          "title": "OLA, Tata Motors, GE Shipping, HCC, Shriram Finance, RVNL | IPOs | Pre Market Updates - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kTHByZ2otVGQ4SHNPQU85blhBc2VXdzY3b0hWUEtJbWhfRHNvQ1A4aFNOczJmSGs3MjI3WlZuQ1lzY3B2UERtSjRtUHpPbk9OM29PSDFR?oc=5",
-          "published": "Tue, 29 Dec 2026 02:15:13 GMT",
           "subreddit": "youtube",
           "sentiment": "neutral",
           "evidence_type": "market_commentary"
@@ -705,29 +713,6 @@
       "sufficient": false
     },
     {
-      "name": "Zomato / Eternal",
-      "mentions": 1,
-      "investor_mentions": 0,
-      "commentary_mentions": 1,
-      "commentary_bullish": 0,
-      "commentary_bearish": 0,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 0,
-      "bullish_pct": null,
-      "evidence": [
-        {
-          "title": "The Nifty 50 fell 2.6% in 2026. Its best stock rose 62%. Its worst fell 34% \ud83d\udcca\ud83d\udc3f\ufe0f Share price change, 29 Dec 2025 to 24 Dec 2026 (NSE closing prices): \ud83d\udfe2 BSE: +61.7%, the top gainer \ud83d\udfe2 Eternal (Zomato) +43.9%, Apollo Hospitals +33.5% \ud83d\udfe2 Sun Pharma +24.1%, - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtWW80Mk8tc00wSXlraWlVRXNzdjFLakFIcENNMXlHY2pZX0hFclFxX1V2VkdXZFR6SDVIVl9iQXptNHNKcFRBM2RCcUtLVjFtdGc?oc=5",
-          "published": "Mon, 28 Dec 2026 09:30:45 GMT",
-          "subreddit": "instagram",
-          "sentiment": "neutral",
-          "evidence_type": "market_commentary"
-        }
-      ],
-      "sufficient": false
-    },
-    {
       "name": "Waaree Energies",
       "mentions": 1,
       "investor_mentions": 0,
@@ -923,6 +908,20 @@
     },
     {
       "name": "HAL",
+      "mentions": 0,
+      "investor_mentions": 0,
+      "commentary_mentions": 0,
+      "commentary_bullish": 0,
+      "commentary_bearish": 0,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "bullish_pct": null,
+      "evidence": [],
+      "sufficient": false
+    },
+    {
+      "name": "Zomato / Eternal",
       "mentions": 0,
       "investor_mentions": 0,
       "commentary_mentions": 0,

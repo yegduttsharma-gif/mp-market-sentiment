@@ -1,12 +1,14 @@
 {
-  "updated_at": "2027-01-01T21:41:14.884108+00:00",
+  "updated_at": "2027-01-02T02:12:34.890015+00:00",
   "source": "Deribit public API",
   "btc_usd": {
-    "value": 47510.72,
-    "as_of": "2027-01-01T21:41:14.884108+00:00"
+    "value": 47180.69,
+    "as_of": "2027-01-02T02:12:34.890015+00:00"
   },
-  "dvol": null,
-  "errors": [
-    "DVOL unavailable: HTTP Error 400: Bad Request"
-  ]
+  "dvol": {
+    "value": 63.85,
+    "as_of": "2027-01-02T02:00:00+00:00",
+    "description": "Deribit BTC 30-day implied volatility"
+  },
+  "errors": []
 }
